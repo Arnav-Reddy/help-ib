@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>Maths AA · help-ib</title>
+<meta name="description" content="Maths AA for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band math" style="--c:var(--math)">
+  <div class="wrap row">
+    <div>
+      <h1>Maths AA<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Units 1–3, SL + AHL (no inverse trig functions). P1 no GDC, P2 and P3 with GDC. Answers exact or to 3 s.f.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  <a href="#formulas" id="t-formulas" role="tab">Formulas</a>
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<main class="wrap">
+
+<nav aria-label="Index" class="index" id="index">
+<h2>Index</h2>
+<div class="indexgrid">
+<div class="indexgroup">
+<h3>Exam playbook</h3>
+<a href="#exam-format">Exam format &amp; scope</a>
+<a href="#assessment">Objectives &amp; command terms</a>
+<a href="#paper-strategy">GDC &amp; paper strategy</a>
+<a href="#common-errors">Common mark leaks</a>
+</div>
+<div class="indexgroup">
+<h3>Unit 1 — Number &amp; algebra</h3>
+<a href="#topic-1-1">1.1 Scientific notation</a>
+<a href="#topic-1-2">1.2 Arithmetic sequences &amp; series</a>
+<a href="#topic-1-3">1.3 Geometric sequences &amp; series</a>
+<a href="#topic-1-4">1.4 Financial applications</a>
+<a href="#topic-1-5">1.5 Exponents; intro to logarithms</a>
+<a href="#topic-1-6">1.6 Simple deductive proof</a>
+<a href="#topic-1-7">1.7 Rational exponents; log laws</a>
+<a href="#topic-1-8">1.8 Infinite geometric series</a>
+<a href="#topic-1-9">1.9 Binomial theorem</a>
+<a href="#topic-1-10">1.10 Counting; extended binomial (AHL)</a>
+<a href="#topic-1-11">1.11 Partial fractions (AHL)</a>
+<a href="#topic-1-15">1.15 Induction, contradiction (AHL)</a>
+</div>
+<div class="indexgroup">
+<h3>Unit 2 — Functions</h3>
+<a href="#topic-2-1">2.1 Equations of a straight line</a>
+<a href="#topic-2-2">2.2 Concept of a function</a>
+<a href="#topic-2-3">2.3 Graphs of functions</a>
+<a href="#topic-2-4">2.4 Key features of graphs</a>
+<a href="#topic-2-5">2.5 Composite &amp; inverse functions</a>
+<a href="#topic-2-6">2.6 The quadratic function</a>
+<a href="#topic-2-7">2.7 Quadratic equations &amp; inequalities</a>
+<a href="#topic-2-8">2.8 Reciprocal &amp; rational functions</a>
+<a href="#topic-2-9">2.9 Exponential &amp; log functions</a>
+<a href="#topic-2-10">2.10 Solving equations</a>
+<a href="#topic-2-11">2.11 Transformations of graphs</a>
+<a href="#topic-2-12">2.12 Polynomials (AHL)</a>
+<a href="#topic-2-13">2.13 Rational functions (AHL)</a>
+<a href="#topic-2-14">2.14 Odd/even; inverse (AHL)</a>
+<a href="#topic-2-15">2.15 Inequalities g(x) ≥ f(x) (AHL)</a>
+<a href="#topic-2-16">2.16 Modulus &amp; further graphs (AHL)</a>
+</div>
+<div class="indexgroup">
+<h3>Unit 3 — Geometry &amp; trig</h3>
+<a href="#topic-3-1">3.1 3D geometry: distance, solids, angles</a>
+<a href="#topic-3-2">3.2 Right &amp; non-right angled trig</a>
+<a href="#topic-3-3">3.3 Applications: bearings, elevation</a>
+<a href="#topic-3-4">3.4 The circle: radians, arcs, sectors</a>
+</div>
+<div class="indexgroup">
+<h3>Toolkit &amp; revision</h3>
+<a href="#tool-proof">Proof workshop</a>
+<a href="#formulae">Formula sheet</a>
+<a href="#sources">Sources</a>
+</div>
+</div>
+</nav>
+<section class="block" id="exam-format">
+<h2>Exam format &amp; scope</h2>
+<p class="lead">Confirmed by the Grade 11 HYE Syllabus Focus (Final), 2026–27, and the HYE timetable. Three papers, same content scope across all three.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Paper</th><th>When</th><th>Marks</th><th>Duration</th><th>Calculator</th><th>Structure</th></tr>
+<tr><td><strong>Paper 1</strong></td><td>Mon 7 Dec, 08:30–10:00</td><td>80</td><td>90 min</td><td>No GDC</td><td>Section A short-response, Section B extended-response</td></tr>
+<tr><td><strong>Paper 2</strong></td><td>Mon 7 Dec, 10:45–12:15</td><td>80</td><td>90 min</td><td>GDC required</td><td>Section A short-response, Section B extended-response</td></tr>
+<tr><td><strong>Paper 3</strong></td><td>Mon 14 Dec, 11:45–12:30</td><td>30</td><td>45 min</td><td>GDC required</td><td>One investigation task, many parts (a)–(j)</td></tr>
+</table>
+</div>
+<p>A clean copy of the <strong>Mathematics: Analysis and Approaches formula booklet</strong> is required in every paper. Answers exact or to <strong>3 significant figures</strong> unless otherwise stated. Working must be shown — “full marks are not necessarily awarded for a correct answer with no working”, and method marks can still be earned after an arithmetic slip (2023 HYE front-page instructions).</p>
+<h3>What is examinable — SL vs AHL</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Unit</th><th>SL</th><th>AHL</th></tr>
+<tr><td>1 — Number and algebra</td><td>1.1 – 1.9</td><td>1.10, 1.11, 1.15</td></tr>
+<tr><td>2 — Functions</td><td>2.1 – 2.11</td><td>2.12 – 2.16 <em>(no inverse trigonometric functions)</em></td></tr>
+<tr><td>3 — Geometry and trigonometry</td><td>3.1 – 3.4</td><td>—</td></tr>
+</table>
+</div>
+<div class="twocol">
+<div>
+<p><strong>In scope</strong></p>
+<ul>
+<li>Sequences, series, finance, logs, binomial (SL 1.1–1.9)</li>
+<li>Permutations/combinations, extended binomial, partial fractions, induction/contradiction (AHL 1.10, 1.11, 1.15)</li>
+<li>All SL function topics 2.1–2.11</li>
+<li>Polynomials, rational functions, odd/even, inequalities, modulus (AHL 2.12–2.16)</li>
+<li>3D geometry, sine/cosine rules, bearings, radians/arc/sector (SL 3.1–3.4)</li>
+</ul>
+</div>
+<div>
+<p><strong>Not in this HYE</strong></p>
+<ul>
+<li>Complex numbers (AHL 1.12–1.14), 3×3 linear systems (AHL 1.16)</li>
+<li>Inverse trigonometric functions — excluded from AHL 2.14 by the focus sheet</li>
+<li>Unit circle, exact values, identities, sin/cos/tan graphs, trig equations (SL 3.5–3.9) — Unit 3 stops at 3.4</li>
+<li>Vectors (AHL 3.10+), statistics and probability, calculus</li>
+</ul>
+</div>
+</div>
+<div class="warn">
+<span class="label">Format caveat</span>
+<p>The school HYE Paper 3 is <strong>30 marks / one task / 45 min</strong>. The official IB AA HL Paper 3 is 55 marks / two tasks / 60 min, and the 2023 school HYE Paper 3 was 25 marks. Revise for the school format above; the P3 style is unchanged — one long investigation with parts that build on each other (self-composite functions, recurrence relations, modulus-function families in the shared practice sets).</p>
+</div>
+<div class="callout">
+<span class="label">Timing</span>
+<p>90 min ÷ 80 marks ≈ <strong>1.1 minutes per mark</strong>. A 5-mark part deserves about 5–6 minutes; a 14-mark Section B question about 15–17 minutes. Leave 5 minutes to check notation, 3 s.f. answers and skipped parts. Paper 3: 45 ÷ 30 = 90 seconds per mark, but parts are uneven — bank the cheap “show that” and “write down” parts first.</p>
+</div>
+<p class="src">Source // Grade 11 HYE Syllabus Focus (Final) 2026–27; HYE Timetable G11 (Kingsley C, 06 Nov &amp; 27 Nov 2026); 2023 AAHL HYE P1/P2/P3 instructions; IB AA guide (first assessment 2021), paper structure pp.</p>
+</section>
+<details class="fold" id="assessment">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Assessment objectives — what the examiner is rewarding</span></summary>
+<div class="body">
+<div class="aogrid">
+<div class="aocard"><b>1 — Knowledge &amp; understanding</b><span>Recall and use mathematical facts, concepts and techniques in familiar and unfamiliar contexts.</span></div>
+<div class="aocard"><b>2 — Problem solving</b><span>Select and use skills, results and models in abstract and real-world problems.</span></div>
+<div class="aocard"><b>3 — Communication &amp; interpretation</b><span>Turn contexts into maths; sketch or draw diagrams and graphs; use standard notation and terminology; record method and conclusion.</span></div>
+<div class="aocard"><b>4 — Technology</b><span>Use the GDC accurately, appropriately and efficiently — including for exploration.</span></div>
+<div class="aocard"><b>5 — Reasoning</b><span>Construct mathematical arguments: precise statements, logical deduction, manipulation of expressions.</span></div>
+<div class="aocard"><b>6 — Inquiry approaches</b><span>Investigate unfamiliar situations: organise information, conjecture, conclude, test validity.</span></div>
+</div>
+<p>P1 rewards AO1 + AO5 (exact technique and proof without a calculator). P2 adds AO4 (technology fluency) and AO2 modelling. P3 is almost pure AO6 — investigate, conjecture, prove, generalise.</p>
+<h3>Command terms — decode before you write</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Term</th><th>What to do</th><th>Marks reality</th></tr>
+<tr><td><strong>Write down</strong></td><td>Extract the answer; little or no calculation, no working needed.</td><td>1 mark, fast — take it and move on.</td></tr>
+<tr><td><strong>State</strong></td><td>Give a specific name, value or brief answer without explanation.</td><td>1 mark.</td></tr>
+<tr><td><strong>Find</strong></td><td>Obtain the answer <em>showing relevant stages of working</em>.</td><td>Method marks for the stages — show them.</td></tr>
+<tr><td><strong>Show that</strong></td><td>Reach the given result with full working; a calculator is generally not expected.</td><td>The result is given — these are the cheapest marks on the paper. Never skip one.</td></tr>
+<tr><td><strong>Hence</strong></td><td>Use the previous result to get the next one.</td><td>Examiners check the linkage — quoting the earlier part earns the M mark.</td></tr>
+<tr><td><strong>Hence or otherwise</strong></td><td>The previous part is suggested, but any valid method earns credit.</td><td>Use the earlier result; it is nearly always the fast route.</td></tr>
+<tr><td><strong>Solve</strong></td><td>Obtain answer(s) algebraically, numerically or graphically — all solutions.</td><td>Missed roots = missed A marks; check the GDC window.</td></tr>
+<tr><td><strong>Sketch</strong></td><td>General shape + relevant features (intercepts, asymptotes, vertex), labelled; not to scale.</td><td>Labels carry the marks, not artistic quality.</td></tr>
+<tr><td><strong>Draw</strong></td><td>Accurate, labelled diagram or graph, using a ruler for straight lines, plotted points to scale.</td><td>“Draw” = accuracy matters; “sketch” = features matter.</td></tr>
+<tr><td><strong>Deduce</strong></td><td>Reach a conclusion from the information given.</td><td>One line that follows from the previous result.</td></tr>
+<tr><td><strong>Prove</strong></td><td>A formal chain of logical steps (induction, contradiction, LHS→RHS).</td><td>Template marks: layout is worth as much as algebra.</td></tr>
+<tr><td><strong>Verify</strong></td><td>Provide evidence that validates the result (e.g. substitute a value).</td><td>Substitute and show both sides match.</td></tr>
+</table>
+</div>
+<div class="callout">
+<span class="label">The fastest way to gain marks</span>
+<p>In every calculation: <strong>formula → substitution → answer → 3 s.f./exact → units or context</strong>. In every “show that”: complete working, ending exactly at the printed result. In every “hence”: name the part you are using, e.g. “using (b), …”.</p>
+</div>
+<p class="src">Source // IB Mathematics: Analysis and Approaches guide (first assessment 2021), assessment objectives p. 23 and glossary of command terms pp. 89–90.</p>
+</div>
+</details>
+<details class="fold" id="paper-strategy">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">GDC &amp; paper strategy — P1 by hand, P2 by machine, P3 by investigation</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Paper</th><th>Calculator</th><th>What it changes</th></tr>
+<tr><td><strong>P1</strong></td><td>None</td><td>Exact algebra only: factorising, quadratic formula, log laws, remainder theorem, binomial coefficients by ⁿCᵣ formula, arithmetic by hand. Use the formula booklet aggressively — quadratic formula, log laws, sine/cosine rules are all printed.</td></tr>
+<tr><td><strong>P2</strong></td><td>GDC required</td><td>Solve/intersect for messy equations, TVM finance app, tables for sequences, graph key features. A GDC solution <em>still needs working</em>: sketch the graph you used, state the window or the equation solved.</td></tr>
+<tr><td><strong>P3</strong></td><td>GDC required</td><td>Investigation: explore small cases with tables and graphs, spot the pattern, conjecture, then prove (usually induction). Technology earns the exploration marks; the proof earns the big marks.</td></tr>
+</table>
+</div>
+<h3>P1 discipline (no calculator)</h3>
+<ul>
+<li>Write intermediate values to 4+ figures but keep the full value on paper; round only the final answer to 3 s.f.</li>
+<li>Factor first: x² + bx + c, difference of squares, grouping for cubics after the factor theorem.</li>
+<li>Binomial coefficients: ⁿCᵣ = n!/(r!(n−r)!) — compute by cancelling before multiplying.</li>
+<li>Sketching by key features, not plotting: intercepts, asymptotes, vertex, end behaviour.</li>
+<li>Classic P1 fare from the 2023 HYE: remainder theorem to find unknown coefficients, inverse of a rational function, long structured sequence parts.</li>
+</ul>
+<h3>P2 discipline (GDC)</h3>
+<ul>
+<li>Before you start: correct <strong>degree/radian mode</strong> (radians only matter via 3.4 — set degrees for trig in triangles, and convert to radians for arc/sector).</li>
+<li>Finance: TVM Solver — N = k·n, I% = r, PV = −investment, FV = ?, P/Y = C/Y = k. Or just evaluate FV = PV(1 + r/100k)^(kn) directly.</li>
+<li>Equations with no analytic route (e.g. eˣ = sin x style): graph both sides, intersect, then <strong>sketch what you saw</strong> with the intersection marked.</li>
+<li>Tables for sequences: check u₁, d or r quickly; verify S∞ behaviour for |r| &lt; 1.</li>
+</ul>
+<h3>P3 investigation protocol</h3>
+<ol>
+<li>Read the whole task first; later parts reveal what the early parts are building.</li>
+<li>Do the small cases exactly — f₂, f₃ tables build the pattern (the shared tasks use self-composite functions fₙ(x), recurrence relations, |x + k| − |x − k| families).</li>
+<li>Grab every “show that” — the result is given, so full working is guaranteed credit.</li>
+<li>Conjecture in proper notation, then prove: induction for “for all n ∈ ℤ⁺” claims; LHS→RHS for identities.</li>
+<li>Answer the “explain why” parts in plain sentences with a mathematical reason (odd/even, divisibility, monotonic decrease, limit as n → ∞).</li>
+</ol>
+<h3>Answer &amp; verification protocol</h3>
+<ul class="checklist">
+<li>Formula written (or booklet reference clear) before substitution.</li>
+<li>Substitution line complete — every symbol replaced by its value.</li>
+<li>Answer exact (fractions, √, π, ln) or 3 s.f. — never 3 s.f. mid-working.</li>
+<li>Units and context attached: km, cm³, “in the 13th year”, “angle of elevation”.</li>
+<li>Verify: back-substitute into the original equation; check the discriminant sign claim; confirm |r| &lt; 1 before using S∞; confirm both branches of a modulus solution.</li>
+<li>Notation: ≡ for identities, ⇒ vs ⇔ used correctly, calculator E-notation banned.</li>
+</ul>
+<p class="src">Source // 2023 AAHL HYE P1/P2/P3 instructions; LMS Paper 3 sets (self-composite functions, recurrence relations, absolute functions); LMS/Outlook financial maths and sequences P2 sets.</p>
+</div>
+</details>
+<details class="fold" id="common-errors">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Common mark leaks — and the fix</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Leak</th><th>What it looks like</th><th>Fix</th></tr>
+<tr><td>Premature rounding</td><td>0.89⁹ rounded to 0.35 then multiplied.</td><td>Keep full precision; round only at the end (store in Ans).</td></tr>
+<tr><td>Degrees vs radians</td><td>l = rθ with θ still in degrees.</td><td>Arc/sector formulas need radians. Convert first: 180° = π.</td></tr>
+<tr><td>S∞ without checking |r|</td><td>“S∞ = 12/(1 − 1.2)”.</td><td>State |r| &lt; 1 before using S∞; if |r| ≥ 1 say the sum does not exist.</td></tr>
+<tr><td>Asymptote slip</td><td>VA of (x²−1)/(x−1) claimed at x = 1.</td><td>Factor and cancel first; VA from the <em>remaining</em> denominator zero.</td></tr>
+<tr><td>One modulus branch</td><td>|2x − 1| = 5 gives only x = 3.</td><td>Always split: ax + b = ±c. Then check both in the original.</td></tr>
+<tr><td>Ignoring “hence”</td><td>Solving (d.ii) from scratch.</td><td>Use the printed part — that is where the method mark lives.</td></tr>
+<tr><td>Naked GDC answer</td><td>“x = 4.32” with no working.</td><td>Show the equation solved and sketch the graph used.</td></tr>
+<tr><td>Inverse domain</td><td>f⁻¹ given the same domain as f.</td><td>Domain of f⁻¹ = range of f. Find the range first.</td></tr>
+<tr><td>Induction without the hypothesis</td><td>k+1 step proved from nothing.</td><td>The step must quote “assume true for n = k” and use it. Finish with the conclusion sentence.</td></tr>
+<tr><td>Bare counterexample</td><td>“n = 41” and stop.</td><td>The guide says stating the example alone is insufficient — explain why it breaks the claim.</td></tr>
+<tr><td>E-notation answer</td><td>5.2E30 in the answer box.</td><td>Write 5.2 × 10³⁰. Calculator notation is explicitly unacceptable.</td></tr>
+<tr><td>Off-by-one in sequences</td><td>u₃ = u₁r³.</td><td>uₙ = u₁ + (n−1)d and uₙ = u₁rⁿ⁻¹ — the exponent is n − 1.</td></tr>
+</table>
+</div>
+</div>
+</details>
+<!-- ============ UNIT 1 ============ -->
+<section class="block" id="unit-1">
+<h2>Unit 1 — Number and algebra</h2>
+<p class="lead">SL 1.1–1.9 plus AHL 1.10, 1.11, 1.15. The spine of P1: sequences, logs and proof by hand.</p>
+<details class="topic" data-keywords="scientific notation standard form a x 10^k exponent mantissa E notation 3 significant figures orders of magnitude" data-title="1.1 Scientific notation" data-unit="Unit 1" id="topic-1-1">
+<summary><span class="tog"></span><span class="num">1.1</span><span class="name">Scientific notation</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Scientific (standard) form:</strong> a number written as <strong>a × 10ᵑ</strong> where 1 ≤ a &lt; 10 and k is an integer. It handles very large and very small quantities — astronomical distances, Avogadro-scale counts in chemistry, global finance figures.</p>
+<h3>Operations</h3>
+<ul>
+<li><strong>Multiply:</strong> multiply the a-parts, add the exponents, then re-normalise so 1 ≤ a &lt; 10.</li>
+<li><strong>Divide:</strong> divide the a-parts, subtract the exponents.</li>
+<li><strong>Add/subtract:</strong> match the powers of ten first — (6.3 × 10⁶) + (2.0 × 10⁵) = 6.3 × 10⁶ + 0.2 × 10⁶ = 6.5 × 10⁶.</li>
+<li><strong>Powers:</strong> (a × 10ᵑ)ᵐ = aᵐ × 10ᵑᵐ — square the a-part, double the exponent.</li>
+</ul>
+<h3>Worked example</h3>
+<p>Evaluate (6.3 × 10⁶) × (4.0 × 10⁻³).</p>
+<ul>
+<li>Multiply a-parts: 6.3 × 4.0 = 25.2.</li>
+<li>Add exponents: 8 + (−3) = 5, giving 25.2 × 10⁵.</li>
+<li>Re-normalise: 25.2 × 10⁵ = <strong>2.52 × 10⁶</strong> ✓</li>
+</ul>
+<p>No units here; in context attach them (m, kg, cm³). Real exam use: “find the volume, giving your answer in the form a × 10ᵑ, 1 ≤ a &lt; 10” — a sphere of radius 12.7 cm has V = (4/3)π(12.7)³ ≈ 8.58 × 10³ cm³.</p>
+<div class="exam">
+<span class="label">Trap</span>
+<p>Calculator output such as <strong>5.2E30 is not acceptable</strong> in an answer box — the guide is explicit. Write 5.2 × 10³⁰. Also: 3 s.f. discipline still applies to the a-part, and the a-part must be re-normalised after multiplying — 25.2 × 10⁵ earns nothing until it becomes 2.52 × 10⁶.</p>
+</div>
+<p>Why it matters on this paper: P1 questions about huge or tiny quantities (astronomical distances, sub-atomic scales, global finance figures) are really testing whether you can move between ordinary decimals and a × 10ᵑ without a calculator. Practise two operations cold: multiplying two scientific-form numbers, and converting a GDC answer like 3.826E−4 back into 3.826 × 10⁻⁴. Chemistry’s Avogadro number and physics’ order-of-magnitude work are the cross-subject reasons this sits at the front of the course.</p>
+<p class="src">Source // IB AA guide SL 1.1 (calculator notation “not acceptable”); LMS Geometry (SL) Q1 (volume in a × 10ᵑ form).</p>
+</div>
+</details>
+<details class="topic" data-keywords="arithmetic sequence series common difference nth term sum sigma notation un d Sn simple interest salary approximately arithmetic" data-title="1.2 Arithmetic sequences and series" data-unit="Unit 1" id="topic-1-2">
+<summary><span class="tog"></span><span class="num">1.2</span><span class="name">Arithmetic sequences and series</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Arithmetic sequence:</strong> each term differs from the previous by a fixed <strong>common difference d</strong>: u₂ − u₁ = u₃ − u₂ = d.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Quantity</th><th>Formula</th></tr>
+<tr><td>nth term</td><td>uₙ = u₁ + (n − 1)d</td></tr>
+<tr><td>Sum of n terms</td><td>Sₙ = (n/2)(2u₁ + (n − 1)d)  or  Sₙ = (n/2)(u₁ + uₙ)</td></tr>
+<tr><td>From a sum</td><td>uₙ = Sₙ − Sₙ₋₁</td></tr>
+</table>
+</div>
+<h3>Worked example — salary model</h3>
+<p>Helen starts on $70,000 and gains $2,400 each year, so Hₙ = 2400n + 67,600 (an arithmetic model: u₁ = 70,000, d = 2400).</p>
+<ul>
+<li>H₁₀ = 2400(10) + 67,600 = <strong>$91,600</strong>.</li>
+<li>Total earned over 10 years: S₁₀ = (10/2)(70,000 + 91,600) = 5 × 161,600 = <strong>$808,000</strong>.</li>
+</ul>
+<p>Check: H₁ = 2400 + 67,600 = 70,000 ✓ — verifying the first term is the fastest sanity check.</p>
+<h3>Sigma notation</h3>
+<p>Σᵣ₁ᵐ (2r + 3) means an arithmetic series with u₁ = 5, d = 2, n = 20: S₂₀ = (20/2)(2×5 + 19×2) = 10 × 48 = <strong>480</strong>. Identify u₁ and d from the expression, never from the GDC alone. Count carefully: a sum from r = 1 to r = 20 has exactly 20 terms — the off-by-one error (taking r = 0 as the first term, or n − 1 terms) is the most common sigma slip on P1.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>The midterm and HYE revision both use the trick <strong>uₙ = Sₙ − Sₙ₋₁</strong>: given Sₙ = w + 4n, then u₅ = S₅ − S₄ = (5 + 20) − (4 + 16) = 5. Also expect “the data is only approximately arithmetic — estimate the common difference”.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.2; LMS “AP and GP seq and series 1” + MS; Outlook midterm P1 MS Q10 (Sₙ = w + 4n).</p>
+</div>
+</details>
+<details class="topic" data-keywords="geometric sequence series common ratio nth term sum sigma ratio growth decay population salary disease" data-title="1.3 Geometric sequences and series" data-unit="Unit 1" id="topic-1-3">
+<summary><span class="tog"></span><span class="num">1.3</span><span class="name">Geometric sequences and series</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Geometric sequence:</strong> each term is the previous multiplied by a fixed <strong>common ratio r</strong>: u₂/u₁ = u₃/u₂ = r, r ≠ 0.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Quantity</th><th>Formula</th></tr>
+<tr><td>nth term</td><td>uₙ = u₁rⁿ⁻¹</td></tr>
+<tr><td>Sum of n terms</td><td>Sₙ = u₁(rⁿ − 1)/(r − 1), r ≠ 1</td></tr>
+</table>
+</div>
+<h3>Worked example</h3>
+<p>u₁ = 3, r = 2:</p>
+<ul>
+<li>u₈ = 3 × 2⁷ = 3 × 128 = <strong>384</strong>.</li>
+<li>S₈ = 3(2⁸ − 1)/(2 − 1) = 3 × 255 = <strong>765</strong>.</li>
+</ul>
+<p>Decay version: a salary falling 3% per year is geometric with r = 0.97: J₅ = 70,000 × 0.97⁴ ≈ <strong>$61,970</strong> (nearest dollar). Growth/decay contexts: population, disease spread, salary increase/decrease, radioactive-style halving.</p>
+<h3>Worked example 2 — is it geometric?</h3>
+<p>The first three terms of a sequence are k − 5, 3 − 2k, 5k + 3. For these to form a geometric sequence, the middle term squared must equal the product of its neighbours:</p>
+<ul>
+<li>(3 − 2k)² = (k − 5)(5k + 3) → 4k² − 12k + 9 = 5k² − 22k − 15.</li>
+<li>So k² − 10k − 24 = 0 → (k − 12)(k + 2) = 0 → <strong>k = 12 or k = −2</strong>.</li>
+<li>Check k = −2: terms −7, 7, −7 — geometric with r = −1 ✓. (HYE revision Q11 asks you to <em>show</em> the quadratic in k, then continue to sums.)</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>P2 style (Laurie, investment): “the year-end balance follows a geometric sequence — find r”. With 5.5% nominal compounded quarterly, r = 1 + 0.055/4 = 1.01375 ≈ <strong>1.014</strong> (4 s.f.). The bridge from 1.3 to 1.4 is exactly this ratio idea.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Exponent is n − 1, not n. A negative r alternates signs — the sequence −7, 7, −7 is a legitimate GP. If two consecutive differences don’t match, it isn’t arithmetic; if two consecutive ratios don’t match, it isn’t geometric — check before computing anything else. Sigma notation for a geometric sum still means: identify u₁ and r, then pick the right Sₙ formula.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.3; LMS “AP and GP seq and series 1”, “Sequences paper 2 Qns” + MS; HYE revision Q11 (three-term k problems).</p>
+</div>
+</details>
+<details class="topic" data-keywords="compound interest depreciation future value present value nominal rate compounding quarterly monthly inflation real value TVM finance app geometric sequence" data-title="1.4 Financial applications" data-unit="Unit 1" id="topic-1-4">
+<summary><span class="tog"></span><span class="num">1.4</span><span class="name">Financial applications</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Compound interest</strong> is a geometric sequence applied to money:</p>
+<p><strong>FV = PV (1 + r/100k)^(kn)</strong> — FV future value, PV present value, n years, k compoundings per year, r% nominal annual rate.</p>
+<h3>Worked example 1 — compound interest</h3>
+<p>$2,000 invested at 6% p.a. compounded quarterly for 3 years (k = 4, kn = 12):</p>
+<ul>
+<li>FV = 2000(1 + 6/400)¹² = 2000(1.015)¹²</li>
+<li>= 2000 × 1.19562… = <strong>$2,391</strong> (3 s.f.).</li>
+</ul>
+<p>Interpretation: interest earned = 2,391 − 2,000 = $391 over three years.</p>
+<h3>Worked example 2 — depreciation</h3>
+<p>Darren’s car: $35,000 losing 15% in year 1, then 11% per year. Value after 10 years = 35,000 × 0.85 × 0.89⁹ = <strong>$10,423</strong> (nearest dollar). “Least n for value &lt; 10% of original” → solve 0.85 × 0.89ⁿ₋¹ &lt; 0.1 with logs or a GDC table.</p>
+<h3>Real value and the GDC</h3>
+<p>With 6% interest and 2% inflation, the real growth factor is 1.06/1.02, i.e. a real rate of ≈ <strong>3.92%</strong> p.a. Exam questions may require the built-in financial (TVM) package: N = kn, I% = r, PV = −P (outflow), FV = ?, P/Y = C/Y = k.</p>
+<h3>Worked example 3 — when does it double?</h3>
+<p>Laurie’s account: 5.5% nominal compounded quarterly, so the year-end ratio is (1 + 0.055/4)⁴ = 1.0561…. Doubling needs (1.01375)⁴ⁿ = 2:</p>
+<ul>
+<li>4n = ln 2 / ln 1.01375 = 0.6931/0.013656 = 50.76…</li>
+<li>n = 12.69… → the balance first exceeds double during the <strong>13th year</strong>.</li>
+</ul>
+<p>Answer the question asked: “find the year in which” wants the year number (e.g. 2033 if invested in 2020), not n = 12.7.</p>
+<div class="exam">
+<span class="label">Trap</span>
+<p>Derivations of the formula will not be examined; using it will. Match k to the compounding words (quarterly → k = 4), and never round the inside of the bracket.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.4; LMS “Financial Mathematics” + MS (Laurie, Darren); Outlook “GR11 COMPOUND INTEREST”.</p>
+</div>
+</details>
+<details class="topic" data-keywords="laws of exponents indices negative integer powers log base 10 e ln evaluate technology ax = b equivalent" data-title="1.5 Exponents with integer exponents; introduction to logarithms" data-unit="Unit 1" id="topic-1-5">
+<summary><span class="tog"></span><span class="num">1.5</span><span class="name">Exponents; introduction to logarithms</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Laws of exponents (integer exponents):</strong></p>
+<ul>
+<li>aᵐ × aₕ = aᵐ⁺ₕ  ·  aᵐ ÷ aₕ = aᵐ⁻ₕ</li>
+<li>(aᵐ)ₕ = aᵐₕ  ·  a⁻ₕ = 1/aₕ  ·  (2x)⁴ = 16x⁴</li>
+</ul>
+<p><strong>Logarithm:</strong> the inverse question of exponentials. <strong>aˬ = b ⇔ x = log₀ b</strong> (a &gt; 0, b &gt; 0, a ≠ 1). Base 10: log x. Base e: logₑ x = ln x. Numerical evaluation with technology is expected here — the laws come in 1.7.</p>
+<h3>Worked example</h3>
+<ul>
+<li>5³ × 5⁻⁶ = 5⁻³ = 1/125 ✓ (add exponents: 3 + (−6) = −3)</li>
+<li>6⁴ ÷ 6³ = 6 ✓  ·  (2³)⁻⁴ = 2⁻¹² ✓</li>
+<li>10ˬ = 1000 ⇔ x = log₁₀ 1000 = <strong>3</strong>; and logₑ 20 ≈ 2.996 → <strong>3.00</strong> (3 s.f.) by GDC.</li>
+</ul>
+<p>The two sides of the equivalence carry different jobs: <strong>aˬ = b is the exponential statement</strong> (given x, find b), and <strong>x = log₀ b is the logarithmic statement</strong> (given b, find x). Every log question in this course starts by translating one into the other. Both log buttons on the GDC matter: <code>log</code> is base 10, <code>ln</code> is base e — pressing the wrong one is the classic one-mark leak.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Context lines the guide mentions: Richter and decibel scales (logs), pH in chemistry (log₁₀). A one-mark “write down” often asks for the equivalent log form of a printed exponential equation — answer in the form x = log₀ b, not a decimal. Expect this item mostly as a warm-up part inside longer P1 questions.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>The logarithm only accepts <strong>b &gt; 0</strong>: there is no real x with 2ˬ = −8, so log₂(−8) does not exist. If a model produces a negative value inside a log, the model’s domain ends there — say so in the answer.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.5 (examples 53 × 5⁻⁶, (2x)⁴); Haese Core Topics SL1 exponent chapters.</p>
+</div>
+</details>
+<details class="topic" data-keywords="deductive proof LHS RHS identity equals equivalence symbol check result numerical algebraic layout" data-title="1.6 Simple deductive proof" data-unit="Unit 1" id="topic-1-6">
+<summary><span class="tog"></span><span class="num">1.6</span><span class="name">Simple deductive proof</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Deductive proof:</strong> start from one side and transform it with known algebra into the other — <strong>left-hand side to right-hand side (LHS → RHS)</strong>. Never start from the claimed result and reduce both sides.</p>
+<p><strong>= vs ≡:</strong> use <strong>=</strong> for equations that hold for particular values; use <strong>≡</strong> for identities true for all values in the domain. The guide expects correct use of “the symbols and notation for equality and identity”.</p>
+<h3>Worked example — numerical</h3>
+<p>Show that ¼ + 1/12 = ⅓.</p>
+<ul>
+<li>LHS: common denominator 12 → 3/12 + 1/12 = 4/12 = ⅓ = RHS ✓</li>
+</ul>
+<p>Its algebraic generalisation: 1/(m + 1) + 1/(m(m + 1)) = [m + 1]/[m(m + 1)] = <strong>1/m</strong> ✓</p>
+<h3>Worked example — identity</h3>
+<p>Show that (x − 3)² + 5 ≡ x² − 6x + 14.</p>
+<ul>
+<li>LHS: (x − 3)² + 5 = x² − 6x + 9 + 5 = x² − 6x + 14 = RHS ✓</li>
+</ul>
+<p><strong>Check:</strong> substitute x = 1 into both sides: LHS (−2)² + 5 = 9; RHS 1 − 6 + 14 = 9 ✓. The guide explicitly expects you to show how you can check a result — including your own.</p>
+<p>Good habits that score: number each line of the manipulation; quote the algebraic move you are making (“expanding”, “common denominator”); and close with the target expression, not a paraphrase of it. If the proof is numerical, show the arithmetic fully — a bare “= ⅓” invites the examiner to withhold the A mark even when the value is right.</p>
+<div class="exam">
+<span class="label">Trap</span>
+<p>“Show that” parts give you the answer — so every step must be visible. A jump like “(x−3)² + 5 = x² − 6x + 14” with no expansion can lose the method mark even though the conclusion is printed.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.6 (both worked examples are from the guide’s guidance column); LMS proof worksheets.</p>
+</div>
+</details>
+<details class="topic" data-keywords="rational exponents fractional powers laws of logarithms product quotient power change of base solve exponential equations ln log" data-title="1.7 Rational exponents and laws of logarithms" data-unit="Unit 1" id="topic-1-7">
+<summary><span class="tog"></span><span class="num">1.7</span><span class="name">Rational exponents; laws of logarithms</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Rational exponents:</strong> aᵐ/ᵐ = ⁼ⁱₛa; if m is even this means the <strong>positive</strong> root. Example: 16³ⁱ⁴ = (⁼ⁱₛ16)³ = 8.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Law</th><th>Statement</th><th>Example</th></tr>
+<tr><td>Product</td><td>log₀ xy = log₀ x + log₀ y</td><td>log₂ 8 + log₂ 4 = log₂ 32 = 5</td></tr>
+<tr><td>Quotient</td><td>log₀ (x/y) = log₀ x − log₀ y</td><td>log₃ 10 − log₃ 4 = log₃ (10/4)</td></tr>
+<tr><td>Power</td><td>log₀ xᵐ = m log₀ x</td><td>log₄ 3⁵ = 5 log₄ 3</td></tr>
+<tr><td>Change of base</td><td>log₀ x = (log₁ x)/(log₁ a)</td><td>log₄ 7 = ln 7 / ln 4 ≈ 1.40</td></tr>
+</table>
+</div>
+<p>Basic facts: log₀ a = 1, log₀ 1 = 0, and aˬ = eˬ ln a links any base to e.</p>
+<h3>Worked example — exponential equation</h3>
+<p>Solve 2ˬ⁻¹ = 10.</p>
+<ul>
+<li>Take log₂ of both sides (or ln): x − 1 = ln 10 / ln 2 = 3.3219…</li>
+<li>x = <strong>4.32</strong> (3 s.f.) ✓</li>
+</ul>
+<p>Check by substitution: 2^(4.3219−1) = 2^3.3219 ≈ 10 ✓. The same route solves (1/3)ˬ = 9ˬ⁺¹ from the guide’s examples: rewrite as 3⁻ˬ = 3²ˬ⁺², equate exponents −x = 2x + 2 → <strong>x = −2/3</strong>. When the bases match, <strong>equate exponents</strong>; when they don’t, <strong>take logs</strong>.</p>
+<p>Typical mark split: M1 for a correct log step (log both sides, or convert to base e), A1 for the exact or 3 s.f. answer. Writing “log₂10 = 3.32” with no justification still earns the M mark — the log law use is what is being rewarded.</p>
+<div class="exam">
+<span class="label">Trap</span>
+<p>There is <strong>no law for log(x + y)</strong> — only products split. And log₀ xᵐ = m log₀ x requires x &gt; 0.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.7 (all examples from the guidance column); LMS “Logarithms WS1” + MS; Outlook log modelling worksheets.</p>
+</div>
+</details>
+<details class="topic" data-keywords="infinite geometric series sum to infinity convergent modulus r less than one S infinity does not exist" data-title="1.8 Sum of infinite convergent geometric sequences" data-unit="Unit 1" id="topic-1-8">
+<summary><span class="tog"></span><span class="num">1.8</span><span class="name">Infinite geometric series</span><span class="tag">SL</span></summary>
+<div class="body">
+<p>An infinite geometric series converges only when the ratio shrinks: <strong>|r| &lt; 1</strong>. Then</p>
+<p><strong>S∞ = u₁ / (1 − r)</strong></p>
+<h3>Worked example</h3>
+<p>u₁ = 12, r = ¾:</p>
+<ul>
+<li>|¾| &lt; 1 ✓ convergent.</li>
+<li>S∞ = 12 / (1 − ¾) = 12 / ¼ = <strong>48</strong>.</li>
+</ul>
+<p>Interpretation: partial sums 12, 21, 27.75, … close in on 48 but never exceed it — S∞ is the <strong>limit</strong> of Sₙ as n → ∞, which is exactly how the GDC table shows it: the Sₙ column flattens.</p>
+<h3>Worked example 2 — a recurring decimal</h3>
+<p>0.7̅ = 0.777… is an infinite geometric series with u₁ = 0.7 and r = 1/10:</p>
+<ul>
+<li>S∞ = 0.7/(1 − 0.1) = 0.7/0.9 = <strong>7/9</strong> ✓</li>
+</ul>
+<p>Same trick converts any repeating decimal to a fraction — a classic “show that” one-liner.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q11(b.ii) asks the reverse: <em>state a reason why the infinite sum does not exist</em> — because |r| ≥ 1, so the terms do not tend to zero. Write the modulus condition explicitly; “|r| &lt; 1” notation is expected by the guide.</p>
+<p>The midterm P2 went further: <em>find the least n such that Sₙ − uₙ &lt; 0.001</em> (or similar) — evaluate Sₙ − uₙ with the formula, then use a GDC table or logs on the exponential inequality to locate the crossover, n = <strong>64</strong> in that paper. Expect “least n” wording; always give an integer, and justify it by testing n − 1 fails while n works.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>Check |r| <strong>before</strong> quoting S∞ — quoting a finite S∞ for |r| ≥ 1 is a whole-answer zero. And S∞ uses u₁, the <em>first</em> term, not a later one after re-indexing a sigma expression.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.8; HYE revision Q11; LMS sequences P1/P2 sets + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="binomial theorem expansion Pascal triangle nCr term coefficient positive integer index (a+b)^n" data-title="1.9 The binomial theorem" data-unit="Unit 1" id="topic-1-9">
+<summary><span class="tog"></span><span class="num">1.9</span><span class="name">The binomial theorem</span><span class="tag">SL</span></summary>
+<div class="body">
+<p>For a positive integer n: <strong>(a + b)ⁿ = aⁿ + ⁿC₁aⁿ⁻¹b + … + ⁿCᵣaⁿ⁻ᵣbᵣ + … + bⁿ</strong>, with ⁿCᵣ = n!/(r!(n − r)!).</p>
+<figure class="diagram">
+<svg aria-label="Pascal's triangle linked to binomial expansions" role="img" viewbox="0 0 760 300">
+<title>Pascal's triangle and the binomial theorem</title>
+<text class="svg-text" x="40" y="30">PASCAL</text>
+<text class="svg-dim" x="180" y="30">row n gives the coefficients of (a + b)^n</text>
+<circle cx="180" cy="55" fill="var(--accent)" r="4"></circle>
+<text class="svg-text" x="170" y="70">1</text>
+<text class="svg-text" x="150" y="100">1</text><text class="svg-text" x="210" y="100">1</text>
+<text class="svg-text" x="120" y="130">1</text><text class="svg-text" x="180" y="130">2</text><text class="svg-text" x="240" y="130">1</text>
+<text class="svg-text" x="90" y="160">1</text><text class="svg-text" x="150" y="160">3</text><text class="svg-text" x="210" y="160">3</text><text class="svg-text" x="270" y="160">1</text>
+<text class="svg-text" x="60" y="190">1</text><text class="svg-text" x="120" y="190">4</text><text class="svg-text" x="180" y="190">6</text><text class="svg-text" x="240" y="190">4</text><text class="svg-text" x="300" y="190">1</text>
+<text class="svg-text" x="30" y="220">1</text><text class="svg-text" x="90" y="220">5</text><text class="svg-text" x="150" y="220">10</text><text class="svg-text" x="210" y="220">10</text><text class="svg-text" x="270" y="220">5</text><text class="svg-text" x="330" y="220">1</text>
+<line class="svg-dash" x1="360" x2="420" y1="55" y2="55"></line>
+<line class="svg-dash" x1="360" x2="420" y1="100" y2="100"></line>
+<line class="svg-dash" x1="360" x2="420" y1="130" y2="130"></line>
+<line class="svg-dash" x1="360" x2="420" y1="160" y2="160"></line>
+<line class="svg-dash" x1="360" x2="420" y1="190" y2="190"></line>
+<text class="svg-text" x="435" y="58">(a+b)^0 = 1</text>
+<text class="svg-text" x="435" y="103">(a+b)^1 = a + b</text>
+<text class="svg-text" x="435" y="133">(a+b)^2 = a^2 + 2ab + b^2</text>
+<text class="svg-text" x="435" y="163">(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3</text>
+<text class="svg-text" x="435" y="193">coefficients 1 4 6 4 1 — row 4</text>
+<text class="svg-green" x="435" y="223">row sums: 1, 2, 4, 8, 16 … = 2^n</text>
+<text class="svg-dim" x="435" y="250">each entry = the two above it; nCr is the same numbers</text>
+</svg>
+<figcaption>Rows of Pascal’s triangle are the ⁿCᵣ coefficients. For (a − b)ⁿ the signs alternate.</figcaption>
+</figure>
+<h3>Worked example 1 — full expansion</h3>
+<p>Expand (2 + x)⁵: coefficients 1, 5, 10, 10, 5, 1 with powers of 2 falling from 2⁵:</p>
+<p><strong>32 + 80x + 80x² + 40x³ + 10x⁴ + x⁵</strong></p>
+<h3>Worked example 2 — one term</h3>
+<p>Find the term in x³ of (3 − 2x)⁷. General term: ⁷Cᵣ aⁿ⁻ᵣ bᵣ. Here r = 3:</p>
+<ul>
+<li>⁷C₃ × 3⁴ × (−2x)³ = 35 × 81 × (−8x³)</li>
+<li>= <strong>−22,680x³</strong> ✓ (sign: (−2)³ = −8)</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Technology is allowed: “Find r when ⁶Cᵣ = 20” → r = 3 by formula or a GDC table. Watch (a − b)ⁿ signs and the falling/rising powers pattern when a itself is a power, like 2ⁿ⁻ᵣ. This SL version is positive-integer n only — fractional and negative indices arrive at AHL 1.10, where the same expansion logic continues with the general binomial series.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.9; LMS/Outlook “Binomial Theorem SL” + MS; formula booklet SL 1.9.</p>
+</div>
+</details>
+<details class="topic" data-keywords="counting principles permutations combinations nPr nCr fractional negative index extended binomial validity approximation infinite expansion" data-title="1.10 Counting principles; extended binomial theorem" data-unit="Unit 1" id="topic-1-10">
+<summary><span class="tog"></span><span class="num">1.10</span><span class="name">Counting principles; extended binomial theorem</span><span class="tag">AHL</span></summary>
+<div class="body">
+<p><strong>Permutations</strong> (order matters): ⁿPᵣ = n!/(n − r)!. <strong>Combinations</strong> (order does not): ⁿCᵣ = n!/(r!(n − r)!).</p>
+<ul>
+<li>Arrange 6 different books on a shelf: 6! = <strong>720</strong>.</li>
+<li>Choose 4 books from 9: ⁹C₄ = <strong>126</strong>. Choose a committee of 3 from 8: ⁸C₃ = <strong>56</strong>.</li>
+<li>Arrange 4 of 6 books in order on a shelf: ⁶P₄ = 6 × 5 × 4 × 3 = <strong>360</strong>.</li>
+</ul>
+<p>Not required: permutations with identical objects, circular arrangements — do not revise them.</p>
+<h3>Extended binomial — n ∈ ℚ</h3>
+<p>Factor out the leading term first: (a + b)ⁿ = aⁿ(1 + b/a)ⁿ, then expand (1 + u)⁹ with the <strong>general binomial series</strong>:</p>
+<p>(1 + u)α = 1 + αu + α(α−1)u²/2! + α(α−1)(α−2)u³/3! + …   valid for <strong>|u| &lt; 1</strong>.</p>
+<h3>Worked example</h3>
+<p>Expand (8 + 3x)⅓ to the term in x².</p>
+<ul>
+<li>(8 + 3x)⅓ = 2(1 + 3x/8)⅓</li>
+<li>= 2[1 + (1/3)(3x/8) + (1/3)(−2/3)/2 × (3x/8)²]</li>
+<li>= 2[1 + x/8 − x²/64] = <strong>2 + x/4 − x²/32 + …</strong></li>
+<li>Valid while |3x/8| &lt; 1, i.e. <strong>|x| &lt; 8/3</strong>.</li>
+</ul>
+<p>Check the approximation at x = 0.8: true value 10.4⅓ ≈ 2.185; series gives 2 + 0.2 − 0.02 = 2.18 ✓</p>
+<div class="exam">
+<span class="label">Exam application — validity is examined</span>
+<p>Unit 1 Test 2 Q3: after expanding −1/(1 + 2x) + 3/(1 − x) (see <a href="#topic-1-11">1.11</a>), “give a reason why the expansion is not valid for x = ¾”: because the (1 + 2x)⁻¹ part needs |2x| &lt; 1, and 2 × ¾ = 1.5 &gt; 1.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 1.10 (not-required list, (a+b)ⁿ = aⁿ(1 + b/a)ⁿ); LMS/Outlook “Binomial AAHL”, “Binomial negative and fractional index” + MS; Outlook unit 1 Test 2 Q3–4.</p>
+</div>
+</details>
+<details class="topic" data-keywords="partial fractions decompose distinct linear factors equate coefficients substitute strategic values identity remainder" data-title="1.11 Partial fractions" data-unit="Unit 1" id="topic-1-11">
+<summary><span class="tog"></span><span class="num">1.11</span><span class="name">Partial fractions</span><span class="tag">AHL</span></summary>
+<div class="body">
+<p>Split a rational expression into simpler pieces: <strong>at most two distinct linear factors in the denominator, degree of numerator less than degree of denominator</strong>.</p>
+<h3>Worked example</h3>
+<p>Express (4x + 1)/((x + 1)(x − 2)) in partial fractions.</p>
+<ul>
+<li>Set (4x + 1)/((x + 1)(x − 2)) ≡ A/(x + 1) + B/(x − 2).</li>
+<li>So 4x + 1 ≡ A(x − 2) + B(x + 1).</li>
+<li>Substitute x = −1: −3 = −3A → <strong>A = 1</strong>.</li>
+<li>Substitute x = 2: 9 = 3B → <strong>B = 3</strong>.</li>
+<li>Hence (4x + 1)/((x + 1)(x − 2)) ≡ <strong>1/(x + 1) + 3/(x − 2)</strong>.</li>
+<li>Verify at x = 5: LHS 21/18 = 7/6; RHS 1/6 + 1 = 7/6 ✓</li>
+</ul>
+<p>Alternative method: expand and <strong>equate coefficients</strong> of x and of constants → two simultaneous equations. For the example above: A + B = 4 (coefficients of x) and −2A + B = 1 (constants) → subtracting gives 3A = 3 → A = 1, B = 3, matching the substitution method. Use whichever is cleaner; substitution at the zeros of the denominator is nearly always faster on P1.</p>
+<div class="exam">
+<span class="label">Exam application — the link to 1.10</span>
+<p>Partial fractions then binomial expansion, as in Unit 1 Test 2 Q3: (2 + 7x)/((1 + 2x)(1 − x)) ≡ −1/(1 + 2x) + 3/(1 − x) [A = −1, B = 3] → expanding each geometric-type series gives 2 + 5x − x² + …, valid |x| &lt; ½.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>If the numerator’s degree is ≥ the denominator’s, the syllabus decomposition does not apply (that case is out of scope). State the identity with ≡ and verify by one substitution — cheap insurance.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 1.11 ((2x+1)/(x²+x−2) example); Outlook “Gr 11 AAHL Partial fractions”; Outlook unit 1 Test 2 Q3 + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="mathematical induction base case hypothesis inductive step conclusion proof by contradiction counterexample irrational infinite primes divisible" data-title="1.15 Proof by induction, contradiction, counterexample" data-unit="Unit 1" id="topic-1-15">
+<summary><span class="tog"></span><span class="num">1.15</span><span class="name">Proof: induction, contradiction, counterexample</span><span class="tag">AHL</span></summary>
+<div class="body">
+<p>Three AHL proof techniques, layered on the SL 1.6 deductive proof. Full templates with worked proofs are in the <a href="#tool-proof">proof workshop</a>; here is the overview and the exam patterns.</p>
+<p>One sentence of exam craft first: induction and contradiction are <em>templates</em>, and the template lines themselves carry marks. The base case is an A mark; quoting the hypothesis inside the k+1 step is an M mark; the final conclusion sentence (“true for n = 1 and k ⇒ k + 1, hence for all n ∈ ℤ⁺”) is an R mark. Write the skeleton before doing the algebra so you never forget a step under time pressure.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Technique</th><th>When</th><th>Exam patterns seen in the shared sets</th></tr>
+<tr><td><strong>Induction</strong></td><td>“for all n ∈ ℤ⁺” statements</td><td>Divisibility (5²ⁿ − 2³ⁿ by 17), sum identities (Σ(r+1)·r! = 1 − 1/(n+1)!), ⁿCᵣ identities (Σ ᵣC₁ = ⁿ₋₁C₂), self-composite functions fₙ(x)</td></tr>
+<tr><td><strong>Contradiction</strong></td><td>Negative or irrationality claims</td><td>log₂ 5 irrational; p² − 8q − 11 ≠ 0; a² + b² divisible by 4 ⇒ not both odd; √2, √3, ∛5 irrational; infinitely many primes</td></tr>
+<tr><td><strong>Counterexample</strong></td><td>Disprove a “for all” claim</td><td>n² + 41n + 41 prime claim; “no positive integer solutions to x² + y² = 10”</td></tr>
+</table>
+</div>
+<h3>Worked example — contradiction in brief</h3>
+<p>Prove log₂ 5 is irrational. Assume log₂ 5 = p/q with p, q ∈ ℤ⁺ in lowest terms. Then 2ᵖ/ᵗ = 5, so 2ᵖ = 5ᵗ. The left side is even, the right side odd — a contradiction. Hence log₂ 5 is irrational ✓</p>
+<div class="exam">
+<span class="label">Mark-scheme realities</span>
+<p>For contradiction, a real <strong>assumption statement is required</strong> — “assume / suppose / presume … is true”. The midterm MS awards M0 for a bare “let” or “consider”. For counterexamples, stating the example alone is <strong>not sufficient</strong> — explain why it breaks the claim.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 1.15; LMS “Mathematical Induction” + MS (log₂ 5, divisibility by 17, factorial sums); Outlook Induction WS 1–2; midterm P2 MS (√xy &lt; ½(x + y) contradiction).</p>
+</div>
+</details>
+</section>
+<!-- ============ UNIT 2 ============ -->
+<section class="block" id="unit-2">
+<h2>Unit 2 — Functions</h2>
+<p class="lead">SL 2.1–2.11 plus AHL 2.12–2.16, no inverse trigonometric functions. The biggest unit — graphs, inverses and transformations dominate the teacher’s revision sets.</p>
+<details class="topic" data-keywords="straight line gradient intercept y = mx + c general form point gradient parallel perpendicular m1 m2 = -1" data-title="2.1 Equations of a straight line" data-unit="Unit 2" id="topic-2-1">
+<summary><span class="tog"></span><span class="num">2.1</span><span class="name">Equations of a straight line</span><span class="tag">SL</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Form</th><th>Equation</th><th>Reads off</th></tr>
+<tr><td>Gradient–intercept</td><td>y = mx + c</td><td>gradient m, y-intercept c</td></tr>
+<tr><td>General</td><td>ax + by + d = 0</td><td>rearrange for either intercept</td></tr>
+<tr><td>Point–gradient</td><td>y − y₁ = m(x − x₁)</td><td>line through (x₁, y₁) with gradient m</td></tr>
+</table>
+</div>
+<p><strong>Gradient between two points:</strong> m = (y₂ − y₁)/(x₂ − x₁). <strong>Parallel:</strong> m₁ = m₂. <strong>Perpendicular:</strong> m₁ × m₂ = −1.</p>
+<h3>Worked example</h3>
+<p>Line through (3, 1) perpendicular to y = 3x − 1.</p>
+<ul>
+<li>Perpendicular gradient: m = −1/3.</li>
+<li>y − 1 = −(1/3)(x − 3) → y = −x/3 + <strong>2</strong>.</li>
+<li>Check: at x = 3, y = −1 + 2 = 1 ✓ passes through the point.</li>
+</ul>
+<p>Gradient between (1, 5) and (4, 14): m = 9/3 = <strong>3</strong>.</p>
+<h3>Reading the general form</h3>
+<p>From ax + by + d = 0: the x-intercept is where y = 0 (x = −d/a), the y-intercept where x = 0 (y = −d/b), and the gradient is −a/b. Converting 2x + 3y − 6 = 0: y = (−2/3)x + 2 → gradient −2/3, y-intercept (0, 2). A <strong>perpendicular bisector</strong> combines three skills: midpoint from coordinates, perpendicular gradient from m₁m₂ = −1, then point–gradient form.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Geometry worksheets mix lines with area: find the equation of an axis of symmetry through midpoints, or a line through a pyramid’s vertex and base centre. Real contexts: gradients of roads, ramps, access ramps. HYE revision Q1-style quadrilateral problems chain midpoint → line equation → perpendicular condition → area. State the final equation in whatever form the question names — “give your answer in the form ax + by + d = 0” is a formatting mark, not a suggestion.</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.1; LMS “Geometry (SL)” Q2 (line through O and B); formula booklet SL 2.1.</p>
+</div>
+</details>
+<details class="topic" data-keywords="function domain range graph notation f(x) v(t) C(n) model inverse informal reflection y = x" data-title="2.2 Concept of a function, domain, range" data-unit="Unit 2" id="topic-2-2">
+<summary><span class="tog"></span><span class="num">2.2</span><span class="name">Concept of a function</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Function:</strong> a rule assigning to each input exactly one output. <strong>Domain:</strong> allowed inputs. <strong>Range:</strong> resulting outputs. Notation adapts to context: f(x), v(t) velocity, C(n) cost — a function is a <strong>mathematical model</strong> of the situation.</p>
+<h3>Worked example — domain and range</h3>
+<p>f(x) = √(2 − x):</p>
+<ul>
+<li>Domain: need 2 − x ≥ 0 → <strong>x ≤ 2</strong>.</li>
+<li>Range: √ outputs are ≥ 0 → <strong>f(x) ≥ 0</strong>.</li>
+<li>A graph settles the range instantly — sketch before answering.</li>
+</ul>
+<h3>The inverse idea (informal here, formal in 2.5)</h3>
+<p>Solving f(x) = 10 is the same as finding <strong>f⁻¹(10)</strong> — the inverse reverses the function. Graphically f⁻¹ is the <strong>reflection in y = x</strong>; consequently the domain of f⁻¹ equals the range of f.</p>
+<p>The <strong>vertical line test</strong> decides functionhood: any vertical line meets the graph at most once. A context model inherits real restrictions on its domain — v(t) for t ≥ 0 (no negative time), C(n) for positive integers n (no fractional tickets) — and examiners reward stating them.</p>
+<h3>Worked example — range from a graph</h3>
+<p>Given f with domain −6 ≤ x ≤ 5 and a graph reaching from y = −2 up to y = 4:</p>
+<ul>
+<li>Range of f: <strong>−2 ≤ f(x) ≤ 4</strong> — read off the y-extent actually attained.</li>
+<li>Therefore the domain of f⁻¹ is <strong>−2 ≤ x ≤ 4</strong>, by the reflection rule.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q10: given a graph of f, “state the domain of f⁻¹” → read the <strong>range</strong> of f off the y-axis. And “find x such that f⁻¹(2x − 7) = −3” → means f(−3) = 2x − 7 → read f(−3) from the graph, then solve the linear equation. Both are 1–3 mark parts that separate students who know the domain/range swap from those who guess.</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.2 (√(2 − x) example); HYE revision Q10; LMS “Functions AAHL (composite, inverse, domain and range)”.</p>
+</div>
+</details>
+<details class="topic" data-keywords="graph y = f(x) sketch draw transfer from technology screen to paper labelled axes sums differences" data-title="2.3 The graph of a function; sketching" data-unit="Unit 2" id="topic-2-3">
+<summary><span class="tog"></span><span class="num">2.3</span><span class="name">Graphs of functions</span><span class="tag">SL</span></summary>
+<div class="body">
+<p>The graph of y = f(x) is the set of points (x, f(x)). Two command terms, two standards:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Term</th><th>Standard expected</th></tr>
+<tr><td><strong>Sketch</strong></td><td>Correct general shape; label all key features — intercepts, asymptotes (with equations), max/min, vertex, end behaviour. Not to scale.</td></tr>
+<tr><td><strong>Draw</strong></td><td>Accurate: ruler for straight lines, points plotted to scale, smooth curves through them.</td></tr>
+</table>
+</div>
+<p><strong>Transferring from the GDC:</strong> choose a window that shows all key features, note the intercepts and turning points numerically, then redraw with <strong>labelled axes and key coordinates</strong>. Technology also graphs <strong>sums and differences</strong> of functions — e.g. enter y₁ + y₂ directly.</p>
+<p>The transfer protocol, step by step: (1) find the window in which every interesting event is visible; (2) read off intercepts, turning points and asymptote behaviour to 3 s.f.; (3) draw axes with a sensible scale (grid lines you can actually mark); (4) plot the key points; (5) join with a smooth curve — no ruler for curves, ruler for asymptotes if you draw them solid. What “labelled as appropriate” means in the command-term definition: enough information for someone to reconstruct the graph without you.</p>
+<div class="exam">
+<span class="label">Trap</span>
+<p>An unlabelled sketch loses the A marks even when the shape is right. Every sketch needs: axes labelled with letters and scale marks at the key points, asymptote equations written as “x = …” / “y = …”, and intercept coordinates. A GDC screenshot redrawn without the numbers is worth almost nothing.</p>
+</div>
+<div class="callout">
+<span class="label">Sketching order of operations</span>
+<p>1) domain restrictions → 2) intercepts → 3) asymptotes → 4) turning points → 5) end behaviour → 6) connect smoothly. This checklist works for every function family in Unit 2.</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.3 (draw vs sketch distinction in guidance); LMS “Sketching of graphs” + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="maximum minimum intercepts symmetry vertex zeros roots vertical horizontal asymptote intersection technology" data-title="2.4 Key features of graphs" data-unit="Unit 2" id="topic-2-4">
+<summary><span class="tog"></span><span class="num">2.4</span><span class="name">Key features of graphs</span><span class="tag">SL</span></summary>
+<div class="body">
+<p>Read from a graph or a GDC screen: <strong>maximum/minimum values; intercepts; symmetry; vertex; zeros of functions</strong> (same thing as <strong>roots of equations</strong>); vertical and horizontal asymptotes; intersections of two curves or lines.</p>
+<h3>Worked example — intersection</h3>
+<p>Find where y = x² meets y = 2x + 3:</p>
+<ul>
+<li>Set x² = 2x + 3 → x² − 2x − 3 = 0 → (x − 3)(x + 1) = 0.</li>
+<li>x = 3 or x = −1 → points <strong>(3, 9)</strong> and <strong>(−1, 1)</strong>.</li>
+</ul>
+<p>On the GDC: graph both, <strong>intersect</strong> twice — adjust the window to catch the second point.</p>
+<h3>Finding features without algebra</h3>
+<ul>
+<li><strong>Max/min:</strong> the GDC’s maximum/minimum commands give coordinates directly — report both x and y values to 3 s.f.</li>
+<li><strong>Zeros:</strong> the root/zero command; for y-intercepts just evaluate f(0).</li>
+<li><strong>Asymptotes:</strong> trace large |x| or scroll the table — f(x) = (3x − 2)/(2x + 1) settles toward 1.5, and the table explodes near x = −0.5: that is the vertical asymptote talking.</li>
+<li><strong>Symmetry:</strong> check f(−x) against f(x) numerically — equal values → y-axis symmetry; sign flip → origin symmetry.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>This is a P2/P3 workhorse: “find the coordinates of the points of intersection” and “find the maximum value of f” are 2–3 mark parts inside longer questions. Report coordinates to 3 s.f. and sketch what the screen showed. The language matters: <strong>zeros of the function</strong>, <strong>roots of the equation</strong> and <strong>x-intercepts of the graph</strong> are the same numbers — match the question’s wording.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>A default GDC window can hide a turning point or an asymptote crossing. Zoom out, use the table, and sanity-check: does the graph behave near x → ±∞ as the algebra predicts?</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.4; LMS “Solving using technology” + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="composite functions f of g identity function inverse one-to-one reflection y = x domain range" data-title="2.5 Composite and inverse functions" data-unit="Unit 2" id="topic-2-5">
+<summary><span class="tog"></span><span class="num">2.5</span><span class="name">Composite and inverse functions</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Composite:</strong> (f ∘ g)(x) = f(g(x)) — g acts <strong>first</strong>. The <strong>identity function</strong> id(x) = x satisfies (f ∘ f⁻¹)(x) = (f⁻¹ ∘ f)(x) = x.</p>
+<figure class="diagram">
+<svg aria-label="A function and its inverse reflected in the line y equals x" role="img" viewbox="0 0 760 340">
+<title>Function and inverse as reflections in y = x</title>
+<line class="svg-thin" x1="60" x2="620" y1="290" y2="290"></line>
+<line class="svg-thin" x1="110" x2="110" y1="330" y2="30"></line>
+<text class="svg-dim" x="610" y="308">x</text>
+<text class="svg-dim" x="90" y="40">y</text>
+<line class="svg-dash" x1="110" x2="350" y1="290" y2="50"></line>
+<text class="svg-dim" x="290" y="115">y = x</text>
+<line class="svg-accent" x1="110" x2="230" y1="290" y2="50"></line>
+<text class="svg-green" x="238" y="70">y = f(x) = 2x + 1</text>
+<line class="svg-line" x1="110" x2="510" y1="290" y2="90"></line>
+<text class="svg-text" x="400" y="155">y = f⁻¹(x) = (x − 1)/2</text>
+<circle cx="230" cy="50" fill="var(--accent)" r="4"></circle>
+<text class="svg-green" x="196" y="42">f(2) = 5</text>
+<circle cx="350" cy="170" fill="var(--ink)" r="4"></circle>
+<text class="svg-text" x="358" y="182">f⁻¹(5) = 2</text>
+<path class="svg-dash2" d="M 238 58 Q 294 92 342 162"></path>
+</svg>
+<figcaption>Every point (a, b) on f mirrors to (b, a) on f⁻¹ across y = x. Domain of f⁻¹ = range of f.</figcaption>
+</figure>
+<h3>Worked example 1 — composite</h3>
+<p>f(x) = (x + 3)/4, g(x) = 8x + 5. Show (g ∘ f)(x) = 2x + 11:</p>
+<ul>
+<li>(g ∘ f)(x) = g(f(x)) = 8·(x + 3)/4 + 5 = 2(x + 3) + 5 = <strong>2x + 11</strong> ✓</li>
+<li>Reverse order gives a different answer: (f ∘ g)(x) = (8x + 8)/4 = 2x + 2 — order matters.</li>
+</ul>
+<h3>Worked example 2 — inverse evaluation</h3>
+<p>f(x) = 4ˬ. Find f⁻¹(8) as a fraction p/q:</p>
+<ul>
+<li>Solve 4ˬ = 8 → 2²ˬ = 2³ → 2x = 3 → x = <strong>3/2</strong> ✓</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q1(b): given (g ∘ f)⁻¹(a) = 4, find a. Read it as (g ∘ f)(4) = a → a = g(f(4)) = 2(4) + 11 = <strong>19</strong>. Also Q9(d): domain of g ∘ f — the range of f must sit inside the domain of g; for g = ln x composed after f, require f(x) &gt; 0.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>(f ∘ g)(x) means <strong>g first</strong> — the innermost function acts first. And an inverse question is secretly a domain question: before writing f⁻¹, confirm f is one-to-one (or restrict the domain — that is AHL 2.14).</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.5; HYE revision Q1, Q9; LMS “Functions AAHL (composite, inverse, domain and range)” + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="quadratic parabola vertex axis of symmetry factored form vertex form y-intercept converting forms sketch" data-title="2.6 The quadratic function and its forms" data-unit="Unit 2" id="topic-2-6">
+<summary><span class="tog"></span><span class="num">2.6</span><span class="name">The quadratic function</span><span class="tag">SL</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Form</th><th>f(x) =</th><th>Reads off</th></tr>
+<tr><td>Standard</td><td>ax² + bx + c</td><td>y-intercept (0, c)</td></tr>
+<tr><td>Factored</td><td>a(x − p)(x − q)</td><td>roots (p, 0), (q, 0)</td></tr>
+<tr><td>Vertex</td><td>a(x − h)² + k</td><td>vertex (h, k), axis x = h</td></tr>
+</table>
+</div>
+<p><strong>Axis of symmetry:</strong> x = −b/(2a); in factored form it is midway between the roots. Candidates must convert freely between the three forms.</p>
+<p>Sketch checklist for any parabola: y-intercept; both x-intercepts (if real); vertex with coordinates; axis of symmetry as a dashed vertical; direction of opening (a &gt; 0 up, a &lt; 0 down). Five marks in Section A questions are routinely distributed across exactly those five features.</p>
+<figure class="diagram">
+<svg aria-label="Parabola showing roots, vertex, axis of symmetry and y-intercept" role="img" viewbox="0 0 760 340">
+<title>Key features of a parabola</title>
+<line class="svg-thin" x1="40" x2="480" y1="230" y2="230"></line>
+<line class="svg-thin" x1="80" x2="80" y1="330" y2="60"></line>
+<text class="svg-dim" x="468" y="248">x</text>
+<text class="svg-dim" x="88" y="60">y</text>
+<polyline class="svg-line" points="68,97 104,171 140,230 176,271 212,297 248,309 260,310 284,307 320,290 356,259 380,230 392,213 428,153 452,77"></polyline>
+<circle cx="140" cy="230" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="128" y="250">(p, 0)</text>
+<circle cx="380" cy="230" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="372" y="250">(q, 0)</text>
+<circle cx="260" cy="310" fill="var(--accent)" r="4"></circle>
+<text class="svg-green" x="270" y="325">V(h, k)</text>
+<line class="svg-dash" x1="260" x2="260" y1="90" y2="320"></line>
+<text class="svg-dim" x="268" y="100">axis x = h</text>
+<circle cx="80" cy="130" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="88" y="126">(0, c)</text>
+</svg>
+<figcaption>f(x) = (x − 1)(x − 5): roots 1 and 5, vertex (3, −4), y-intercept (0, 5), axis x = 3.</figcaption>
+</figure>
+<h3>Worked example — completing the square</h3>
+<p>f(x) = 5(x + 1)(x + 3). Write f(x) = a(x − h)² + k:</p>
+<ul>
+<li>Expand: 5(x² + 4x + 3).</li>
+<li>Complete the square: x² + 4x + 3 = (x + 2)² − 1.</li>
+<li>f(x) = <strong>5(x + 2)² − 5</strong> → a = 5, h = −2, k = −5.</li>
+<li>Vertex (−2, −5); y-intercept 5(1)(3) = 15 ✓; roots −1 and −3, axis midway at x = −2 ✓.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>This exact function is HYE revision Q6/13: convert forms, sketch with intercepts and vertex, then solve f(x) ≤ 40 → 5(x + 2)² ≤ 45 → (x + 2)² ≤ 9 → <strong>−5 ≤ x ≤ 1</strong>.</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.6; HYE revision Q6, Q13; formula booklet SL 2.6 (axis of symmetry).</p>
+</div>
+</details>
+<details class="topic" data-keywords="factorisation completing the square quadratic formula discriminant nature of roots two distinct equal no real roots inequality k" data-title="2.7 Quadratic equations, inequalities and the discriminant" data-unit="Unit 2" id="topic-2-7">
+<summary><span class="tog"></span><span class="num">2.7</span><span class="name">Quadratic equations and inequalities</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Quadratic formula:</strong> x = (−b ± √Δ)/2a with <strong>Δ = b² − 4ac</strong>. Solutions are roots or zeros. Solve by factorisation, completing the square, or the formula — all three must be fluent on P1.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Discriminant</th><th>Roots</th><th>Graph</th></tr>
+<tr><td>Δ &gt; 0</td><td>two distinct real roots</td><td>crosses x-axis twice</td></tr>
+<tr><td>Δ = 0</td><td>two equal real roots</td><td>touches x-axis at the vertex</td></tr>
+<tr><td>Δ &lt; 0</td><td>no real roots</td><td>entirely above or below the axis</td></tr>
+</table>
+</div>
+<h3>Worked example 1 — equation and inequality</h3>
+<p>Solve 5 − 4x − x² = 0, then 5 − 4x − x² &gt; 0.</p>
+<ul>
+<li>Rearrange: x² + 4x − 5 = 0 → (x + 5)(x − 1) = 0 → x = <strong>−5, 1</strong>.</li>
+<li>Inequality: the parabola opens downward (positive between the roots) → <strong>−5 &lt; x &lt; 1</strong>.</li>
+</ul>
+<h3>Worked example 2 — discriminant with a parameter</h3>
+<p>(k − 1)x² + 2x + (2k − 3) = 0 has real distinct roots. Find the range of k.</p>
+<ul>
+<li>Δ &gt; 0: 4 − 4(k − 1)(2k − 3) &gt; 0 → 1 − (k − 1)(2k − 3) &gt; 0.</li>
+<li>Expand: 1 − (2k² − 5k + 3) &gt; 0 → 2k² − 5k + 2 &lt; 0 → (2k − 1)(k − 2) &lt; 0.</li>
+<li><strong>½ &lt; k &lt; 2</strong> ✓ (check k = 1.5: Δ = 4 − 4(0.5)(0) = 4 &gt; 0 ✓; k = 0.4: Δ = 4 − 4(−0.6)(−2.2) &lt; 0 ✓).</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q3 and Q8 are exactly this pattern, sometimes with an extra twist (Q8b: both roots the same sign → sum = −k &gt; 0 and product = 15 − k &gt; 0 on top of Δ &gt; 0). State the discriminant condition <em>before</em> solving it — that is the M mark.</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.7 (3kx² + 2x + k example); HYE revision Q3, Q8, Q12; formula booklet SL 2.7.</p>
+</div>
+</details>
+<details class="topic" data-keywords="reciprocal 1/x self-inverse rational function asymptote vertical horizontal intercepts sketch hyperbola (ax+b)/(cx+d)" data-title="2.8 The reciprocal function and rational functions" data-unit="Unit 2" id="topic-2-8">
+<summary><span class="tog"></span><span class="num">2.8</span><span class="name">Reciprocal and rational functions</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Reciprocal function</strong> f(x) = 1/x, x ≠ 0: branches in the first and third quadrants, axes as asymptotes, and it is <strong>self-inverse</strong> — f(f(x)) = x.</p>
+<p><strong>Rational function</strong> f(x) = (ax + b)/(cx + d):</p>
+<ul>
+<li><strong>Vertical asymptote:</strong> solve cx + d = 0 → x = −d/c.</li>
+<li><strong>Horizontal asymptote:</strong> equal degrees → y = a/c.</li>
+<li><strong>x-intercept:</strong> solve ax + b = 0 (if it is not at the asymptote); <strong>y-intercept:</strong> b/d.</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Rational function with vertical and horizontal asymptotes and intercepts" role="img" viewbox="0 0 760 340">
+<title>Rational function (x+3)/(x-2) with asymptotes</title>
+<line class="svg-thin" x1="40" x2="700" y1="170" y2="170"></line>
+<line class="svg-thin" x1="250" x2="250" y1="330" y2="20"></line>
+<text class="svg-dim" x="688" y="188">x</text>
+<text class="svg-dim" x="258" y="34">y</text>
+<line class="svg-dash" x1="326" x2="326" y1="20" y2="330"></line>
+<text class="svg-dim" x="332" y="34">VA x = 2</text>
+<line class="svg-dash" x1="40" x2="700" y1="140" y2="140"></line>
+<text class="svg-dim" x="600" y="134">HA y = 1</text>
+<polyline class="svg-line" points="60,161 98,165 136,170 174,178 212,190 250,215 288,290 294,316"></polyline>
+<polyline class="svg-line" points="372,15 383,40 402,65 440,90 516,110 630,121"></polyline>
+<circle cx="136" cy="170" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="112" y="158">x-int (−3, 0)</text>
+<circle cx="250" cy="215" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="120" y="232">y-int (0, −1.5)</text>
+</svg>
+<figcaption>y = (x + 3)/(x − 2): asymptotes x = 2 and y = 1, x-intercept (−3, 0), y-intercept (0, −1.5). Each branch approaches both asymptotes.</figcaption>
+</figure>
+<h3>Worked example</h3>
+<p>f(x) = (3x − 2)/(2x + 1):</p>
+<ul>
+<li>Vertical asymptote: 2x + 1 = 0 → <strong>x = −½</strong>.</li>
+<li>Horizontal asymptote: <strong>y = 3/2</strong>.</li>
+<li>f(0) = <strong>−2</strong> (y-intercept); x-intercept: 3x − 2 = 0 → <strong>x = 2/3</strong>.</li>
+</ul>
+<p>Behaviour check near the vertical asymptote: as x → −½⁺, the denominator → 0⁺ so f → −∞ (numerator ≈ −3.5, positive denominator shrinking); as x → −½⁻, f → +∞. One sentence of behaviour plus labelled asymptotes turns a sketch into full marks. And the self-inverse claim for 1/x is one line: f(f(x)) = 1/(1/x) = x ✓.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q7 builds on this: g(x) = −f(x) for x ≥ 0 — the range of g is (−3/2, 2], read from the restricted graph. Restricted-domain ranges are a favourite 3-mark part. Q10 (2023 HYE P1) chains it into Section B: g(x) = (2x − 3)/(x − 2) → express as A + B/(x − 2), sketch, state asymptotes and intercepts, then compose with h(x) = √x and state the domain and range of h ∘ g.</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.8 (asymptote rules printed in guidance); HYE revision Q7; LMS “Reciprocal functions &amp; asymptotes”.</p>
+</div>
+</details>
+<details class="topic" data-keywords="exponential function graph logarithmic ln base a e inverse asymptote a^x = e^(x ln a) growth decay model" data-title="2.9 Exponential and logarithmic functions and their graphs" data-unit="Unit 2" id="topic-2-9">
+<summary><span class="tog"></span><span class="num">2.9</span><span class="name">Exponential and logarithmic functions</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Exponential:</strong> f(x) = aˬ (a &gt; 0), especially f(x) = eˬ. <strong>Logarithmic:</strong> f(x) = log₀ x (x &gt; 0), especially ln x. They are <strong>inverses of each other</strong>, and every base converts to e: <strong>aˬ = eˬ ln a</strong>.</p>
+<figure class="diagram">
+<svg aria-label="Exponential and logarithmic graphs as reflections in the line y equals x" role="img" viewbox="0 0 760 340">
+<title>y = e^x and y = ln x are inverses</title>
+<line class="svg-thin" x1="40" x2="560" y1="250" y2="250"></line>
+<line class="svg-thin" x1="110" x2="110" y1="330" y2="20"></line>
+<text class="svg-dim" x="548" y="268">x</text>
+<text class="svg-dim" x="116" y="34">y</text>
+<line class="svg-dash" x1="50" x2="350" y1="310" y2="10"></line>
+<text class="svg-dim" x="292" y="60">y = x</text>
+<polyline class="svg-accent" points="50,228 80,214 110,190 140,151 170,87 188,30"></polyline>
+<text class="svg-green" x="196" y="45">y = eˬ</text>
+<polyline class="svg-line" points="132,310 146,280 170,250 209,220 273,190 330,172"></polyline>
+<text class="svg-text" x="338" y="178">y = ln x</text>
+<circle cx="170" cy="87" fill="var(--accent)" r="4"></circle>
+<text class="svg-dim" x="148" y="76">(1, e)</text>
+<circle cx="273" cy="190" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="282" y="205">(e, 1)</text>
+</svg>
+<figcaption>eˬ has the x-axis as asymptote; ln x has the y-axis as asymptote. Each point reflects across y = x.</figcaption>
+</figure>
+<h3>Shape facts</h3>
+<ul>
+<li>aˬ with a &gt; 1: increasing, through (0, 1), asymptote y = 0 as x → −∞. 0 &lt; a &lt; 1: decreasing (decay).</li>
+<li>log₀ x: increasing for a &gt; 1, through (1, 0), asymptote x = 0, domain x &gt; 0.</li>
+<li>log₀ aˬ = x and a^(log₀ x) = x — the inverse pair in symbols.</li>
+</ul>
+<p>Worked micro-example: y = 2ˬ passes through (0, 1) and (3, 8); y = log₂ x passes through (1, 0) and (8, 3) — the swapped pairs confirm the reflection in y = x. Sketching either family means marking the intercept, one other point, and the asymptote: that is what “relevant features” means here.</p>
+<div class="exam">
+<span class="label">Exam application — the cooling model</span>
+<p>T = T₀e⁻ᵑᵗ with T₀ = 100, T(10) = 70 gives k = (1/10) ln(10/7) ≈ 0.0357. Sketch with the T-axis intercept at 100 and asymptote T = 0. The same model reappears in the STEAM coffee-cooling task and P2 modelling questions. When the question offers T = T₀aᵖ/⁶ instead, find a from e⁻ᵑ = a⁻¹ → a = e^(10k) — the aˬ = eˬ ln a bridge in action (a = 10/7 exact here).</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.9; Outlook exponential/logarithmic modelling worksheets + MS; HYE revision Q4 (cooling).</p>
+</div>
+</details>
+<details class="topic" data-keywords="solve equations graphically analytically substitution e^2x - 5e^x + 4 technology no analytic approach real-life applications" data-title="2.10 Solving equations graphically and analytically" data-unit="Unit 2" id="topic-2-10">
+<summary><span class="tog"></span><span class="num">2.10</span><span class="name">Solving equations</span><span class="tag">SL</span></summary>
+<div class="body">
+<p>Solve <strong>graphically</strong> (intersections), <strong>analytically</strong> (algebra), or <strong>with technology</strong> when no analytic method exists. The classic analytic device is a <strong>substitution</strong> that turns a mixed exponential into a quadratic.</p>
+<h3>Worked example — substitution</h3>
+<p>Solve e²ˬ − 5eˬ + 4 = 0.</p>
+<ul>
+<li>Let u = eˬ → u² − 5u + 4 = 0 → (u − 1)(u − 4) = 0.</li>
+<li>u = 1 → eˬ = 1 → <strong>x = 0</strong>; u = 4 → eˬ = 4 → <strong>x = ln 4 ≈ 1.39</strong> ✓</li>
+</ul>
+<p>Never divide by eˬ — it discards the x = 0 root.</p>
+<p>“Exact” answers stay exact: ln 4, 1 + √2, 3/2 — only decimalise when the question offers 3 s.f. Inverse questions in disguise: “find f⁻¹(8) for f(x) = 4ˬ” is just a solve in log clothing; take logs of both sides and finish with the requested form (p/q = 3/2 above came from 2²ˬ = 2³).</p>
+<h3>Worked example — technology only</h3>
+<p>4ˬ = 40 has no nice algebra on P1: x = log₄ 40 = ln 40 / ln 4 = <strong>2.66</strong> (3 s.f.), or intersect y = 4ˬ with y = 40 on the GDC and <strong>sketch the graph</strong> as working.</p>
+<h3>Worked example — real-life application</h3>
+<p>Cooling: T = 100e⁻ᵑᵗ with k = (1/10)ln(10/7). When does the water reach 50 °C?</p>
+<ul>
+<li>50 = 100e⁻ᵑᵗ → e⁻ᵑᵗ = ½ → kt = ln 2.</li>
+<li>t = ln 2 ÷ 0.03567… = <strong>19.4 minutes</strong> (≈ 1166 s) — answer to the nearest second if asked.</li>
+</ul>
+<div class="exam">
+<span class="label">Trap</span>
+<p>“Solve” means <em>all</em> solutions. Check the GDC window for a second intersection, and in applied questions reject roots outside the model’s domain (negative time, negative length).</p>
+</div>
+<p class="src">Source // IB AA guide SL 2.10 (e²ˬ − 5eˬ + 4 example in guidance); HYE revision Q4; LMS “Solving using technology” + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="transformations translations reflections stretches vertical horizontal composite order y = f(x)+b y = f(x-a) y = -f(x) y = f(-x) y = pf(x) y = f(qx)" data-title="2.11 Transformations of graphs" data-unit="Unit 2" id="topic-2-11">
+<summary><span class="tog"></span><span class="num">2.11</span><span class="name">Transformations of graphs</span><span class="tag">SL</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Target graph</th><th>Transformation of y = f(x)</th></tr>
+<tr><td>y = f(x) + b</td><td>translation <strong>b up</strong> (b &lt; 0: down)</td></tr>
+<tr><td>y = f(x − a)</td><td>translation <strong>a right</strong> (a &lt; 0: left) — inside changes act opposite</td></tr>
+<tr><td>y = −f(x)</td><td>reflection in the <strong>x-axis</strong></td></tr>
+<tr><td>y = f(−x)</td><td>reflection in the <strong>y-axis</strong></td></tr>
+<tr><td>y = p·f(x)</td><td>vertical stretch, scale factor <strong>p</strong></td></tr>
+<tr><td>y = f(qx)</td><td>horizontal stretch, scale factor <strong>1/q</strong></td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Base curve with translated, reflected and stretched images" role="img" viewbox="0 0 760 400">
+<title>Transformation family from one base curve</title>
+<line class="svg-thin" x1="30" x2="700" y1="220" y2="220"></line>
+<line class="svg-thin" x1="210" x2="210" y1="390" y2="30"></line>
+<text class="svg-dim" x="688" y="238">x</text>
+<text class="svg-dim" x="218" y="44">y</text>
+<polyline class="svg-line" points="70,333 105,262 140,220 175,200 210,198 245,206 280,220 315,234 350,243 385,240 420,220 455,178 490,108"></polyline>
+<text class="svg-text" x="498" y="104">y = f(x)</text>
+<polyline class="svg-accent" points="70,273 105,202 140,160 175,140 210,138 245,146 280,160 315,174 350,183 385,180 420,160 455,118 490,48"></polyline>
+<text class="svg-green" x="498" y="40">y = f(x) + 1</text>
+<polyline class="svg-dash" points="140,333 175,262 210,220 245,200 280,198 315,206 350,220 385,234 420,243 455,240 490,220 525,178 560,108"></polyline>
+<text class="svg-dim" x="568" y="100">y = f(x − 1)</text>
+<polyline class="svg-dash2" points="70,107 105,178 140,220 175,240 210,242 245,234 280,220 315,206 350,197 385,200 420,220 455,262 490,333"></polyline>
+<text class="svg-dim" x="498" y="330">y = −f(x)</text>
+<polyline class="svg-dash3" points="0,220 35,240 70,243 105,234 140,220 175,206 210,198 245,200 280,220 315,262 350,333"></polyline>
+<text class="svg-dim" x="130" y="352">y = f(−x)</text>
+</svg>
+<figcaption>One base curve, four images: f(x) + 1 shifts up; f(x − 1) shifts right; −f(x) flips in the x-axis; f(−x) flips in the y-axis.</figcaption>
+</figure>
+<h3>Worked example — describing a sequence</h3>
+<p>Describe transformations mapping y = x² onto y = 3(x − 1)² + 2:</p>
+<ul>
+<li>translate 1 right → (x − 1)²;</li>
+<li>vertical stretch, factor 3 → 3(x − 1)²;</li>
+<li>translate 2 up → +2. (Vertical and horizontal moves commute; stretches and shifts on the <em>same</em> axis do not — see 2.16 for f(ax + b).)</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q9(b.ii): describe the sequence taking y = g⁻¹(x) to y = f(x) — name each move with its direction and scale factor, in order. Sketching-of-graphs Q1: sketch y = [f(x)]² + 1 from a given f — track asymptotes and turning points through each move.</p>
+</div>
+<p>Stretch example: y = sin-free SL fare such as y = 3f(x) from y = f(x) multiplies every output by 3 — the graph elongates vertically, x-intercepts stay fixed. Horizontal: y = f(2x) compresses toward the y-axis by factor ½ (points at x = 2 land at x = 1). Fixed points are worth tracking: y-intercepts survive horizontal moves, x-intercepts survive vertical ones.</p>
+<p class="src">Source // IB AA guide SL 2.11; LMS “combined transformations” + MS; LMS “Sketching of graphs” + MS.</p>
+</div>
+</details>
+<details class="topic" data-keywords="polynomial zeros roots factors remainder theorem factor theorem sum product of roots Vieta cubic" data-title="2.12 Polynomial functions: factor and remainder theorems, sum and product of roots" data-unit="Unit 2" id="topic-2-12">
+<summary><span class="tog"></span><span class="num">2.12</span><span class="name">Polynomials: factor/remainder theorems</span><span class="tag">AHL</span></summary>
+<div class="body">
+<p><strong>Remainder theorem:</strong> dividing f(x) by (x − p) leaves remainder <strong>f(p)</strong>. <strong>Factor theorem:</strong> (x − p) is a factor ⟺ f(p) = 0. Roots, zeros and factors are the same information in three languages.</p>
+<h3>Worked example 1 — unknown coefficients (2023 HYE P1 Q1)</h3>
+<p>f(x) = x⁴ + px³ + qx + 5. Remainder 7 when divided by (x + 1); remainder 1 when divided by (x − 2):</p>
+<ul>
+<li>f(−1) = 1 − p − q + 5 = 7 → <strong>p + q = −1</strong>.</li>
+<li>f(2) = 16 + 8p + 2q + 5 = 1 → <strong>4p + q = −10</strong>.</li>
+<li>Subtract: 3p = −9 → <strong>p = −3, q = 2</strong> ✓</li>
+</ul>
+<h3>Worked example 2 — factorising a cubic</h3>
+<p>x³ − 3x² − 4x + 12: test x = 2 → 8 − 12 − 8 + 12 = 0 ✓, so (x − 2) is a factor. Divide: x² − x − 6 = (x − 3)(x + 2). Roots <strong>2, 3, −2</strong>.</p>
+<h3>Sum and product of roots</h3>
+<p>For Σᵣ₀ᵐ aᵣxᵣ = 0 (degree n):</p>
+<ul>
+<li>sum of roots = −aₙ₋₁/aₙ;   product = (−1)ⁿ a₀/aₙ.</li>
+<li>Quadratic x² + bx + c: sum = −b, product = c (dividing ax² + bx + c = 0 by a first).</li>
+<li>Check on the cubic above: sum 2 + 3 − 2 = 3 = −(−3)/1 ✓; product 2 × 3 × (−2) = −12 = (−1)³(12)/1 ✓.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Paper 3’s recurrence-relation task uses exactly this: α, β roots of x² − 3x − 1 = 0, so α + β = 3 and αβ = −1 power the whole sequence ₙₘ = (αⁿ − βⁿ)/(α − β). Know the identities cold.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 2.12; 2023 HYE P1 Q1; LMS “Remainder and Factor Theorem”, “Sum and product of roots”.</p>
+</div>
+</details>
+<details class="topic" data-keywords="rational function oblique slant asymptote division (ax+b)/(cx2+dx+e) (ax2+bx+c)/(dx+e) full sketch intercepts" data-title="2.13 Rational functions of AHL forms" data-unit="Unit 2" id="topic-2-13">
+<summary><span class="tog"></span><span class="num">2.13</span><span class="name">Rational functions (AHL forms)</span><span class="tag">AHL</span></summary>
+<div class="body">
+<p>Two AHL shapes beyond SL 2.8:</p>
+<ul>
+<li><strong>(ax + b)/(cx² + dx + e)</strong> — numerator degree smaller → <strong>horizontal</strong> asymptote y = 0; vertical asymptotes from each real zero of the denominator.</li>
+<li><strong>(ax² + bx + c)/(dx + e)</strong> — numerator one degree higher → an <strong>oblique (slant) asymptote</strong>, found by division.</li>
+</ul>
+<p>General degree rule: numerator degree &lt; denominator degree → HA y = 0; equal degrees → HA = ratio of leading coefficients (SL 2.8’s a/c); one more → oblique; two or more more → no linear asymptote (out of scope). The reciprocal function 1/x is the simplest case of the first family.</p>
+<h3>Worked example — oblique asymptote (HYE revision Q5)</h3>
+<p>f(x) = (2x² − 5x − 12)/(x + 2):</p>
+<ul>
+<li>Divide: (2x² − 5x − 12) ÷ (x + 2) = <strong>2x − 9 remainder 6</strong> → f(x) = 2x − 9 + 6/(x + 2).</li>
+<li>As x → ±∞ the 6/(x + 2) vanishes → oblique asymptote <strong>y = 2x − 9</strong>.</li>
+<li>Vertical asymptote <strong>x = −2</strong> (zero of the denominator).</li>
+<li>Intercepts from the original: 2x² − 5x − 12 = (2x + 3)(x − 4) → x = <strong>−3/2, 4</strong>; y-intercept (0, −6).</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q2 (AHL): y = 2/(x − 3) and y = m(x + 3) have no intersection — the discriminant of 2/(x−3) = m(x+3) must stay negative, 2m(x − 3)(x + 3) &lt; 0 style analysis → |m| &lt; 2/9. Rational graphs plus a line parameter: expect one such question.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>Take intercepts from the <strong>original</strong> fraction, not the divided form. And sketch both branches: state the asymptote equations and the intercepts — the marks are for the labels.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 2.13; HYE revision Q2, Q5; LMS “Rational functions”, “Reciprocal functions”.</p>
+</div>
+</details>
+<details class="topic" data-keywords="odd even function f(-x) = -f(x) f(-x) = f(x) periodic domain restriction inverse one-to-one self-inverse largest value a" data-title="2.14 Odd and even functions; inverse with domain restriction" data-unit="Unit 2" id="topic-2-14">
+<summary><span class="tog"></span><span class="num">2.14</span><span class="name">Odd/even functions; inverse with restriction</span><span class="tag">AHL</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Type</th><th>Test</th><th>Graph</th><th>Examples</th></tr>
+<tr><td><strong>Even</strong></td><td>f(−x) = f(x) for all x</td><td>symmetric about the y-axis</td><td>x², |x|, cos x</td></tr>
+<tr><td><strong>Odd</strong></td><td>f(−x) = −f(x) for all x</td><td>180° rotation symmetry about the origin</td><td>x³, 1/x, sin x, |x + 1| − |x − 1|</td></tr>
+</table>
+</div>
+<p>Classification “includes periodic functions” — the guide’s point is that sine is odd and cosine is even; <strong>inverse trigonometric functions are excluded from this HYE</strong>. √x is neither (domain is not symmetric).</p>
+<h3>Worked example — restricting the domain for an inverse</h3>
+<p>f(x) = e²ˬ − 6eˬ + 5. Find the largest a so that f has an inverse on x ≤ a:</p>
+<ul>
+<li>f′(x) = 2e²ˬ − 6eˬ = 2eˬ(eˬ − 3) → turning point where eˬ = 3, i.e. x = ln 3.</li>
+<li>For x ≤ ln 3 the function is one-to-one (decreasing side) → <strong>a = ln 3</strong> ✓</li>
+</ul>
+<p>Then f⁻¹ is found by the usual swap: u = eˬ, solve the quadratic in u, keep u ≤ 3, and x = ln u.</p>
+<h3>Self-inverse functions</h3>
+<ul>
+<li>f(x) = 1/x: f(f(x)) = x.   f(x) = a − x: f(a − x) = x.   SL 2.8’s 1/x already previewed this.</li>
+<li>f(x) = x² restricted to x ≥ 0 has inverse √x — restriction is what makes a non-one-to-one function invertible.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>P3’s modulus task asks “show f₁(x) = |x + 1| − |x − 1| is odd” — compute f(−x) = |−x + 1| − |−x − 1| = |x − 1| − |x + 1| = −f(x), and state the conclusion. Two lines, three marks.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 2.14; HYE revision Q3 (largest a); LMS “Even and odd functions”; LMS Paper 3 absolute functions.</p>
+</div>
+</details>
+<details class="topic" data-keywords="inequality g(x) &gt;= f(x) graphical analytic critical values sign chart cubic degree 3 technology" data-title="2.15 Solutions of g(x) &gt;= f(x)" data-unit="Unit 2" id="topic-2-15">
+<summary><span class="tog"></span><span class="num">2.15</span><span class="name">Inequalities g(x) ≥ f(x)</span><span class="tag">AHL</span></summary>
+<div class="body">
+<p>Solve <strong>g(x) ≥ f(x)</strong> two ways: <strong>graphically</strong> — where does the graph of g sit on or above f? — and <strong>analytically</strong> — move everything to one side, find critical values (the roots), then sign-chart. The syllabus expects analytic work for <strong>polynomials up to degree 3</strong> and technology for anything else. “Use of technology for these and other functions” means: for exponentials, logs or moduli, graph y = g(x) − f(x), find its zeros, and read the sign of the difference off the screen — then still write the answer as proper intervals.</p>
+<h3>Worked example</h3>
+<p>Solve x³ − 3x² − 4x + 12 ≥ 0 (the cubic from 2.12).</p>
+<ul>
+<li>Factor: (x − 2)(x − 3)(x + 2) ≥ 0 → critical values −2, 2, 3.</li>
+<li>Sign chart (leading term positive): x &lt; −2: −; −2 &lt; x &lt; 2: +; 2 &lt; x &lt; 3: −; x &gt; 3: +.</li>
+<li>Solution: <strong>−2 ≤ x ≤ 2 or x ≥ 3</strong> (equality included at the critical values).</li>
+</ul>
+<p>Verify: x = 0 → 12 ≥ 0 ✓; x = 2.5 → −1.1 ≤ 0 ✓ correctly excluded.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>HYE revision Q6(c): solve f(x) ≤ 40 for f(x) = 5(x + 1)(x + 3) — same machinery through vertex form: (x + 2)² ≤ 9 → −5 ≤ x ≤ 1. Q12 pushes it into log domain: f(x) = logᵑ(5 − 4x − x²) needs the inside positive before anything else.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>≥ means the endpoints are <strong>included</strong> — write closed intervals. And never multiply through by a negative without flipping the inequality; the sign chart avoids that risk entirely.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 2.15; HYE revision Q6, Q12; LMS “Rational inequality”.</p>
+</div>
+</details>
+<details class="topic" data-keywords="modulus absolute value |f(x)| f(|x|) 1/f(x) [f(x)]^2 f(ax+b) modulus equations inequalities piecewise" data-title="2.16 Graphs of modulus functions and related forms; modulus equations and inequalities" data-unit="Unit 2" id="topic-2-16">
+<summary><span class="tog"></span><span class="num">2.16</span><span class="name">Modulus and further graphs</span><span class="tag">AHL</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Graph</th><th>Effect on y = f(x)</th></tr>
+<tr><td>y = |f(x)|</td><td>parts below the x-axis reflect up; parts above stay</td></tr>
+<tr><td>y = f(|x|)</td><td>keep the x ≥ 0 half, mirror it to x &lt; 0 — result is even</td></tr>
+<tr><td>y = 1/f(x)</td><td>zeros of f → vertical asymptotes; f = ±1 fixed points; maxima ↔ minima</td></tr>
+<tr><td>y = [f(x)]²</td><td>below-axis parts reflect up (squaring); above-axis parts pull toward the axis</td></tr>
+<tr><td>y = f(ax + b)</td><td>combined horizontal move: factor first, e.g. f(2x + 6) = f(2(x + 3)) is a shift 3 left then a stretch factor ½</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Modulus graph with the negative part of a parabola reflected above the axis" role="img" viewbox="0 0 760 420">
+<title>y = |x² − 4| from y = x² − 4</title>
+<line class="svg-thin" x1="60" x2="700" y1="240" y2="240"></line>
+<line class="svg-thin" x1="380" x2="380" y1="400" y2="30"></line>
+<text class="svg-dim" x="688" y="258">x</text>
+<text class="svg-dim" x="388" y="44">y</text>
+<polyline class="svg-dash" points="188,53 230,173 260,240 290,293 320,330 350,353 380,360 410,353 440,330 470,293 500,240 530,173 572,53"></polyline>
+<text class="svg-dim" x="580" y="60">y = x² − 4</text>
+<polyline class="svg-accent" points="188,53 230,173 260,240 290,188 320,150 350,128 380,120 410,128 440,150 470,188 500,240 530,173 572,53"></polyline>
+<text class="svg-green" x="560" y="330">y = |x² − 4|</text>
+<circle cx="260" cy="240" fill="var(--accent)" r="4"></circle>
+<circle cx="500" cy="240" fill="var(--accent)" r="4"></circle>
+<text class="svg-dim" x="238" y="228">(−2, 0)</text>
+<text class="svg-dim" x="508" y="228">(2, 0)</text>
+<circle cx="380" cy="120" fill="var(--accent)" r="4"></circle>
+<text class="svg-dim" x="388" y="112">cusp (0, 4)</text>
+</svg>
+<figcaption>|f(x)| keeps the top half and reflects the bottom half up: the arch −2 ≤ x ≤ 2 flips into a cusp at (0, 4).</figcaption>
+</figure>
+<h3>Worked example — modulus equation and inequality</h3>
+<ul>
+<li>Solve |2x − 1| = 5: 2x − 1 = 5 or −5 → x = <strong>3</strong> or <strong>−2</strong> ✓</li>
+<li>Solve |3x − 1| &lt; 5: −5 &lt; 3x − 1 &lt; 5 → −4 &lt; 3x &lt; 6 → <strong>−4/3 &lt; x &lt; 2</strong> ✓</li>
+<li>|ax + b| &gt; c (c &gt; 0) is the opposite: outside the two critical values.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>P3’s modulus family fₙ(x) = Σ (|x + k| − |x − k|) is built from this table: rewrite as a <strong>piecewise function</strong> (case split at x = ±1, ±2, …), find the line-segment equations, then draw with technology. The sketching worksheet’s y = [f(x)]² + 1 uses the fourth row the same way.</p>
+</div>
+<div class="warn">
+<span class="label">Trap</span>
+<p>Squaring a modulus equation (|A| = |B| → A² = B²) is valid; squaring |A| = c when c &lt; 0 creates fake roots. Always check candidates in the original inequality.</p>
+</div>
+<p class="src">Source // IB AA guide AHL 2.16; LMS “Modulus functions”, “Modulus inequality”; LMS Paper 3 absolute functions; LMS “Sketching of graphs” Q1.</p>
+</div>
+</details>
+</section>
+<!-- ============ UNIT 3 ============ -->
+<section class="block" id="unit-3">
+<h2>Unit 3 — Geometry and trigonometry</h2>
+<p class="lead">SL 3.1–3.4 only: 3D solids, the sine/cosine rules with bearings, and radians with arcs and sectors. No unit circle, no identities — those are 3.5+ and out of scope.</p>
+<details class="topic" data-keywords="three dimensional distance midpoint sphere pyramid cone hemisphere volume surface area angle between line and plane right-angled triangle inside solids" data-title="3.1 3D geometry: distance, midpoint, solids, angles" data-unit="Unit 3" id="topic-3-1">
+<summary><span class="tog"></span><span class="num">3.1</span><span class="name">3D geometry: distance, midpoint, solids, angles</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Distance in 3D:</strong> d = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²). <strong>Midpoint:</strong> average the coordinates. The skill that carries the topic: <strong>find the right-angled triangle inside the solid</strong>.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Solid</th><th>Volume</th><th>Surface area</th></tr>
+<tr><td>Right-pyramid</td><td>V = ⅓Ah</td><td>base + triangular faces</td></tr>
+<tr><td>Right cone</td><td>V = ⅓πr²h</td><td>curved: πrl; total: πrl + πr²</td></tr>
+<tr><td>Sphere</td><td>V = (4/3)πr³</td><td>A = 4πr²</td></tr>
+<tr><td>Solid hemisphere</td><td>V = (2/3)πr³</td><td>total: 3πr² (curved 2πr² + base πr²)</td></tr>
+<tr><td>Combinations</td><td colspan="2">add/subtract pieces; a cone-on-cylinder or hemisphere-on-cube needs each part separately</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Cone with the right triangle formed by height, radius and slant height" role="img" viewbox="0 0 760 380">
+<title>Right triangle inside a cone</title>
+<ellipse class="svg-dash" cx="300" cy="300" rx="160" ry="40"></ellipse>
+<line class="svg-line" x1="300" x2="140" y1="40" y2="300"></line>
+<line class="svg-line" x1="300" x2="460" y1="40" y2="300"></line>
+<line class="svg-dash" x1="300" x2="300" y1="40" y2="300"></line>
+<line class="svg-thin" x1="300" x2="460" y1="300" y2="300"></line>
+<line class="svg-thin" x1="300" x2="316" y1="312" y2="312"></line>
+<line class="svg-thin" x1="316" x2="316" y1="312" y2="300"></line>
+<polygon fill="none" points="300,40 460,300 300,300" stroke="var(--accent)" stroke-width="1.5"></polygon>
+<text class="svg-text" x="278" y="180">h</text>
+<text class="svg-text" x="372" y="322">r</text>
+<text class="svg-text" x="180" y="150">l</text>
+<text class="svg-text" x="288" y="34">V</text>
+<text class="svg-text" x="290" y="330">O</text>
+<text class="svg-green" x="480" y="330">l² = h² + r²</text>
+<text class="svg-dim" x="480" y="352">V = ⅓πr²h · curved SA = πrl</text>
+</svg>
+<figcaption>Axis, radius and slant form a right triangle — every cone/pyramid question reduces to it. For a line–plane angle, use the line’s projection onto the plane.</figcaption>
+</figure>
+<h3>Worked example 1 — sphere from a diameter (2026-style)</h3>
+<p>A(−3, 6, 4) and B(−1, 2, −2) are ends of a diameter:</p>
+<ul>
+<li>Centre C = midpoint = (−2, 4, 1).</li>
+<li>AB = √(2² + 4² + 6²) = √56 = 2√14 → radius r = √14.</li>
+<li>Volume = (4/3)π(√14)³ = (4/3)π·14√14 ≈ <strong>219 cm³</strong> (3 s.f.).</li>
+</ul>
+<h3>Worked example 2 — line and base angle</h3>
+<p>Right pyramid, square base side 5, apex V(1, 7, 0), base centre X(−3, 4, 2):</p>
+<ul>
+<li>VX = √(4² + 3² + 2²) = √29 ≈ 5.39 — the height is the vertical part, 2.</li>
+<li>Half-diagonal of the base = 5√2/2 ≈ 3.54.</li>
+<li>Angle of edge VC above the base plane: tan θ = 2/3.54 → θ ≈ <strong>29.5°</strong> ✓</li>
+</ul>
+<div class="exam">
+<span class="label">Trap</span>
+<p>Only right-angled trigonometry is used with 3D shapes (guide’s explicit rule). Cone surface area wants the <strong>slant</strong> l = √(h² + r²), not h. Hemisphere total surface = curved + flat circular face.</p>
+</div>
+<p class="src">Source // IB AA guide SL 3.1; LMS “Trig (Unit 3-3.1) qns” + MS (sphere, pyramid, hemisphere, monument cone); formula booklet SL 3.1.</p>
+</div>
+</details>
+<details class="topic" data-keywords="sine rule cosine rule right angled trigonometry tangent ratios area 1/2 ab sin C ambiguous case not required" data-title="3.2 Sine rule, cosine rule, area of a triangle" data-unit="Unit 3" id="topic-3-2">
+<summary><span class="tog"></span><span class="num">3.2</span><span class="name">Right and non-right angled trigonometry</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Right-angled:</strong> sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent. <strong>Non-right-angled:</strong></p>
+<div class="tablewrap">
+<table>
+<tr><th>Rule</th><th>Formula</th><th>Use when</th></tr>
+<tr><td>Sine rule</td><td>a/sinA = b/sinB = c/sinC</td><td>one side + its opposite angle known (AAS/SSA non-ambiguous)</td></tr>
+<tr><td>Cosine rule</td><td>c² = a² + b² − 2ab·cosC;  cosC = (a² + b² − c²)/2ab</td><td>two sides + included angle, or all three sides</td></tr>
+<tr><td>Area</td><td>A = ½ab·sinC</td><td>two sides + included angle</td></tr>
+</table>
+</div>
+<p>The <strong>ambiguous case</strong> of the sine rule is explicitly not required at SL 3.2.</p>
+<p>Choosing the tool: know two sides and the angle <em>between</em> them, or all three sides? <strong>Cosine rule.</strong> Know a matching side–angle pair? <strong>Sine rule.</strong> Need an angle from three sides? Use the rearranged cosine rule, cosC = (a² + b² − c²)/2ab. Degrees mode for all triangle work on the GDC — and label the triangle’s vertices A, B, C against sides a, b, c (opposite) before substituting; most wrong answers here are mislabelled sides, not wrong trigonometry.</p>
+<h3>Worked example</h3>
+<p>Triangle: a = 8, b = 5, C = 60°.</p>
+<ul>
+<li>Cosine rule: c² = 64 + 25 − 2(8)(5)cos60° = 89 − 40 = 49 → c = <strong>7</strong>.</li>
+<li>Area = ½(8)(5)sin60° = 20 × (√3/2) = 10√3 ≈ <strong>17.3 cm²</strong>.</li>
+</ul>
+<p>Sine-rule version: A = 40°, B = 60°, a = 12 → b = 12 sin60°/sin40° ≈ <strong>16.2</strong> (3 s.f.).</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>The 2026-style sphere question chains both rules inside 3D: with AP = 5, BP = 4 in triangle BAP, find angle BÂP by the cosine rule (44.4°… via cos = (7² + 5² − 4²)/(2·7·5)) then the area ½·5·4·sin(angle). Sketch well-labelled diagrams — the guide demands it and the marks follow the labels.</p>
+</div>
+<p class="src">Source // IB AA guide SL 3.2; LMS “Sine and Cosine Rules”; LMS “Trig (Unit 3-3.1) qns” + MS; formula booklet SL 3.2.</p>
+</div>
+</details>
+<details class="topic" data-keywords="bearings navigation elevation depression labelled diagram three figures north Pythagoras applied problems" data-title="3.3 Applications of trigonometry: bearings, elevation and depression" data-unit="Unit 3" id="topic-3-3">
+<summary><span class="tog"></span><span class="num">3.3</span><span class="name">Applications: bearings, elevation, depression</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Bearing:</strong> the direction measured <strong>clockwise from north</strong>, written in three figures (030°, 120°, 204°). <strong>Angle of elevation:</strong> up from the horizontal at the observer. <strong>Angle of depression:</strong> down from the horizontal — equal to the elevation from the other end (alternate angles).</p>
+<figure class="diagram">
+<svg aria-label="Journey with two bearings, north arrows and the resulting triangle" role="img" viewbox="0 0 760 380">
+<title>Bearings journey P to Q to R</title>
+<line class="svg-line" x1="150" x2="214" y1="320" y2="209"></line>
+<line class="svg-line" x1="214" x2="366" y1="209" y2="297"></line>
+<line class="svg-dash2" x1="150" x2="366" y1="320" y2="297"></line>
+<line class="svg-thin" x1="150" x2="150" y1="320" y2="240"></line>
+<polygon fill="var(--ink)" points="150,240 146,250 154,250"></polygon>
+<text class="svg-dim" x="142" y="232">N</text>
+<line class="svg-thin" x1="214" x2="214" y1="209" y2="130"></line>
+<polygon fill="var(--ink)" points="214,130 210,140 218,140"></polygon>
+<text class="svg-dim" x="206" y="122">N</text>
+<path class="svg-accent" d="M 150,290 A 30 30 0 0 1 165,294" fill="none"></path>
+<text class="svg-dim" x="163" y="286">030°</text>
+<path class="svg-accent" d="M 214,173 A 36 36 0 0 1 245,227" fill="none"></path>
+<text class="svg-dim" x="238" y="200">120°</text>
+<polygon fill="none" points="208,219.4 218.4,225.4 224.4,215" stroke="var(--ink)"></polygon>
+<text class="svg-text" x="138" y="336">P</text>
+<text class="svg-text" x="208" y="203">Q</text>
+<text class="svg-text" x="372" y="305">R</text>
+<text class="svg-dim" x="150" y="264">40 km</text>
+<text class="svg-dim" x="290" y="246">55 km</text>
+<text class="svg-green" x="230" y="340">PR = √(40² + 55²) = 68.0 km</text>
+</svg>
+<figcaption>Bearings 030° then 120° differ by 90°, so the change of direction makes angle PQR = 90° — always draw the north arrows to see it.</figcaption>
+</figure>
+<h3>Worked example</h3>
+<p>A ship sails 40 km from P on bearing 030°, then 55 km from Q on bearing 120°. Find PR.</p>
+<ul>
+<li>North arrows show the turn: 120° − 30° = 90°, so the interior angle at Q is 90°.</li>
+<li>PR = √(40² + 55²) = √4625 = <strong>68.0 km</strong> (3 s.f.).</li>
+<li>Bearing of R from P: 30° + arctan(55/40) = 30° + 54.0° ≈ <strong>084°</strong>.</li>
+</ul>
+<h3>Elevation example — the cone monument</h3>
+<p>Monument: right cone, height 20 m. Oliver’s eye 1.8 m high, 5 m from the base, elevation to the vertex 58°:</p>
+<ul>
+<li>tan 58° = (20 − 1.8)/(r + 5) → r + 5 = 18.2/1.6003 = 11.37.</li>
+<li>Radius r ≈ <strong>6.37 m</strong>; volume = ⅓πr²h ≈ 269 m³.</li>
+</ul>
+<div class="exam">
+<span class="label">Trap</span>
+<p>“Bearing of C from B” is measured at B with B’s north arrow — reversing the journey changes the bearing (add/subtract 180° from the reverse direction). Elevation/depression always references the <strong>horizontal</strong> through the eye, not the ground.</p>
+</div>
+<p class="src">Source // IB AA guide SL 3.3 (bearings in guidance); LMS “Sine and Cosine Rules” Q3 (towns A, B, C); LMS “Trig (Unit 3-3.1) qns” Q4 (monument).</p>
+</div>
+</details>
+<details class="topic" data-keywords="circle radian measure arc length sector area exact multiples of pi segment perimeter degrees conversion l = r theta" data-title="3.4 The circle: radian measure, arc length, sector area" data-unit="Unit 3" id="topic-3-4">
+<summary><span class="tog"></span><span class="num">3.4</span><span class="name">The circle: radians, arcs, sectors</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Radians:</strong> 180° = π rad, so degrees × π/180 → radians; radians × 180/π → degrees. Expect exact multiples of π (135° = 3π/4) or decimals. Useful exact anchors: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 270° = 3π/2. A radian is the angle subtended by an arc equal in length to the radius — which is exactly why l = rθ works with no conversion constant.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Quantity</th><th>Formula (θ in radians)</th></tr>
+<tr><td>Arc length</td><td>l = rθ</td></tr>
+<tr><td>Sector area</td><td>A = ½r²θ</td></tr>
+<tr><td>Sector perimeter</td><td>2r + l</td></tr>
+<tr><td>Segment area</td><td>½r²(θ − sin θ) — sector minus triangle</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Sector with radius, angle theta, highlighted arc" role="img" viewbox="0 0 760 340">
+<title>Arc and sector of a circle</title>
+<circle class="svg-dash" cx="250" cy="200" r="120"></circle>
+<path d="M 250,200 L 370,200 A 120 120 0 0 0 270.8,81.8 Z" fill="var(--hl)" stroke="none"></path>
+<line class="svg-line" x1="250" x2="370" y1="200" y2="200"></line>
+<line class="svg-line" x1="250" x2="270.8" y1="200" y2="81.8"></line>
+<path class="svg-accent" d="M 370,200 A 120 120 0 0 0 270.8,81.8" fill="none"></path>
+<text class="svg-dim" x="306" y="192">r</text>
+<text class="svg-text" x="278" y="180">θ</text>
+<text class="svg-green" x="352" y="108">arc l = rθ</text>
+<text class="svg-dim" x="292" y="232">sector A = ½r²θ</text>
+<text class="svg-text" x="238" y="216">O</text>
+</svg>
+<figcaption>The arc is the curved boundary of the sector. Both formulas demand θ in radians — convert before substituting.</figcaption>
+</figure>
+<h3>Worked example</h3>
+<p>r = 5 cm, θ = 0.8 rad:</p>
+<ul>
+<li>Arc l = 5 × 0.8 = <strong>4 cm</strong>.</li>
+<li>Sector area = ½(25)(0.8) = <strong>10 cm²</strong>.</li>
+<li>Sector perimeter = 2r + l = 10 + 4 = <strong>14 cm</strong>.</li>
+</ul>
+<p>If the angle arrives in degrees (say 72°): convert first — 72° = 72π/180 = 1.257 rad — then apply the formulas.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>The logo question (arc length and sector sheet): a rectangle with two equal circular <strong>segments</strong> removed gives area 13.4 = rectangle − 2 × ½r²(θ − sin θ) — solve for θ with the GDC. Segment = sector − triangle is the bridge. Perimeter questions want 2r + l (two radii plus the arc) — forgetting a radius is the standard leak.</p>
+</div>
+<p class="src">Source // IB AA guide SL 3.4; LMS “Arc length and sector (SL)” + MS; formula booklet SL 3.4.</p>
+</div>
+</details>
+</section>
+<!-- ============ TOOLKIT ============ -->
+<section class="block" id="tools">
+<h2>Toolkit — proof workshop</h2>
+<p class="lead">The four proof templates, each with a full worked model. De-duplicated from 1.6 and 1.15; AHL marks live here.</p>
+<details class="topic" data-keywords="proof template induction base case hypothesis step conclusion contradiction assumption counterexample identity divisibility" data-title="Proof workshop: LHS to RHS, induction, contradiction, counterexample" data-unit="Toolkit" id="tool-proof">
+<summary><span class="tog"></span><span class="num">P1</span><span class="name">Proof workshop — four templates</span><span class="tag">SL 1.6 · AHL 1.15</span></summary>
+<div class="body">
+<h3>1 · Deductive LHS → RHS (SL 1.6)</h3>
+<p>Transform the left-hand side into the right-hand side with legal algebra. Use ≡ for identities. Never manipulate the target.</p>
+<p>Model: show 1/(m + 1) + 1/(m(m + 1)) ≡ 1/m:</p>
+<ul>
+<li>LHS = m/[m(m + 1)] + 1/[m(m + 1)] = (m + 1)/[m(m + 1)] = 1/m = RHS ✓</li>
+<li>Check with m = 4: 1/5 + 1/20 = 0.25 = 1/4 ✓</li>
+</ul>
+<h3>2 · Mathematical induction (AHL 1.15)</h3>
+<p>Four fixed steps. Model: prove 5²ⁿ − 2³ⁿ is divisible by 17 for all n ∈ ℤ⁺.</p>
+<ul>
+<li><strong>Base:</strong> n = 1: 5² − 2³ = 25 − 8 = 17 ✓ divisible by 17.</li>
+<li><strong>Hypothesis:</strong> assume true for n = k: 5²ᵑ − 2³ᵑ = 17m, m ∈ ℤ.</li>
+<li><strong>Step:</strong> for n = k + 1:<br/>
+          5²ᵖ⁺¹ − 2³ᵖ⁺¹ = 25·5²ᵑ − 8·2³ᵑ<br/>
+          = 25(5²ᵑ − 2³ᵑ) + 25·2³ᵑ − 8·2³ᵑ<br/>
+          = 25(17m) + 17·2³ᵑ — divisible by 17, and the hypothesis was used ✓</li>
+<li><strong>Conclusion:</strong> true for n = 1, and truth for n = k implies truth for n = k + 1; therefore, by induction, true for all n ∈ ℤ⁺.</li>
+</ul>
+<h3>3 · Contradiction (AHL 1.15)</h3>
+<p>Assume the <strong>negation</strong> (say “assume … is true” — the mark schemes demand an assumption word), derive an impossibility, conclude the original claim.</p>
+<p>Model: prove log₂ 5 is irrational.</p>
+<ul>
+<li>Assume log₂ 5 = p/q with p, q ∈ ℤ⁺, fraction in lowest terms.</li>
+<li>Then 2ᵖ/ᵗ = 5 → 2ᵖ = 5ᵗ.</li>
+<li>Left side even, right side odd — impossible. Contradiction.</li>
+<li>Hence log₂ 5 is irrational ✓</li>
+</ul>
+<p>Same pattern: √2 irrational (even = odd after squaring), “p² − 8q − 11 ≠ 0 for integers p, q” (parity of squares mod 8), “if a² + b² is divisible by 4 then a, b cannot both be odd”, Euclid’s infinite primes.</p>
+<h3>4 · Counterexample (AHL 1.15)</h3>
+<p>One example that kills a “for all” claim — plus the <strong>reason</strong> it kills it.</p>
+<p>Model: disprove “n² + 41n + 41 is prime for all n ∈ ℕ”.</p>
+<ul>
+<li>Take n = 41: the value is 41² + 41·41 + 41 = 41(41 + 41 + 1) = 41 × 83.</li>
+<li>This is composite (two factors greater than 1), so the claim is false ✓</li>
+<li>(Guide example: “x² + y² = 10 has no positive integer solutions” dies the same way — x = 1, y = 3 gives 1 + 9 = 10.)</li>
+</ul>
+<div class="exam">
+<span class="label">Where each appears</span>
+<p>P1 short section loves a contradiction one-liner; Section B and P3 love full induction on a sequence or self-composite function. The induction <strong>step must use the hypothesis</strong> and the <strong>conclusion sentence must be written</strong> — both are separate marks.</p>
+</div>
+<p class="src">Source // IB AA guide SL 1.6, AHL 1.15; LMS “Mathematical Induction” + MS; Outlook Induction WS 1–2; midterm P2 MS (√xy proof); LMS Paper 3 sets (induction on fₙ).</p>
+</div>
+</details>
+</section>
+<!-- ============ FORMULA SHEET ============ -->
+<section class="block" id="formulae">
+<h2>Formula sheet — one-screen revision</h2>
+<p class="lead">Everything in the official booklet that this HYE can touch. The booklet itself is provided in every paper — this table is for remembering what is in it and where.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Area</th><th>Formula</th></tr>
+<tr><td>Arithmetic nth term</td><td>uₙ = u₁ + (n − 1)d</td></tr>
+<tr><td>Arithmetic sum</td><td>Sₙ = (n/2)(2u₁ + (n − 1)d) = (n/2)(u₁ + uₙ)</td></tr>
+<tr><td>Geometric nth term</td><td>uₙ = u₁rⁿ⁻¹</td></tr>
+<tr><td>Geometric sum</td><td>Sₙ = u₁(rⁿ − 1)/(r − 1)</td></tr>
+<tr><td>Infinite geometric sum</td><td>S∞ = u₁/(1 − r),  |r| &lt; 1</td></tr>
+<tr><td>Compound interest</td><td>FV = PV(1 + r/100k)^(kn)</td></tr>
+<tr><td>Log definition</td><td>aˬ = b ⇔ x = log₀ b</td></tr>
+<tr><td>Log laws</td><td>log₀ xy = log₀ x + log₀ y · log₀(x/y) = log₀ x − log₀ y · log₀ xᵐ = m log₀ x · log₀ x = log₁x / log₁a</td></tr>
+<tr><td>Exponential ↔ e</td><td>aˬ = eˬ ln a · log₀ aˬ = x</td></tr>
+<tr><td>Binomial theorem</td><td>(a + b)ⁿ = aⁿ + ⁿC₁aⁿ⁻¹b + … + bⁿ;  ⁿCᵣ = n!/(r!(n − r)!)</td></tr>
+<tr><td>Permutations (AHL 1.10)</td><td>ⁿPᵣ = n!/(n − r)!</td></tr>
+<tr><td>Straight line</td><td>y = mx + c · y − y₁ = m(x − x₁) · m = (y₂ − y₁)/(x₂ − x₁) · parallel m₁ = m₂ · perpendicular m₁m₂ = −1</td></tr>
+<tr><td>Quadratic</td><td>x = (−b ± √(b² − 4ac))/2a · Δ = b² − 4ac · axis x = −b/2a</td></tr>
+<tr><td>Sum/product of roots (AHL 2.12)</td><td>Σaᵣxᵣ = 0: sum = −aₙ₋₁/aₙ, product = (−1)ⁿa₀/aₙ; quadratic: −b/a and c/a</td></tr>
+<tr><td>Rational (ax+b)/(cx+d)</td><td>VA x = −d/c · HA y = a/c (SL 2.8); degrees differ → oblique by division (AHL 2.13)</td></tr>
+<tr><td>Odd / even (AHL 2.14)</td><td>even f(−x) = f(x) · odd f(−x) = −f(x)</td></tr>
+<tr><td>3D distance &amp; midpoint</td><td>d = √((x₂−x₁)² + (y₂−y₁)² + (z₂−z₁)²) · M = ((x₁+x₂)/2, …)</td></tr>
+<tr><td>Volumes</td><td>pyramid ⅓Ah · cone ⅓πr²h · sphere (4/3)πr³ · hemisphere (2/3)πr³</td></tr>
+<tr><td>Surface areas</td><td>sphere 4πr² · curved cone πrl · solid hemisphere 3πr²</td></tr>
+<tr><td>Sine rule</td><td>a/sinA = b/sinB = c/sinC</td></tr>
+<tr><td>Cosine rule</td><td>c² = a² + b² − 2ab·cosC · cosC = (a² + b² − c²)/2ab</td></tr>
+<tr><td>Triangle area</td><td>A = ½ab·sinC</td></tr>
+<tr><td>Arc &amp; sector</td><td>l = rθ · A = ½r²θ · segment ½r²(θ − sinθ) · 180° = π rad</td></tr>
+</table>
+</div>
+<p class="src">Source // Mathematics: Analysis and Approaches formula booklet (first examinations 2021), Topics 1–3 and prior learning; AHL 1.10 and AHL 2.12 HL-only pages.</p>
+</section>
+<section class="block" id="sources">
+<h2>Sources &amp; how this was built</h2>
+<ul>
+<li><strong>Scope and logistics:</strong> <em>Grade 11 HYE Syllabus Focus (Final) 2026–27</em> and <em>HYE Timetable G11 2026–27 (Final)</em> — Kingsley C (IBDP Coordinator) mails, 06 Nov and 27 Nov 2026. AAHL row: SL 1.1–1.9, AHL 1.10/1.11/1.15; SL 2.1–2.11, AHL 2.12–2.16 (no inverse trig fns); SL 3.1–3.4; P1/P2 80 marks/90 min, P3 30 marks/one task/45 min.</li>
+<li><strong>Official guides:</strong> <em>IB Mathematics: Analysis and Approaches guide</em> (first assessment 2021) — syllabus content, assessment objectives, command-term glossary; <em>Mathematics AA formula booklet</em> (v1.0).</li>
+<li><strong>Teacher materials (Indus LMS + Outlook, archived in this repo):</strong> sequences and series sets (P1/P2 style, AP+GP combined), <em>Financial Mathematics</em> + MS, <em>Binomial AAHL</em> + MS, <em>Binomial theorem — negative and fractional index</em> + MS, <em>Partial fractions</em> (Outlook), <em>Mathematical Induction</em> + MS and Induction WS 1–2, <em>Functions 2.1–2.6 Practice</em> + MS, <em>Reciprocal functions &amp; asymptotes</em>, <em>Even and odd functions</em> (Haese HL2 Ch. 6 OCR), <em>Remainder and Factor Theorem</em>, <em>Sum and product of roots</em>, <em>combined transformations</em>, <em>modulus functions/inequality</em>, <em>rational inequality</em>, <em>Solving using technology</em> + MS, <em>Exponential/Logarithmic modelling</em> + MS, <em>Geometry (SL)</em>, <em>Arc length and sector (SL)</em>, <em>Sine and Cosine Rules</em>, <em>Trig (Unit 3-3.1) qns</em> + MS, <em>Permutations &amp; combinations 2025</em> + MS.</li>
+<li><strong>HYE-specific teacher sets:</strong> <em>Unit 2 (HL and SL)</em> [201 marks], <em>Sketching of graphs</em> [77 marks], <em>functions AAHL (composite, inverse, domain and range)</em> [231 marks] — all with mark schemes; <em>Paper 3</em>: <em>Gr 11 paper 3 AAHL_HYE</em> + MS (self-composite linear functions), <em>paper 3 recurrence relations</em> + MS, <em>paper 3 absolute functions</em>.</li>
+<li><strong>Past school papers:</strong> 2023 AAHL HYE P1/P2/P3 question papers and mark schemes (P1 Q1 remainder theorem, Q10 inverse/rational functions verified here); <em>Grade 11 AAHL Mid-Term October 2026</em> P1/P2 marking schemes (teacher Nandakumar Mukundan, per the repo’s mail sweep of 15 Nov 2026) — binomial negative/fractional index, sequence/series parts, √xy contradiction proof.</li>
+<li><strong>Textbooks:</strong> Haese &amp; Harris <em>Mathematics: Analysis and Approaches HL 2</em> (2019), <em>AA SL 2</em>, <em>Core Topics SL 1</em> (2019).</li>
+</ul>
+<div class="warn">
+<span class="label">Confirm with the teacher</span>
+<p>Paper 3 format (30 marks / one task) is the school’s own — the official IB AA HL P3 is 55 marks over two tasks; the 2023 school P3 was 25 marks. Unit circle, exact values and identities (SL 3.5–3.6) are outside the printed scope (Unit 3 stops at 3.4) — confirm before revising them. P1 is non-calculator in every school paper found; if that changes, P1 strategy needs a day of GDC drill instead.</p>
+</div>
+</section>
+
+</main>
+  </div>
+</section>
+
+<section class="view" id="v-formulas" aria-labelledby="t-formulas">
+  <h2 style="margin-bottom:10px">Formula booklet</h2>
+  <div class="blinks" id="fblinks"></div>
+  <div class="fsheet"><h2 style="margin-bottom:4px">Typed sheet</h2><p class="soft" style="margin:0 0 6px">The formulas that matter for DP1, typeset. Check them against the booklet.</p><div class="notes" id="fsheet"><section class="block"><h2>Prior learning</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th></tr>
+<tr><td>Area of a parallelogram / triangle</td><td>\(A = bh\), \(A = \tfrac12 bh\)</td></tr>
+<tr><td>Area of a trapezoid</td><td>\(A = \tfrac12(a+b)h\)</td></tr>
+<tr><td>Circle</td><td>\(A = \pi r^2\), \(C = 2\pi r\)</td></tr>
+<tr><td>Distance between two points</td><td>\(d = \sqrt{(x_1-x_2)^2 + (y_1-y_2)^2}\)</td></tr>
+<tr><td>Midpoint</td><td>\(\left(\dfrac{x_1+x_2}{2}, \dfrac{y_1+y_2}{2}\right)\)</td></tr>
+</table></div></section>
+<section class="block"><h2>Topic 1: Number and algebra</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th><th>Level</th></tr>
+<tr><td>Arithmetic sequence</td><td>\(u_n = u_1 + (n-1)d\), \(S_n = \tfrac n2\left(2u_1 + (n-1)d\right) = \tfrac n2(u_1 + u_n)\)</td><td>SL</td></tr>
+<tr><td>Geometric sequence</td><td>\(u_n = u_1 r^{n-1}\), \(S_n = \dfrac{u_1(r^n - 1)}{r-1} = \dfrac{u_1(1-r^n)}{1-r},\ r\ne1\)</td><td>SL</td></tr>
+<tr><td>Infinite geometric series</td><td>\(S_\infty = \dfrac{u_1}{1-r},\ |r|&lt;1\)</td><td>SL</td></tr>
+<tr><td>Compound interest</td><td>\(FV = PV\left(1 + \dfrac{r}{100k}\right)^{kn}\)</td><td>SL</td></tr>
+<tr><td>Exponents and logs</td><td>\(a^x = b \iff x = \log_a b\), \(a^x = e^{x\ln a}\), \(\log_a a^x = x = a^{\log_a x}\)</td><td>SL</td></tr>
+<tr><td>Laws of logs</td><td>\(\log_a xy = \log_a x + \log_a y\), \(\log_a \tfrac xy = \log_a x - \log_a y\), \(\log_a x^m = m\log_a x\), \(\log_b x = \dfrac{\log_a x}{\log_a b}\)</td><td>SL</td></tr>
+<tr><td>Binomial theorem</td><td>\((a+b)^n = a^n + \binom n1 a^{n-1}b + \dots + \binom nr a^{n-r}b^r + \dots + b^n\), \(\binom nr = \dfrac{n!}{r!(n-r)!}\)</td><td>SL</td></tr>
+<tr><td>Combinations and permutations</td><td>\({}^nC_r = \dfrac{n!}{r!(n-r)!}\), \({}^nP_r = \dfrac{n!}{(n-r)!}\)</td><td>AHL</td></tr>
+<tr><td>Extended binomial (any rational \(n\))</td><td>\((a+b)^n = a^n\left(1 + n\tfrac ba + \tfrac{n(n-1)}{2!}\left(\tfrac ba\right)^2 + \dots\right)\), \(\left|\tfrac ba\right|&lt;1\)</td><td>AHL</td></tr>
+</table></div></section>
+<section class="block"><h2>Topic 2: Functions</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th><th>Level</th></tr>
+<tr><td>Straight line</td><td>\(y = mx + c\), \(ax + by + d = 0\), \(y - y_1 = m(x - x_1)\), \(m = \dfrac{y_2-y_1}{x_2-x_1}\)</td><td>SL</td></tr>
+<tr><td>Quadratic: axis of symmetry</td><td>\(x = -\dfrac{b}{2a}\)</td><td>SL</td></tr>
+<tr><td>Quadratic formula</td><td>\(x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}\)</td><td>SL</td></tr>
+<tr><td>Discriminant</td><td>\(\Delta = b^2 - 4ac\): two real roots if \(&gt;0\), one if \(=0\), none if \(&lt;0\)</td><td>SL</td></tr>
+<tr><td>Sum and product of roots</td><td>\(-\dfrac{a_{n-1}}{a_n}\) and \(\dfrac{(-1)^n a_0}{a_n}\)</td><td>AHL</td></tr>
+</table></div></section>
+<section class="block"><h2>Topic 3: Geometry and trigonometry (3.1–3.4)</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th><th>Level</th></tr>
+<tr><td>3D distance and midpoint</td><td>\(d = \sqrt{(x_1-x_2)^2+(y_1-y_2)^2+(z_1-z_2)^2}\)</td><td>SL</td></tr>
+<tr><td>Volume</td><td>pyramid \(V = \tfrac13 Ah\); cone \(V = \tfrac13\pi r^2h\); sphere \(V = \tfrac43\pi r^3\)</td><td>SL</td></tr>
+<tr><td>Surface area</td><td>cone curved \(A = \pi rl\); sphere \(A = 4\pi r^2\)</td><td>SL</td></tr>
+<tr><td>Sine rule</td><td>\(\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}\)</td><td>SL</td></tr>
+<tr><td>Cosine rule</td><td>\(c^2 = a^2 + b^2 - 2ab\cos C\), \(\cos C = \dfrac{a^2+b^2-c^2}{2ab}\)</td><td>SL</td></tr>
+<tr><td>Area of a triangle</td><td>\(A = \tfrac12 ab\sin C\)</td><td>SL</td></tr>
+<tr><td>Arc length and sector area (radians)</td><td>\(l = r\theta\), \(A = \tfrac12 r^2\theta\)</td><td>SL</td></tr>
+</table></div><p class="src">Full booklet: open the official Maths AA formula booklet (link above). Anything not here is in the booklet or must be memorised.</p></section>
+</div></div>
+</section>
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "math", "units": [{"name": "Unit 01 //Number and Algebra", "topics": [{"num": "1.1", "name": "Scientific notation", "tag": "", "items": [["1.1.1", "Operations with numbers in the form a × 10^k, 1 ≤ a < 10, k ∈ ℤ"], ["1.1.2", "Final answers in proper notation — calculator output such as 5.2E30 is not acceptable"]]}, {"num": "1.2", "name": "Arithmetic sequences and series", "tag": "", "items": [["1.2.1", "nth term of an arithmetic sequence — uₙ = u₁ + (n − 1)d"], ["1.2.2", "Sum of n terms — Sₙ = (n/2)(2u₁ + (n − 1)d) = (n/2)(u₁ + uₙ)"], ["1.2.3", "Sigma notation for arithmetic sums — identify first term and common difference"], ["1.2.4", "Applications — simple interest; predict where a model is only approximately arithmetic"]]}, {"num": "1.3", "name": "Geometric sequences and series", "tag": "", "items": [["1.3.1", "nth term of a geometric sequence — uₙ = u₁rⁿ⁻¹"], ["1.3.2", "Sum of n terms — Sₙ = u₁(rⁿ − 1)/(r − 1)"], ["1.3.3", "Sigma notation for geometric sums — identify first term and ratio"], ["1.3.4", "Applications — growth and decay models (population, salary change, spread of disease)"]]}, {"num": "1.4", "name": "Financial applications", "tag": "", "items": [["1.4.1", "Compound interest — FV = PV(1 + r/100k)^(kn); yearly, half-yearly, quarterly, monthly"], ["1.4.2", "Annual depreciation as geometric decrease"], ["1.4.3", "Real value with interest and inflation; GDC financial packages (TVM)"]]}, {"num": "1.5", "name": "Exponents and introduction to logarithms", "tag": "", "items": [["1.5.1", "Laws of exponents with integer exponents"], ["1.5.2", "aˬ = b ⇔ x = log₀b — bases 10 and e; numerical evaluation with technology"]]}, {"num": "1.6", "name": "Simple deductive proof", "tag": "", "items": [["1.6.1", "Numerical and algebraic deductive proof — LHS to RHS layout"], ["1.6.2", "Symbols and notation for equality and identity — = and ≡"], ["1.6.3", "Checking results — show how to verify your own answers"]]}, {"num": "1.7", "name": "Rational exponents and laws of logarithms", "tag": "", "items": [["1.7.1", "Laws of exponents with rational exponents — a^(1/m) = ⁼ⁱₛa, positive root for even m"], ["1.7.2", "Laws of logarithms — product, quotient and power laws"], ["1.7.3", "Change of base — log₀x = (log₁x)/(log₁a)"], ["1.7.4", "Solving exponential equations, including using logarithms"]]}, {"num": "1.8", "name": "Infinite geometric series", "tag": "", "items": [["1.8.1", "Sum of an infinite convergent geometric series — S∞ = u₁/(1 − r), |r| < 1"], ["1.8.2", "Recognise when the infinite sum does not exist — |r| ≥ 1"]]}, {"num": "1.9", "name": "Binomial theorem", "tag": "", "items": [["1.9.1", "Expansion of (a + b)ⁿ, n ∈ ℕ"], ["1.9.2", "Pascal's triangle and ⁿCᵣ — by formula and by technology"], ["1.9.3", "Find a specific term or coefficient — including solving ⁿCᵣ = k with technology"]]}, {"num": "1.10", "name": "Counting principles; extended binomial theorem", "tag": "AHL", "items": [["1.10.1", "Counting principles — permutations ⁿPᵣ and combinations ⁿCᵣ (identical objects and circular arrangements not required)"], ["1.10.2", "Binomial theorem for fractional and negative indices — (a + b)ⁿ, n ∈ ℚ"], ["1.10.3", "Validity of infinite expansions (|b/a| < 1) and binomial approximations"]]}, {"num": "1.11", "name": "Partial fractions", "tag": "AHL", "items": [["1.11.1", "Decompose with at most two distinct linear factors, degree of numerator less than denominator"], ["1.11.2", "Method — substitute strategic x-values and/or equate coefficients"]]}, {"num": "1.15", "name": "Proof: induction, contradiction, counterexample", "tag": "AHL", "items": [["1.15.1", "Proof by mathematical induction — base case, hypothesis, k → k+1 step, conclusion"], ["1.15.2", "Proof by contradiction — irrationality, infinitude of primes, divisibility arguments"], ["1.15.3", "Counterexamples — state one and explain why it disproves the claim"]]}]}, {"name": "Unit 02 //Functions", "topics": [{"num": "2.1", "name": "Equations of a straight line", "tag": "", "items": [["2.1.1", "Forms — y = mx + c; ax + by + d = 0; y − y₁ = m(x − x₁); gradient and intercepts"], ["2.1.2", "Parallel lines m₁ = m₂; perpendicular lines m₁ × m₂ = −1"]]}, {"num": "2.2", "name": "Concept of a function", "tag": "", "items": [["2.2.1", "Function, domain, range and graph; notation f(x), v(t), C(n)"], ["2.2.2", "Function as a mathematical model; informal inverse — solving f(x) = 10 is finding f⁻¹(10)"], ["2.2.3", "Inverse as a reflection in y = x; notation f⁻¹(x); domain of f⁻¹ = range of f"]]}, {"num": "2.3", "name": "Graphs of functions", "tag": "", "items": [["2.3.1", "Sketch from given information or context, including transferring a GDC graph to paper; draw vs sketch"], ["2.3.2", "Use technology to graph functions, including their sums and differences"]]}, {"num": "2.4", "name": "Key features of graphs", "tag": "", "items": [["2.4.1", "Max/min values, intercepts, symmetry, vertex, zeros of functions and roots of equations"], ["2.4.2", "Vertical and horizontal asymptotes using graphing technology"], ["2.4.3", "Point of intersection of two curves or lines using technology"]]}, {"num": "2.5", "name": "Composite and inverse functions", "tag": "", "items": [["2.5.1", "Composite functions — (f ∘ g)(x) = f(g(x)); identity function"], ["2.5.2", "Finding the inverse function f⁻¹(x) for one-to-one functions"]]}, {"num": "2.6", "name": "The quadratic function", "tag": "", "items": [["2.6.1", "Graph of f(x) = ax² + bx + c — parabola, y-intercept (0, c), axis of symmetry"], ["2.6.2", "Factored form f(x) = a(x − p)(x − q) — x-intercepts (p, 0) and (q, 0)"], ["2.6.3", "Vertex form f(x) = a(x − h)² + k — vertex (h, k)"], ["2.6.4", "Convert between the three forms"]]}, {"num": "2.7", "name": "Quadratic equations and inequalities", "tag": "", "items": [["2.7.1", "Solve by factorisation, completing the square and the quadratic formula"], ["2.7.2", "Quadratic inequalities"], ["2.7.3", "Discriminant Δ = b² − 4ac — nature of roots; find k for two distinct, equal or no real roots"]]}, {"num": "2.8", "name": "Reciprocal and rational functions", "tag": "", "items": [["2.8.1", "Reciprocal function f(x) = 1/x, x ≠ 0 — graph and self-inverse nature"], ["2.8.2", "f(x) = (ax + b)/(cx + d) — asymptotes x = −d/c and y = a/c; intercepts; sketch"]]}, {"num": "2.9", "name": "Exponential and logarithmic functions", "tag": "", "items": [["2.9.1", "Exponential functions and graphs — f(x) = aˬ (a > 0) and f(x) = eˬ"], ["2.9.2", "Logarithmic functions and graphs — f(x) = log₀x and f(x) = ln x, x > 0"], ["2.9.3", "Exponential and logarithmic functions as inverses; aˬ = e^(x ln a)"]]}, {"num": "2.10", "name": "Solving equations", "tag": "", "items": [["2.10.1", "Solve graphically and analytically — e.g. e²ˬ − 5eˬ + 4 = 0"], ["2.10.2", "Use technology where there is no appropriate analytic approach"], ["2.10.3", "Applications to real-life situations — growth and decay, cooling, compound interest"]]}, {"num": "2.11", "name": "Transformations of graphs", "tag": "", "items": [["2.11.1", "Translations — y = f(x) + b; y = f(x − a)"], ["2.11.2", "Reflections in both axes — y = −f(x); y = f(−x)"], ["2.11.3", "Stretches — vertical y = pf(x); horizontal y = f(qx)"], ["2.11.4", "Composite transformations and the relevance of order"]]}, {"num": "2.12", "name": "Polynomial functions", "tag": "AHL", "items": [["2.12.1", "Polynomial functions — graphs, equations; zeros, roots and factors"], ["2.12.2", "Factor and remainder theorems"], ["2.12.3", "Sum and product of the roots of polynomial equations"]]}, {"num": "2.13", "name": "Rational functions (AHL forms)", "tag": "AHL", "items": [["2.13.1", "f(x) = (ax + b)/(cx² + dx + e) — vertical and horizontal asymptotes"], ["2.13.2", "f(x) = (ax² + bx + c)/(dx + e) — oblique asymptote by algebraic division"], ["2.13.3", "Full sketch — all asymptotes and any intercepts with the axes"]]}, {"num": "2.14", "name": "Odd and even functions; inverse with domain restriction", "tag": "AHL", "items": [["2.14.1", "Odd and even functions — f(−x) = −f(x), f(−x) = f(x); includes periodic functions (no inverse trigonometric functions)"], ["2.14.2", "Find f⁻¹(x) including domain restriction to make one-to-one; self-inverse functions"]]}, {"num": "2.15", "name": "Inequalities g(x) ≥ f(x)", "tag": "AHL", "items": [["2.15.1", "Solve g(x) ≥ f(x) graphically — read intervals from the graphs"], ["2.15.2", "Solve g(x) ≥ f(x) analytically — critical values and sign chart for polynomials up to degree 3"]]}, {"num": "2.16", "name": "Modulus and further graphs", "tag": "AHL", "items": [["2.16.1", "Graphs of y = |f(x)| and y = f(|x|)"], ["2.16.2", "Graphs of y = 1/f(x) and y = [f(x)]²"], ["2.16.3", "Graph of y = f(ax + b) — combined horizontal transformation"], ["2.16.4", "Solve modulus equations and inequalities"]]}]}, {"name": "Unit 03 //Geometry and Trigonometry", "topics": [{"num": "3.1", "name": "3D geometry: distance, midpoint, solids, angles", "tag": "", "items": [["3.1.1", "Distance between two points in 3D and their midpoint"], ["3.1.2", "Volume and surface area — right-pyramid, right cone, sphere, hemisphere and combinations"], ["3.1.3", "Angle between two intersecting lines or between a line and a plane"]]}, {"num": "3.2", "name": "Right and non-right angled trigonometry", "tag": "", "items": [["3.2.1", "Sine, cosine and tangent ratios in right-angled triangles"], ["3.2.2", "Sine rule — a/sinA = b/sinB = c/sinC (ambiguous case not required)"], ["3.2.3", "Cosine rule — c² = a² + b² − 2ab·cosC and cosC = (a² + b² − c²)/(2ab)"], ["3.2.4", "Area of a triangle — ½ab·sinC"]]}, {"num": "3.3", "name": "Applications of trigonometry", "tag": "", "items": [["3.3.1", "Bearings — construct and solve navigation problems"], ["3.3.2", "Angles of elevation and depression"], ["3.3.3", "Construct labelled diagrams from written statements"]]}, {"num": "3.4", "name": "The circle: radians, arcs, sectors", "tag": "", "items": [["3.4.1", "Radian measure — degree ↔ radian conversion, exact multiples of π"], ["3.4.2", "Length of an arc — l = rθ"], ["3.4.3", "Area of a sector — A = ½r²θ"]]}]}, {"name": "Toolkit //Methods and protocols", "topics": [{"num": "★", "name": "Methods and protocols", "tag": "", "items": [["tool.gdc-solve", "GDC solve/intersect — polynomials, exponential and modulus equations; sketch the graph as your working (P2/P3)"], ["tool.gdc-tvm", "GDC finance app (TVM) + table feature — compound interest, depreciation, sequence and series questions"], ["tool.gdc-features", "GDC graph analysis — max/min, zeros, asymptote behaviour, value/trace; degree vs radian mode"], ["tool.fb-1", "Formula booklet Topic 1 — AP/GP formulas, S∞, compound interest, log laws, binomial theorem, ⁿCᵣ, ⁿPᵣ"], ["tool.fb-2", "Formula booklet Topic 2 — axis of symmetry, quadratic formula, discriminant, aˬ = e^(x ln a), sum/product of roots (AHL)"], ["tool.fb-3", "Formula booklet Topic 3 + prior learning — 3D distance/midpoint, volumes (pyramid, cone, sphere), sine/cosine rules, arc and sector"], ["tool.proof-lhs", "Deductive LHS → RHS proof with ≡ identity notation; check by substitution — SL 1.6"], ["tool.proof-induction", "Induction template — base case, hypothesis, k → k+1 step using the hypothesis, conclusion sentence — AHL 1.15"], ["tool.proof-contradiction", "Contradiction template — assume the negation, derive an impossibility — AHL 1.15"], ["tool.proof-counter", "Counterexample protocol — one example plus the reason it breaks the claim — AHL 1.15"], ["tool.transform", "Transformation family — translations, reflections, stretches, composite order (SL 2.11; y = f(ax + b) AHL 2.16)"], ["tool.right-trig", "Right-triangle toolkit — SOH·CAH·TOA, Pythagoras, angle facts; find the right triangle inside 3D solids (3.1–3.3)"], ["tool.ans-form", "Calculation protocol — formula → substitution → answer → exact or 3 s.f. → units and context"], ["tool.ans-verify", "Verification protocol — back-substitute, GDC graph check; \"show that\" parts need complete working"], ["tool.p3", "Paper 3 investigation protocol — small cases, table of results, conjecture, prove (often induction), generalise, comment on limits"], ["tool.modelling", "Modelling protocol — interpret constants, state the domain in context, fit and solve with exponentials and logarithms"]]}]}], "papers": {"hl": [{"sess": "November 2025", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Math AA HL P1 Zone A.pdf", "ms": ""}, {"sess": "November 2025", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Math AA HL P2 Zone A.pdf", "ms": ""}, {"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ1-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ1-P3-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ3-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ3-P2-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ3-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N25-Maths-AA-HL-TZ3-P3-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ1-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ1-P3-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ2-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ2-P3-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ3-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ3-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ3-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-HL-TZ3-P3-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZA", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/NEW Asia TZA papers/Math AA HL Paper 1 TZA.pdf", "ms": ""}, {"sess": "May 2025", "tz": "TZA", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/NEW Asia TZA papers/Math AA HL Paper 2 TZA.pdf", "ms": ""}, {"sess": "May 2025", "tz": "TZA", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/NEW Asia TZA papers/Math AA Paper 3 HL.pdf", "ms": ""}, {"sess": "November 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS N24/N24-Maths-AA-HL-P1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-HL-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS N24/N24-Maths-AA-HL-P2.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-HL-P2-MS-x1.pdf"}, {"sess": "November 2024", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS N24/N24-Maths-AA-HL-P3.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-HL-P3-MS-x1.pdf"}, {"sess": "May 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS M24/Math AA HL Paper 2.pdf", "ms": ""}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ1-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ1-P3-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ2-P3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-HL-TZ2-P3-MS-x1.pdf"}, {"sess": "November 2023", "tz": "", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-hl-p3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-HL-P3-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ0", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/DONATED PAPERS N23/Mathematics_AA_paper_1__TZ0_HL.pdf", "ms": ""}, {"sess": "November 2023", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-hl-tz1-p1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-hl-tz1-p2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-hl-tz2-p1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-HL-TZ2-P1-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-hl-tz2-p2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-HL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/m23-maths-aa-hl-tz1-p1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/m23-maths-aa-hl-tz1-p2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/m23-maths-aa-hl-tz1-p3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-HL-TZ1-P3-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/m23-maths-aa-hl-tz2-p1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-HL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/m23-maths-aa-hl-tz2-p2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-HL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P3", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/m23-maths-aa-hl-tz2-p3-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-HL-TZ2-P3-MS-x1.pdf"}], "sl": [{"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ3-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Maths-AA-SL-TZ3-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ3-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Maths-AA-SL-TZ3-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZA", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/NEW Asia TZA papers/Math AA SL Paper 1 TZA.pdf", "ms": ""}, {"sess": "May 2025", "tz": "TZA", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/NEW Asia TZA papers/Math AA SL Paper 2 TZA.pdf", "ms": ""}, {"sess": "November 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS N24/N24-Maths-AA-SL-P1.pdf", "ms": ""}, {"sess": "November 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS N24/N24-Maths-AA-SL-P2.pdf", "ms": ""}, {"sess": "November 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N24-Maths-AA-SL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS M24/Math AA SL Paper 1.pdf", "ms": ""}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/09/M24-Maths-AA-SL-TZ2-P2-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ0", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/DONATED PAPERS N23/Mathematics_AA_paper_1__TZ0_SL.pdf", "ms": ""}, {"sess": "November 2023", "tz": "TZ0", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/DONATED PAPERS N23/Mathematics_AA_paper_2__TZ0_SL.pdf", "ms": ""}, {"sess": "November 2023", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-sl-tz1-p1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-sl-tz1-p2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-sl-tz2-p1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "November 2023", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/05/n23-maths-aa-sl-tz2-p2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/N23-Maths-AA-SL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/03/M23-Maths-AA-SL-TZ2-P2-MS-x1.pdf"}]}, "notes": {"1.1": "topic-1-1", "1.2": "topic-1-2", "1.3": "topic-1-3", "1.4": "topic-1-4", "1.5": "topic-1-5", "1.6": "topic-1-6", "1.7": "topic-1-7", "1.8": "topic-1-8", "1.9": "topic-1-9", "1.10": "topic-1-10", "1.11": "topic-1-11", "1.15": "topic-1-15", "2.1": "topic-2-1", "2.2": "topic-2-2", "2.3": "topic-2-3", "2.4": "topic-2-4", "2.5": "topic-2-5", "2.6": "topic-2-6", "2.7": "topic-2-7", "2.8": "topic-2-8", "2.9": "topic-2-9", "2.10": "topic-2-10", "2.11": "topic-2-11", "2.12": "topic-2-12", "2.13": "topic-2-13", "2.14": "topic-2-14", "2.15": "topic-2-15", "2.16": "topic-2-16", "3.1": "topic-3-1", "3.2": "topic-3-2", "3.3": "topic-3-3", "3.4": "topic-3-4"}, "tips": {"1.1": ["A positive power of 10 moves the decimal point right when you expand.", "Match the powers of 10 before adding coefficients.", "The coefficient must sit between 1 and 10; adjust the power when you fix it."], "1.3": ["Term n of a geometric sequence has r to the power n − 1, not n.", "The sum formula uses n itself in the power.", "When n must be a whole number of years, round up, then check the value."], "1.4": ["Check a rounded-down n: it often falls just short of the target.", "If r is defined as a percentage, give it as a percentage.", "Real value divides by the inflation multiplier; it does not multiply by (1 − rate)."], "1.5": ["A power of a power multiplies the exponents.", "A logarithm is the exponent you need, not a division.", "Match the log base to the exponential base: base 10 with 10ˣ, ln with eˣ."], "1.6": ["Never start a proof from the statement you are proving; work from one side to the other.", "Squaring a binomial gives a cross term.", "One numerical example proves nothing for all integers."], "1.7": ["Reject solutions that need the log of a negative number, or a power of 2 that is negative."], "1.10": ["When you factor a constant out of a root before expanding, apply the power to that constant as well."], "1.11": ["Check factorisations by expanding before you split into partial fractions.", "Each numerator multiplies the other factor when you clear denominators."], "1.15": ["In induction, write 'Assume P(k) is true'; naming n = k assumes nothing."], "2.1": ["A midpoint averages coordinates; half the difference is a displacement, not a point.", "A perpendicular bisector passes through the midpoint.", "An intersection point needs both coordinates."], "2.2": ["A square root symbol means the non-negative root.", "f⁻¹(a) is the input that gives a, not 1/f(a).", "A square root in a denominator must be strictly positive."], "2.3": ["Respect the stated domain: endpoints are filled and labelled, no arrowheads.", "Give intercepts as coordinates.", "Keep the minus sign when substituting a negative x."], "2.5": ["An inverse is not a reciprocal: swap x and y and solve.", "The domain of f⁻¹ is the range of f."], "2.6": ["Square the whole bracket, including the coefficient inside it.", "Taking a square root needs both ± answers.", "(x + a)² has a middle term 2ax."], "2.7": ["Points of intersection need their y-coordinates.", "Decide from the graph which interval satisfies the inequality.", "No intersection means a negative discriminant."], "2.8": ["The vertical asymptote is where the denominator is zero, so solve it; do not copy the sign.", "The range excludes the horizontal asymptote; the domain excludes the vertical one."], "2.9": ["Include the constant term when finding a starting value.", "Undo an e-based exponential with ln.", "A horizontal asymptote gives a limiting value of the output, not a time."], "2.10": ["A sum of logs is the log of a product.", "The solution of f(x) = g(x) is the x-coordinate of the intersection.", "Check graphical solutions against the restricted domain."], "2.11": ["A horizontal stretch with factor ½ halves distances from the y-axis; f(2x) is factor ½, not 2.", "f(−x) reflects in the y-axis; −f(x) reflects in the x-axis.", "Order matters: a translation done first is also scaled by a later stretch."], "2.12": ["Roots alone do not fix a polynomial; use a point to find the leading coefficient.", "A double root counts twice in sum and product of roots.", "g(a) = 0 only if (x − a) is a factor; otherwise it is the remainder."], "2.13": ["Keep the remainder after dividing; dropping it turns the curve into its own asymptote."], "2.15": ["Never divide an inequality by an expression that can be negative; move everything to one side and factorise.", "A double root touches the axis without a sign change.", "A strict inequality excludes the points where the graphs meet."], "2.16": ["Squaring every output removes negative values from the range.", "For f(ax + b), solve ax + b = old input to find the new point."], "3.1": ["The slant height of a pyramid face is longer than the perpendicular height.", "Convert GDC radian answers to degrees if asked.", "Only exposed curved surfaces count when solids are joined."], "3.2": ["The cosine rule subtracts the 2ab cos C term.", "Keep full accuracy until the final answer.", "The triangle area formula has a ½."], "3.3": ["Bearings are measured clockwise from north; draw a north line at each point.", "Set the GDC to degree mode for bearings and elevations."], "3.4": ["Use l = rθ directly when the angle is already in radians.", "A perimeter includes the arc and any straight edges, not radii inside the shape.", "Set radian mode for radian angles."]}, "extras": {"extra": [{"l": "Subject reports (examiner feedback) · AAHL", "u": "https://repo.pirateib.sh/IB SUBJECT REPORTS/Group 5 - Mathematics/AAHL/index.html"}, {"l": "Subject reports (examiner feedback) · AASL", "u": "https://repo.pirateib.sh/IB SUBJECT REPORTS/Group 5 - Mathematics/AASL/index.html"}], "links": []}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

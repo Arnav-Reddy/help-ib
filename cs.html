@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>Computer Science · help-ib</title>
+<meta name="description" content="Computer Science for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band cs" style="--c:var(--cs)">
+  <div class="wrap row">
+    <div>
+      <h1>Computer Science<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">One paper. HL 2 h, 80 marks; SL 1 h 15, 50 marks. A1 Computer fundamentals, B1 Computational thinking, B2 Programming (Python).</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  <a href="#formulas" id="t-formulas" role="tab">Formulas</a>
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<main class="wrap">
+
+<nav aria-label="Index" class="index" id="index">
+<h2>Index</h2>
+<div class="indexgrid">
+<div class="indexgroup">
+<h3>Exam playbook</h3>
+<a href="#exam-format">Exam format &amp; scope</a>
+<a href="#assessment">Assessment objectives &amp; command terms</a>
+<a href="#answer-frames">Answer frames by question type</a>
+<a href="#pseudocode">Pseudocode conventions</a>
+<a href="#mark-leaks">Common mark leaks</a>
+</div>
+<div class="indexgroup">
+<h3>A1 Computer fundamentals</h3>
+<a href="#topic-a1-1">A1.1 Hardware and operation</a>
+<a href="#topic-a1-2">A1.2 Data representation and logic</a>
+<a href="#topic-a1-3">A1.3 OS and control systems</a>
+<a href="#topic-a1-4">A1.4 Translation <span class="tag">HL</span></a>
+</div>
+<div class="indexgroup">
+<h3>B1 + B2 Programming</h3>
+<a href="#topic-b1-1">B1.1 Computational thinking</a>
+<a href="#topic-b2-1">B2.1 Programming fundamentals</a>
+<a href="#topic-b2-2">B2.2 Data structures</a>
+<a href="#topic-b2-3">B2.3 Programming constructs</a>
+<a href="#topic-b2-4">B2.4 Algorithms &amp; recursion</a>
+<a href="#topic-b2-5">B2.5 File processing</a>
+</div>
+<div class="indexgroup">
+<h3>Revision</h3>
+<a href="#toolkit">Toolkit — cross-topic tools</a>
+<a href="#quickref">Quick-reference sheet</a>
+<a href="#sources">Sources</a>
+</div>
+</div>
+</nav>
+<section class="block" id="exam-format">
+<h2>Exam format &amp; scope</h2>
+<p class="lead">Scope from the school HYE Syllabus Focus (Final) 2026–27; logistics from the HYE timetable. Format comparison against the official IB HL assessment outline in the CS guide (first assessment 2027).</p>
+<div class="tablewrap">
+<table>
+<tr><th>Component</th><th>Official IB HL (final exam)</th><th>This school HYE</th></tr>
+<tr><td>Papers</td><td>P1 (2 h, 80 marks) + P2 (2 h, 80 marks)</td><td><strong>One paper, 2 h, max 80 marks</strong> — timetable prints “P1 + P2” in a single 2 hr sitting</td></tr>
+<tr><td>Theme A content</td><td>P1 Section A — extended response, SL + HL topics (56 marks)</td><td>In scope: <strong>A1 only</strong> (A1.1–A1.4)</td></tr>
+<tr><td>Case study</td><td>P1 Section B — pre-seen case study (24 marks)</td><td>Not used — no case study has been issued for the HYE</td></tr>
+<tr><td>Theme B content</td><td>P2 — extended response, Python version (80 marks)</td><td>In scope: <strong>B1.1 + B2.1–B2.5</strong></td></tr>
+<tr><td>AO weighting (P1/P2)</td><td>≈ 50% AO1+AO2 / 50% AO3</td><td>Expect the same mix: recall + apply + construct/evaluate</td></tr>
+</table>
+</div>
+<h3>What is actually examinable</h3>
+<div class="twocol">
+<div>
+<p><strong>In scope (10 topics)</strong></p>
+<ul>
+<li><strong>A1.1</strong> hardware and operation (A1.1.1–A1.1.9)</li>
+<li><strong>A1.2</strong> data representation and computer logic (A1.2.1–A1.2.5)</li>
+<li><strong>A1.3</strong> operating systems and control systems (A1.3.1–A1.3.7)</li>
+<li><strong>A1.4</strong> translation — HL only (A1.4.1)</li>
+<li><strong>B1.1</strong> approaches to computational thinking, incl. flowchart tracing</li>
+<li><strong>B2.1</strong> programming fundamentals · <strong>B2.2</strong> data structures (arrays/lists, stacks, queues)</li>
+<li><strong>B2.3</strong> constructs · <strong>B2.4</strong> algorithms (Big O, search, sort; recursion HL)</li>
+<li><strong>B2.5</strong> file processing</li>
+</ul>
+</div>
+<div>
+<p><strong>Not in this paper</strong></p>
+<ul>
+<li>A2 networks · A3 databases · A4 machine learning</li>
+<li>B3 object-oriented programming (HL)</li>
+<li>Internal assessment / case-study research</li>
+<li>Abstraction / design topics beyond the guide points listed left</li>
+</ul>
+<p><strong>HL-only points — required, not optional</strong></p>
+<ul>
+<li>A1.1.3 CPU vs GPU · A1.1.6 pipelining</li>
+<li>A1.3.5–A1.3.7 multitasking + control systems</li>
+<li>A1.4.1 interpreters vs compilers</li>
+<li>B2.4.4–B2.4.5 recursion concept + constructing/tracing recursive algorithms</li>
+</ul>
+</div>
+</div>
+<div class="callout">
+<span class="label">Timing</span>
+<p>120 min ÷ 80 marks = <strong>1.5 minutes per mark</strong>. Plan roughly 60 min for Theme A material, 55 min for Theme B, 5 min checking — the exact split is an estimate; read the paper’s own mark tariffs first and allocate time per mark, not per question.</p>
+</div>
+<div class="exam">
+<span class="label">Paper personality</span>
+<p>This paper rewards <strong>doing</strong>, not reciting: trace tables for programs and sorts, truth tables for circuits, constructed pseudocode for searches and file handling, and short evaluations (polling vs interrupts, compilers vs interpreters). Every school markscheme so far accepts logically equivalent code and penalises only unclear algorithms — so always write <em>something</em> structured, even when unsure of exact syntax.</p>
+</div>
+<div class="warn">
+<span class="label">Format caveat — confirm with the teacher</span>
+<p>The timetable labels the 2 hr sitting “P1 + P2”. Treat it as one continuous paper; the internal section split (if any) is not published. The official IB case-study section is assumed absent. If the teacher circulates a structure update before 16 Dec, trust that over this page.</p>
+</div>
+<p class="src">Sources: Grade 11 HYE Syllabus Focus (Final) 2026–27 and HYE Timetable (coordinator mails 6 Nov, reconfirmed 27 Nov 2026); IB Computer science guide (first assessment 2027), HL assessment outline pp. 46–50.</p>
+</section>
+<details class="fold" id="assessment">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Assessment objectives — what the examiner is actually rewarding</span></summary>
+<div class="body">
+<div class="aogrid">
+<div class="aocard"><b>AO1 — Knowledge</b><span>Define, label, list, state. Accurate terms, no development needed.</span></div>
+<div class="aocard"><b>AO2 — Apply &amp; use</b><span>Calculate, describe, distinguish, estimate, identify, outline, trace. Use a given situation and follow an algorithm accurately.</span></div>
+<div class="aocard"><b>AO3 — Construct, analyse, evaluate</b><span>Compare, construct, deduce, discuss, evaluate, explain, justify, sketch, suggest, to what extent. Build something or weigh it and judge.</span></div>
+<div class="aocard"><b>AO4 — Real-world CT</b><span>Apply computational thinking to real-world problems — mainly the IA, but the mindset earns marks on scenario questions.</span></div>
+</div>
+<p>The guide maps each command term to one objective — note that in CS, <strong>describe is AO2</strong> (give a detailed account) while <strong>explain is AO3</strong> (detailed account <em>including reasons or causes</em>). Explain answers must chain cause → effect.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Command term</th><th>AO</th><th>What to do</th><th>Watch out</th></tr>
+<tr><td>State / identify / label / list</td><td>1</td><td>Brief answer, name or value. No explanation.</td><td>School MS: “no explanation required unless requested” — don’t waste time.</td></tr>
+<tr><td>Define</td><td>1</td><td>Precise meaning of a term.</td><td>One crisp sentence; qualifiers earn the second mark.</td></tr>
+<tr><td>Describe</td><td>2</td><td>Detailed account of features.</td><td>More depth than outline; still no reasons needed.</td></tr>
+<tr><td>Outline</td><td>2</td><td>Brief account or summary.</td><td>Shorter than describe.</td></tr>
+<tr><td>Distinguish</td><td>2</td><td>Make the differences clear.</td><td>Both items, side by side.</td></tr>
+<tr><td>Calculate / estimate</td><td>2</td><td>Numerical answer showing relevant stages.</td><td>Show the substitution — method mark lives there.</td></tr>
+<tr><td>Trace</td><td>2</td><td>Follow and record the actions of an algorithm.</td><td>Record every step, not just the final output.</td></tr>
+<tr><td>Explain</td><td>3</td><td>Detailed account including reasons or causes.</td><td>Chain statements: how/why, linked.</td></tr>
+<tr><td>Compare</td><td>3</td><td>Similarities and/or differences, referring to both throughout.</td><td>Don’t write two separate descriptions.</td></tr>
+<tr><td>Construct</td><td>3</td><td>Display information in diagrammatic or logical form.</td><td>Logically equivalent solutions accepted; minor syntax slips not penalised.</td></tr>
+<tr><td>Deduce</td><td>3</td><td>Reach a conclusion from the information given.</td><td>Use the data in the question.</td></tr>
+<tr><td>Evaluate / discuss / to what extent</td><td>3</td><td>Weigh strengths and limitations; balanced review + supported conclusion.</td><td>Criteria first, both sides, judgement last.</td></tr>
+<tr><td>Justify / suggest</td><td>3</td><td>Valid reasons or a proposed solution.</td><td>Tie reasons to the scenario.</td></tr>
+<tr><td>Sketch</td><td>3</td><td>Diagram or graph with the right shape and labelled features.</td><td>Label axes and key points.</td></tr>
+</table>
+</div>
+<div class="callout">
+<span class="label">From the school marking schemes</span>
+<p>Mid-Term Set 2 HL (Oct 2026) general notes: award marks for valid equivalent answers; <strong>state/identify needs no explanation</strong>; <strong>explain needs linked statements</strong>; for programming, <strong>accept logically equivalent solutions — minor syntax errors are not penalised when the algorithm is clear</strong>; the same point is not awarded twice.</p>
+</div>
+<p class="src">Source: IB CS guide (FA 2027), assessment objectives pp. 22–23 and command-term glossary pp. 59–60; Mid-Term Set 2 Marking Scheme HL (Oct 2026); A1 Formative Assessment HL Markscheme.</p>
+</div>
+</details>
+<details class="fold" id="answer-frames">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Answer frames — how to structure each question type</span></summary>
+<div class="body">
+<h3>Content questions (2–6 marks)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Command / marks</th><th>Structure</th><th>Check before moving on</th></tr>
+<tr><td><strong>2 — define</strong></td><td>Precise meaning + one qualifier (volatile? parallel? feedback?).</td><td>No story, no example needed.</td></tr>
+<tr><td><strong>2 — state / identify</strong></td><td>One line per mark. Two marks = two separate points.</td><td>No development.</td></tr>
+<tr><td><strong>2–4 — describe / outline</strong></td><td>Feature list in order; one developed feature per mark.</td><td>Match depth to marks: outline &lt; describe.</td></tr>
+<tr><td><strong>2–4 — explain</strong></td><td>Point → because/so that → consequence. One chain per 2 marks.</td><td>Each chain reaches a system outcome (performance, reliability, response time).</td></tr>
+<tr><td><strong>2–4 — compare / distinguish</strong></td><td>One table-style line per feature, both items in every line.</td><td>“X is fast whereas Y is slow” — never one-sided.</td></tr>
+<tr><td><strong>4–6 — evaluate / discuss</strong></td><td>Criteria → strengths → limitations → judgement with a condition.</td><td>Both sides + a decision. No fence-sitting conclusion.</td></tr>
+<tr><td><strong>2–3 — calculate</strong></td><td>Formula → substitution → answer with units (bits vs bytes!).</td><td>Show every stage; a wrong final answer can still earn the method mark.</td></tr>
+</table>
+</div>
+<h3>Construct questions (4–6 marks)</h3>
+<ol>
+<li><strong>Read</strong> inputs, outputs and the exact task (return index? -1 if absent? first occurrence?).</li>
+<li><strong>Choose the structure</strong>: loop type, selection, data structure, function boundary.</li>
+<li><strong>Write pseudocode</strong> in the conventions below — or Python if the question names a language.</li>
+<li><strong>Dry-run</strong> your answer on a small input (n = 3 or 4) with a trace table before writing it out.</li>
+</ol>
+<p>School MS practice: 5-mark constructions typically award one mark per logic element (bounds → midpoint → equality test → half-discard → output), so a partially correct answer still scores.</p>
+<h3>Trace questions (3–5 marks)</h3>
+<ul>
+<li>Build a <strong>trace table</strong>: one column per variable + condition + output. One row per iteration (Mid-Term Set 2 awarded 1 mark per completely correct row).</li>
+<li>Update variables <strong>immediately</strong>; always use the newest value.</li>
+<li>Record <strong>every</strong> output inside loops, then the final output after the loop.</li>
+<li>Loops end when the condition is <em>re-checked and fails</em> — include that failing check in your head, not as an extra output row.</li>
+</ul>
+<h3>Evaluate questions — the CS criteria bank</h3>
+<p>For “evaluate polling vs interrupts” or “evaluate interpreters vs compilers”, pick explicit criteria, judge each side against them, conclude:</p>
+<ul class="checklist">
+<li>Event frequency / usage scenario (development speed vs runtime speed)</li>
+<li>CPU overhead / translation overhead</li>
+<li>Power source (battery vs mains)</li>
+<li>Predictability and latency</li>
+<li>Security / portability</li>
+<li>Judgement: “For X’s scenario … therefore …”</li>
+</ul>
+<h3>Pre-submit checklist</h3>
+<ul class="checklist">
+<li>Command term obeyed (state ≠ explain; compare both; evaluate judges)</li>
+<li>Every construct answer dry-run on paper</li>
+<li>Truth tables have 2ⁿ rows; binary search bounds updated</li>
+<li>Units on calculations (bits/bytes; Hz; ms)</li>
+<li>HL-only content used where the question says HL</li>
+<li>Time per mark respected — 1.5 min/mark, move on</li>
+</ul>
+<p class="src">Source: school markschemes (A1 Formative HL/SL; Mid-Term Set 2 HL) for tariff patterns; guide command-term definitions.</p>
+</div>
+</details>
+<details class="fold" id="pseudocode">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Pseudocode conventions — write code the marker can follow</span></summary>
+<div class="body">
+<p>IB questions accept natural language, flowcharts or pseudocode, and the school markschemes accept logically equivalent code. Use these conventions (the style used in class traces):</p>
+<div class="tablewrap">
+<table>
+<tr><th>Construct</th><th>Pseudocode</th><th>Python</th></tr>
+<tr><td>Output / input</td><td><code>output X</code> / <code>input X</code></td><td><code>print(x)</code> / <code>x = input()</code></td></tr>
+<tr><td>Assignment</td><td><code>x = 5</code></td><td><code>x = 5</code></td></tr>
+<tr><td>Comparison</td><td><code>x == 5</code></td><td><code>x == 5</code></td></tr>
+<tr><td>Selection</td><td><code>if c then … else … end if</code></td><td><code>if / elif / else</code></td></tr>
+<tr><td>Counted loop</td><td><code>for i = 1 to n … end for</code></td><td><code>for i in range(1, n+1):</code></td></tr>
+<tr><td>Conditional loop</td><td><code>while c … end while</code></td><td><code>while c:</code></td></tr>
+<tr><td>Function</td><td><code>function f(a, b) … return r end function</code></td><td><code>def f(a, b): … return r</code></td></tr>
+<tr><td>Array / list access</td><td><code>X[i]</code> — IB style is often <strong>1-based</strong></td><td><code>x[i]</code> — 0-based</td></tr>
+<tr><td>Read from file</td><td><code>open … read … close</code></td><td><code>open() / readline() / close()</code></td></tr>
+</table>
+</div>
+<div class="warn">
+<span class="label">Indexing trap</span>
+<p>IB pseudocode arrays are commonly <strong>1-based</strong> (first element <code>X[1]</code>); Python is <strong>0-based</strong> (<code>x[0]</code>). Always follow the indexing stated in the question, and say which convention you are using in a trace.</p>
+</div>
+<p>Guide note: Paper 2 exists in a Python version and a Java version; this site uses Python. Shared questions focus on “algorithmic thinking without the need to interpret or write code” — so pseudocode answers are always acceptable unless a language is demanded.</p>
+<p class="src">Source: IB CS guide (FA 2027) — algorithms “in natural language, flow charts or pseudocode”, Paper 2 language versions p. 50; LMS B2 study notes; class algorithm-tracing page (Mulkey pseudocode simulator reference).</p>
+</div>
+</details>
+<details class="fold" id="mark-leaks">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Common mark leaks — fix these before the paper</span></summary>
+<div class="body">
+<ul class="checklist">
+<li>Truth table with 4 rows when there are 3 inputs — it needs 2³ = <strong>8 rows</strong>.</li>
+<li>Complex circuit computed in one jump — no <strong>intermediate column</strong> for the first gate’s output.</li>
+<li>XOR answered like OR — XOR is 1 only when inputs are <strong>different</strong>.</li>
+<li>“GPU is faster than CPU” — say <strong>parallel architecture</strong>, many simpler processing units, suited to similar repeated calculations.</li>
+<li>PC described as holding the instruction — it holds the <strong>address</strong> of the next instruction.</li>
+<li>Binary search on unsorted data, or forgetting to move <code>low</code>/<code>high</code> after each comparison.</li>
+<li>Bubble sort best case claimed O(n) without mentioning the <strong>early-stop check</strong>; selection sort claimed O(n) on sorted data — it stays O(n²).</li>
+<li>Trace records only the final output — marks are per <strong>iteration row</strong>.</li>
+<li>Recursion traced downward only — follow the <strong>returned values back up</strong>.</li>
+<li>Base case missing or unreachable (<code>f(n-1)</code> when base case is n = 0 but calls start below 0) — say “infinite recursion → stack overflow”.</li>
+<li>File question answered with write mode when data must be kept — <strong>append</strong>.</li>
+<li>Evaluation gives one side only — no criteria, no judgement, capped marks.</li>
+<li>Image-size answer in bits when the question asks bytes — divide by 8 and state units.</li>
+</ul>
+<p class="src">Source: school markschemes (formative + Mid-Term Set 2 HL) and LMS “common mistakes” sections across A1/B2 notes.</p>
+</div>
+</details>
+<!-- ==================== UNIT A1 ==================== -->
+<section class="block" id="unit-a1">
+<h2>A1 — Computer fundamentals</h2>
+<details class="topic" data-keywords="CPU ALU control unit registers IR PC MAR MDR AC accumulator buses address data control single-core multi-core co-processor GPU graphics parallel AI simulation pipelining write-back primary memory RAM ROM cache L1 L2 L3 cache hit miss secondary storage SSD HDD eMMC NAS optical flash memory card compression lossy lossless run-length encoding RLE transform coding SaaS PaaS IaaS cloud" data-title="A1.1 Computer hardware and operation" data-unit="A1 Computer fundamentals" id="topic-a1-1">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">A1.1</span><span class="name">Computer hardware and operation</span><span class="tag">A1.1.3 + A1.1.6 HL</span></summary>
+<div class="body">
+<h3>Definitions — the CPU and its parts</h3>
+<ul>
+<li><strong>CPU</strong> — executes program instructions, one machine instruction at a time, via the fetch–decode–execute cycle.</li>
+<li><strong>ALU</strong> — arithmetic logic unit: calculations (add, subtract…), logic (AND, OR, NOT, XOR) and comparisons.</li>
+<li><strong>CU</strong> — control unit: coordinates the CPU, decodes the instruction in the IR, sends control signals; it does not calculate.</li>
+<li><strong>Registers</strong> — tiny, fastest storage inside the CPU: <strong>IR</strong> current instruction, <strong>PC</strong> address of next instruction, <strong>MAR</strong> address being accessed, <strong>MDR</strong> data/instruction in transit, <strong>AC</strong> accumulator holds calculation results.</li>
+<li><strong>Buses</strong> — <em>address</em> (WHERE — CPU→memory, unidirectional), <em>data</em> (WHAT — both directions), <em>control</em> (WHAT ACTION — read/write/timing signals).</li>
+<li><strong>Processors</strong> — single-core (one core), multi-core (2+ independent cores, parallel tasks), co-processor (specialised helper for e.g. graphics, maths, encryption — assists rather than replaces).</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="CPU block diagram: control unit, ALU and registers connected by address, data and control buses to main memory" role="img" viewbox="0 0 760 300">
+<title>CPU components and the three buses to memory</title>
+<rect class="svg-box" height="240" width="360" x="20" y="30"></rect>
+<text class="svg-text" x="35" y="50">CPU</text>
+<rect class="svg-box" height="46" width="150" x="40" y="70"></rect>
+<text class="svg-text" x="55" y="90">CONTROL UNIT</text>
+<text class="svg-dim" x="55" y="106">decodes IR · signals</text>
+<rect class="svg-box" height="46" width="150" x="40" y="130"></rect>
+<text class="svg-text" x="55" y="150">ALU</text>
+<text class="svg-dim" x="55" y="166">calculate · compare · logic</text>
+<rect class="svg-box" height="180" width="150" x="215" y="70"></rect>
+<text class="svg-text" x="230" y="90">REGISTERS</text>
+<text class="svg-dim" x="230" y="110">PC — next instr address</text>
+<text class="svg-dim" x="230" y="128">IR — current instruction</text>
+<text class="svg-dim" x="230" y="146">MAR — address accessed</text>
+<text class="svg-dim" x="230" y="164">MDR — data in transit</text>
+<text class="svg-dim" x="230" y="182">AC — results</text>
+<line class="svg-line" x1="190" x2="215" y1="93" y2="93"></line>
+<line class="svg-line" x1="190" x2="215" y1="153" y2="153"></line>
+<line class="svg-line" x1="380" x2="560" y1="80" y2="80"></line>
+<polygon fill="var(--ink)" points="560,80 552,76 552,84"></polygon>
+<text class="svg-text" x="400" y="72">ADDRESS BUS — where</text>
+<line class="svg-line" x1="380" x2="560" y1="150" y2="150"></line>
+<polygon fill="var(--ink)" points="560,150 552,146 552,154"></polygon>
+<polygon fill="var(--ink)" points="380,150 388,146 388,154"></polygon>
+<text class="svg-text" x="400" y="142">DATA BUS — what (both ways)</text>
+<path class="svg-dash" d="M380 220 L560 220"></path>
+<polygon fill="var(--dim)" points="560,220 552,216 552,224"></polygon>
+<text class="svg-text" x="400" y="212">CONTROL BUS — what action</text>
+<rect class="svg-box" height="180" width="180" x="560" y="70"></rect>
+<text class="svg-text" x="575" y="95">MAIN MEMORY</text>
+<text class="svg-dim" x="575" y="115">instructions + data</text>
+<text class="svg-dim" x="575" y="133">held at numbered</text>
+<text class="svg-dim" x="575" y="151">addresses</text>
+</svg>
+<figcaption>Every fetch moves an address out on the address bus and brings the instruction back through the MDR. The control bus says read or write.</figcaption>
+</figure>
+<h3>Fetch–decode–execute cycle (A1.1.5)</h3>
+<p><strong>Fetch:</strong> copy <code>PC → MAR</code>; address travels the address bus with a read signal on the control bus; instruction returns on the data bus into the <code>MDR</code>, then <code>MDR → IR</code>; PC increments to the next instruction (a branch/jump can later overwrite it). <strong>Decode:</strong> the CU interprets the IR — operation, operands, which component is needed. <strong>Execute:</strong> carry out the operation — ALU calculates, memory is read/written, or the PC changes for a branch. Then repeat.</p>
+<figure class="diagram">
+<svg aria-label="Fetch, decode, execute cycle as a loop with bus annotations" role="img" viewbox="0 0 760 240">
+<title>Fetch decode execute cycle</title>
+<rect class="svg-box" height="70" width="200" x="30" y="80"></rect>
+<text class="svg-text" x="70" y="108">1 FETCH</text>
+<text class="svg-dim" x="52" y="130">PC → MAR → address bus → memory</text>
+<text class="svg-dim" x="52" y="144">→ data bus → MDR → IR</text>
+<rect class="svg-box" height="70" width="200" x="290" y="80"></rect>
+<text class="svg-text" x="345" y="108">2 DECODE</text>
+<text class="svg-dim" x="312" y="130">CU interprets the IR —</text>
+<text class="svg-dim" x="312" y="144">what operation? what data?</text>
+<rect class="svg-box" height="70" width="190" x="550" y="80"></rect>
+<text class="svg-text" x="610" y="108">3 EXECUTE</text>
+<text class="svg-dim" x="570" y="130">ALU / memory / branch —</text>
+<text class="svg-dim" x="570" y="144">result to AC or memory</text>
+<line class="svg-line" x1="230" x2="285" y1="115" y2="115"></line>
+<polygon fill="var(--ink)" points="290,115 282,111 282,119"></polygon>
+<line class="svg-line" x1="490" x2="545" y1="115" y2="115"></line>
+<polygon fill="var(--ink)" points="550,115 542,111 542,119"></polygon>
+<path class="svg-accent" d="M645 155 L645 195 L130 195 L130 155"></path>
+<polygon fill="var(--accent)" points="130,150 126,158 134,158"></polygon>
+<text class="svg-green" x="300" y="212">repeat for the next instruction (PC already updated)</text>
+</svg>
+<figcaption>Worked example — LOAD 500: fetch the instruction; decode “LOAD from address 500”; execute by reading address 500 (address bus + read signal) and receiving the value back through the MDR.</figcaption>
+</figure>
+<h3>Primary memory (A1.1.4)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Type</th><th>Purpose</th><th>Key facts</th></tr>
+<tr><td>Registers</td><td>Values being processed right now</td><td>Fastest, smallest, inside the CPU</td></tr>
+<tr><td>Cache L1/L2/L3</td><td>Frequently/recently used instructions + data</td><td>L1 smallest + fastest, per core; L3 larger, usually shared. <strong>Cache hit</strong> = found in cache (fast). <strong>Cache miss</strong> = must check a lower level (slower). Works because of locality of reference.</td></tr>
+<tr><td>RAM</td><td>Working memory for running programs + data</td><td>Volatile — contents lost when power is removed</td></tr>
+<tr><td>ROM</td><td>Firmware / start-up instructions</td><td>Non-volatile — kept when switched off; why boot code lives here</td></tr>
+</table>
+</div>
+<p>Hierarchy: registers → L1 → L2 → L3 → RAM → secondary storage (speed falls, capacity rises, cost per bit falls as you go down).</p>
+<h3>Pipelining in multi-core architectures — HL only (A1.1.6)</h3>
+<p>Pipelining overlaps instruction stages so different instructions occupy different stages <strong>at the same time</strong>: fetch → decode → execute → write-back. It raises <strong>throughput</strong> (instructions completed per unit time), not the speed of any single instruction.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Time</th><th>Instr 1</th><th>Instr 2</th><th>Instr 3</th><th>Instr 4</th></tr>
+<tr><td>1</td><td>Fetch</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>2</td><td>Decode</td><td>Fetch</td><td>–</td><td>–</td></tr>
+<tr><td>3</td><td>Execute</td><td>Decode</td><td>Fetch</td><td>–</td></tr>
+<tr><td>4</td><td>Write-back</td><td>Execute</td><td>Decode</td><td>Fetch</td></tr>
+<tr><td>5</td><td>–</td><td>Write-back</td><td>Execute</td><td>Decode</td></tr>
+<tr><td>6</td><td>–</td><td>–</td><td>Write-back</td><td>Execute</td></tr>
+<tr><td>7</td><td>–</td><td>–</td><td>–</td><td>Write-back</td></tr>
+</table>
+</div>
+<p>In multi-core processors each core runs its own pipeline independently and in parallel (instruction-level parallelism within a core; core-level parallelism across cores). A <strong>pipeline stall</strong> occurs when an instruction must wait — e.g. it needs a result not yet produced. More cores help only when work can be divided; a single sequential task gains little.</p>
+<h3>GPU role and CPU vs GPU — HL (A1.1.2, A1.1.3)</h3>
+<p>A GPU contains <strong>many simpler processing units</strong> executing similar calculations in parallel — suited to graphics rendering (millions of pixels per frame), AI/machine learning (matrix and vector maths), and large simulations. The CPU has fewer, complex, flexible cores optimised for sequential decisions and low latency; the GPU optimises for high throughput.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Feature</th><th>CPU</th><th>GPU</th></tr>
+<tr><td>Design philosophy</td><td>General-purpose flexibility</td><td>Massive parallelism for data-heavy work</td></tr>
+<tr><td>Cores</td><td>Few, powerful, complex</td><td>Many, simpler</td></tr>
+<tr><td>Processing style</td><td>Sequential + branching decisions</td><td>Repetitive, independent, parallel</td></tr>
+<tr><td>Memory priority</td><td>Low latency (large caches)</td><td>High bandwidth / throughput</td></tr>
+<tr><td>Power efficiency</td><td>Good for general work</td><td>Strong per-watt on parallel tasks; workload dependent</td></tr>
+<tr><td>Typical role</td><td>OS, control flow, game logic</td><td>Rendering, AI training, simulation</td></tr>
+</table>
+</div>
+<p><strong>Working together:</strong> task division (CPU prepares data and controls the program; GPU runs the parallel maths), data sharing (results passed back — transfers have overhead), coordinated execution (CPU orchestrates). Neither replaces the other.</p>
+<h3>Secondary storage (A1.1.7)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Device</th><th>Internal / external</th><th>Best scenario</th></tr>
+<tr><td>SSD</td><td>Internal</td><td>Fast boot/app loading, shock resistance (no moving parts)</td></tr>
+<tr><td>HDD</td><td>Internal</td><td>Large capacity, lower cost per GB (magnetic platters, moving parts)</td></tr>
+<tr><td>eMMC</td><td>Internal</td><td>Budget laptops/tablets/phones — compact, soldered flash</td></tr>
+<tr><td>External SSD / HDD</td><td>External</td><td>Backups, transfer, archives (SSD = speed, HDD = capacity)</td></tr>
+<tr><td>Optical drive</td><td>External</td><td>CD/DVD/Blu-ray archives and legacy media</td></tr>
+<tr><td>Flash drive / memory card</td><td>External</td><td>Portable transfer, cameras and small devices</td></tr>
+<tr><td>NAS</td><td>Network</td><td>Central shared storage for multiple authorised devices</td></tr>
+</table>
+</div>
+<h3>Compression (A1.1.8)</h3>
+<p><strong>Lossless</strong> — original recovered exactly (text, code, data). <strong>Lossy</strong> — information permanently removed; smaller files; good for photos, music, video. <strong>RLE</strong> (lossless): store each run as value + count — <code>AAAABBBCCDAAAA</code> → <code>A4 B3 C2 D1 A4</code>. RLE fails on data with no runs: <code>ABCDEFGH</code> becomes <code>1A1B1C…</code> — <em>larger</em> than the original (the school MS marks exactly this point). <strong>Transform coding</strong> (lossy): convert pixel/audio data to a representation where less-important components can be reduced or discarded — used in JPEG/MP3; the original cannot be reconstructed exactly.</p>
+<h3>Cloud services (A1.1.9)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Service</th><th>You get</th><th>You manage</th><th>Scenario</th></tr>
+<tr><td><strong>SaaS</strong></td><td>Complete application via browser/app</td><td>Account + data only</td><td>Email, online documents</td></tr>
+<tr><td><strong>PaaS</strong></td><td>Platform + tools to build, test, deploy</td><td>Your application code</td><td>Developing a web app without managing servers</td></tr>
+<tr><td><strong>IaaS</strong></td><td>Virtual machines, storage, networking</td><td>OS, applications, configuration</td><td>Custom environments, scalable servers</td></tr>
+</table>
+</div>
+<p>Control, flexibility and user responsibility all increase from SaaS → PaaS → IaaS; provider-managed convenience decreases. Scalability up/down with demand avoids buying hardware for peak load.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Classic tariffs: 2-mark “state one advantage of SSD over HDD”; 2-mark lossy vs lossless; scenario choice of storage/cloud model with a reason; HL 2-mark CPU vs GPU design difference; HL explain how pipelining improves performance (overlap stages → higher throughput, not faster individual instructions).</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>PC holds an <em>address</em>, not the instruction. Address bus is unidirectional. A GPU is not “just faster” — its architecture suits parallel workloads. Pipelining improves throughput; stalls reduce the benefit. “More cores” does not proportionally speed up one sequential program.</p>
+</div>
+<p class="src">Source: LMS A1.1 Computer fundamentals study notes; IB CS guide (FA 2027) A1.1 pp. 27–28; A1 Formative HL Markscheme Q1, Q2, Q5(a); Mid-Term Set 2 HL MS Q1(a); Revision-practice A1 (registers, FDE, compression, pipelining tasks).</p>
+</div>
+</details>
+<details class="topic" data-keywords="binary hexadecimal decimal conversion base 2 base 16 place value ASCII Unicode string pixel RGB resolution sampling rate bit depth frame rate logic gates AND OR NOT NAND NOR XOR XNOR truth table boolean expression Karnaugh map De Morgan simplification logic diagram intermediate column" data-title="A1.2 Data representation and computer logic" data-unit="A1 Computer fundamentals" id="topic-a1-2">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">A1.2</span><span class="name">Data representation and computer logic</span></summary>
+<div class="body">
+<h3>Number systems and conversions (A1.2.1)</h3>
+<p>Binary is base 2 (digits 0–1, place values 1, 2, 4, 8 …); hexadecimal is base 16 (0–9, A=10 … F=15); decimal is base 10. One hex digit maps to exactly <strong>4 bits</strong> (16 = 2⁴) — that is why hex is a compact shorthand for long binary strings like memory addresses.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Conversion</th><th>Method</th><th>Worked example</th></tr>
+<tr><td>Binary → decimal</td><td>Multiply each 1 by its power of 2, add</td><td><code>10110110</code> = 128+32+16+4+2 = <strong>182</strong></td></tr>
+<tr><td>Decimal → binary</td><td>Repeated ÷ 2, read remainders bottom→top</td><td>45 → 101101</td></tr>
+<tr><td>Hex → decimal</td><td>Multiply digits by powers of 16, add</td><td><code>2A</code> = 2×16 + 10 = <strong>42</strong></td></tr>
+<tr><td>Decimal → hex</td><td>Repeated ÷ 16, remainders bottom→top</td><td>42 → <code>2A</code></td></tr>
+<tr><td>Binary → hex</td><td>Group in 4s from the <em>right</em> (pad left with 0s), convert each group</td><td><code>1011 0110</code> → <code>B6</code></td></tr>
+<tr><td>Hex → binary</td><td>Each digit → its 4-bit pattern</td><td><code>C7</code> → 1100 0111</td></tr>
+</table>
+</div>
+<p>Check-chain: <code>10110110₂ = B6₁₆ = 182₁₀</code> — three representations of one value. Padding zeros are added only for conversion; they do not change the value.</p>
+<h3>How binary stores data (A1.2.2)</h3>
+<ul>
+<li><strong>Bit / byte:</strong> 1 bit = 0 or 1; 1 byte = 8 bits = 256 patterns (0–255). n bits → 2ⁿ patterns.</li>
+<li><strong>Integers:</strong> stored directly as binary place values; more bits → larger range. Signed values (e.g. two’s complement, −128…+127 in 8 bits) depend on interpretation.</li>
+<li><strong>Characters:</strong> a code is assigned then stored — ASCII <code>A = 65 = 01000001</code>, <code>a = 97</code>, character <code>'0' = 48</code> (not the value 0). Unicode/UTF-8 extends coverage to all world scripts.</li>
+<li><strong>Strings:</strong> sequence of encoded characters — <code>HELLO</code> → five binary byte values.</li>
+<li><strong>Images:</strong> a grid of <strong>pixels</strong>; 24-bit RGB uses 8 bits per channel (256 levels each) → 3 bytes per pixel. Size = width × height × colour depth.</li>
+<li><strong>Audio:</strong> analogue wave <strong>sampled</strong> at rate (44,100 Hz = 44,100 samples/s) with a bit depth per sample (16-bit).</li>
+<li><strong>Video:</strong> sequence of <strong>frames</strong> per second (fps) + audio track.</li>
+</ul>
+<p>Worked example (school formative style): a 800 × 600 image at 24 bits/pixel → 800 × 600 × 24 = <strong>11,520,000 bits</strong> = 1,440,000 bytes. One second of CD audio: 44,100 × 16 × 2 channels = 1,411,200 bits. Bits have “no meaning by themselves” — the format/encoding tells the system how to interpret them.</p>
+<h3>Logic gates (A1.2.3)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Gate</th><th>Output is 1 when…</th><th>Remember</th><th>Typical use</th></tr>
+<tr><td>AND</td><td>all inputs are 1</td><td>ALL</td><td>Multiple conditions must hold</td></tr>
+<tr><td>OR</td><td>at least one input is 1</td><td>ANY</td><td>Alternative triggers</td></tr>
+<tr><td>NOT</td><td>input is 0 (reverses)</td><td>OPPOSITE</td><td>Inverting a condition</td></tr>
+<tr><td>NAND</td><td>inputs are <em>not</em> both 1</td><td>NOT-AND</td><td>Universal gate</td></tr>
+<tr><td>NOR</td><td>all inputs are 0</td><td>NOT-OR</td><td>Universal gate</td></tr>
+<tr><td>XOR</td><td>inputs are <em>different</em></td><td>DIFFERENT → 1</td><td>Adders, comparison, error detection</td></tr>
+<tr><td>XNOR</td><td>inputs are the <em>same</em></td><td>SAME → 1</td><td>Equality checking</td></tr>
+</table>
+</div>
+<p>Gates are the building blocks of processors: arithmetic circuits, comparison circuits, control and memory circuits. NAND and NOR are <strong>universal</strong> — any Boolean operation can be built from either alone (e.g. <code>A NAND A = NOT A</code>).</p>
+<h3>Truth tables and Boolean expressions (A1.2.4)</h3>
+<p>Rows = 2ⁿ for n inputs (2 inputs → 4; 3 → 8; 4 → 16). For circuits with several gates, add an <strong>intermediate column</strong> per gate and work left → right. Boolean notation: <code>·</code> = AND, <code>+</code> = OR, <code>¬</code>/overbar = NOT, <code>⊕</code> = XOR — <code>+</code> is OR, not addition.</p>
+<div class="tablewrap">
+<table>
+<tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>NAND</th><th>NOR</th><th>XOR</th><th>XNOR</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+</table>
+</div>
+<p>Worked example (school formative): <code>X = C AND (A OR B)</code> — outputs for ABC = 000→111 are <strong>0,0,0,1,0,1,0,1</strong>. Mid-term style: <code>F = V(P + O)</code> gives 1 only for V=1 with P or O = 1; K-map grouping simplifies a truth table to <code>F = VP + VO</code>.</p>
+<figure class="diagram">
+<svg aria-label="Logic circuit: inputs A and B feed an AND gate producing X; X and input C feed an OR gate producing output Q" role="img" viewbox="0 0 760 220">
+<title>Logic diagram for Q = (A AND B) OR C</title>
+<text class="svg-text" x="20" y="60">A</text>
+<text class="svg-text" x="20" y="120">B</text>
+<text class="svg-text" x="20" y="190">C</text>
+<line class="svg-line" x1="35" x2="130" y1="55" y2="55"></line>
+<line class="svg-line" x1="35" x2="130" y1="115" y2="115"></line>
+<path class="svg-box" d="M130 35 L180 35 A50 50 0 0 1 180 135 L130 135 Z"></path>
+<text class="svg-text" x="148" y="90">AND</text>
+<line class="svg-line" x1="230" x2="288" y1="85" y2="85"></line>
+<text class="svg-dim" x="238" y="78">X = A·B</text>
+<line class="svg-line" x1="35" x2="150" y1="185" y2="185"></line>
+<path class="svg-line" d="M150 185 L150 115 L288 115"></path>
+<path class="svg-box" d="M290 60 Q343 62 358 100 Q343 138 290 140 Q316 100 290 60 Z"></path>
+<text class="svg-text" x="300" y="104">OR</text>
+<line class="svg-line" x1="355" x2="430" y1="100" y2="100"></line>
+<polygon fill="var(--ink)" points="430,100 422,96 422,104"></polygon>
+<text class="svg-text" x="440" y="104">Q = X + C</text>
+<text class="svg-dim" x="20" y="212">Q = (A AND B) OR C — read left to right; give intermediate signals names</text>
+</svg>
+<figcaption>Three inputs, two gates, one intermediate signal. The truth table for this circuit needs 8 rows and an X column before the Q column.</figcaption>
+</figure>
+<h3>Logic diagrams and simplification (A1.2.5)</h3>
+<ul>
+<li>Standard symbols: AND (flat left, D-shaped right), OR (curved left, pointed right), NOT (triangle + bubble), NAND/NOR/XNOR (base symbol + output bubble), XOR (OR + extra input curve).</li>
+<li>A bubble on a gate’s output = inverted output.</li>
+<li>Construct from an expression inside-out: <code>Q = (A AND B) OR C</code> → AND first, then OR with C.</li>
+<li>Reading a diagram: follow signals left→right, name intermediate outputs (<code>X = A AND B</code>), write the full expression, verify with a truth table.</li>
+</ul>
+<p><strong>Boolean algebra laws</strong> for simplification: identity (<code>A·1=A</code>, <code>A+0=A</code>), null (<code>A·0=0</code>, <code>A+1=1</code>), idempotent (<code>A·A=A</code>), complement (<code>A·¬A=0</code>, <code>A+¬A=1</code>), double negation, commutative, associative, distributive, and <strong>De Morgan’s</strong>: <code>¬(A AND B) = ¬A OR ¬B</code>; <code>¬(A OR B) = ¬A AND ¬B</code> (NOT crossing the brackets flips AND↔OR). <strong>Karnaugh maps</strong> group adjacent 1-cells (groups of 1, 2, 4, 8 — as large as possible) to find a minimal expression — the visual route to the same simplification.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Guaranteed-style parts: convert 206 to binary and hex showing working; explain why hex is a shorthand; a truth table from a problem description (“alarm sounds when armed AND door open” → AND); derive/simplify a Boolean expression with a K-map; calculate image size in bits and bytes.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Group binary→hex from the <strong>right</strong>. Read division remainders <strong>bottom→top</strong>. XOR ≠ OR (1,1 gives 0 for XOR). 3 inputs need 8 rows. Boolean <code>+</code> is OR, not addition. In diagrams, don’t forget output bubbles — AND+bubble is NAND.</p>
+</div>
+<p class="src">Source: LMS A1.2 Data representation and computer logic study notes; IB CS guide (FA 2027) A1.2 pp. 28–29; A1 Formative HL Markscheme Q3; Mid-Term Set 2 HL MS Q1(c); Revision-practice A1 number-conversion and logic drills.</p>
+</div>
+</details>
+<details class="topic" data-keywords="operating system hardware abstraction resource management memory file system device scheduling security accounting GUI virtualization networking FCFS round robin multilevel queue priority starvation aging convoy polling interrupt handler latency sensors controller actuator transducer feedback open-loop closed-loop deadlock resource contention context switching multitasking thermostat autonomous vehicle traffic lights" data-title="A1.3 Operating systems and control systems" data-unit="A1 Computer fundamentals" id="topic-a1-3">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">A1.3</span><span class="name">Operating systems and control systems</span><span class="tag">A1.3.5–A1.3.7 HL</span></summary>
+<div class="body">
+<h3>Role and functions (A1.3.1–A1.3.2)</h3>
+<p>An OS <strong>abstracts hardware complexity</strong> and <strong>manages system resources</strong> — the middle layer between users/applications and hardware. Applications request services (save a file, send a packet) without touching low-level device details; the OS provides a standardised interface so software works across different hardware.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Function</th><th>What it does</th><th>Think of it as</th></tr>
+<tr><td>System integrity</td><td>Keeps background operations stable; stops processes interfering</td><td>“Is the system still healthy?”</td></tr>
+<tr><td>Memory management</td><td>Allocates/tracks/protects RAM; frees memory when processes end</td><td>“Who gets RAM?”</td></tr>
+<tr><td>File system</td><td>Creates, stores, locates, protects files and folders</td><td>“Where do files live?”</td></tr>
+<tr><td>Device management</td><td>Communicates with hardware, usually via device drivers</td><td>“How does software reach hardware?”</td></tr>
+<tr><td>Scheduling</td><td>Allocates CPU time among processes</td><td>“Who gets CPU time?”</td></tr>
+<tr><td>Security</td><td>Authentication (passwords, biometrics), permissions, process isolation</td><td>“Who is allowed what?”</td></tr>
+<tr><td>Accounting</td><td>Records resource usage per user/process</td><td>“Who used what?”</td></tr>
+<tr><td>GUI</td><td>Visual interaction — windows, icons, menus, pointer</td><td>“How does the user interact?”</td></tr>
+<tr><td>Virtualization</td><td>Virtual machines sharing one physical machine</td><td>“Many computers in one?”</td></tr>
+<tr><td>Networking</td><td>Manages connections, protocols, shared network resources</td><td>“How do we talk to other machines?”</td></tr>
+</table>
+</div>
+<h3>Scheduling approaches (A1.3.3)</h3>
+<p>A <strong>process</strong> is a running program; ready processes wait in the <strong>ready queue</strong>. Goals: high CPU utilisation, good throughput, low waiting and response time, fairness.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Approach</th><th>Rule</th><th>Strength</th><th>Main issue</th><th>Suits</th></tr>
+<tr><td><strong>FCFS</strong></td><td>Arrival order; runs to completion/block</td><td>Simple, fair by arrival</td><td><strong>Convoy effect</strong> — one long job delays many short ones; poor interactive response</td><td>Simple batch work</td></tr>
+<tr><td><strong>Round robin</strong></td><td>Fixed <strong>time quantum</strong> each turn, then back of queue</td><td>Fair turns; good response</td><td>Context-switching overhead; quantum choice matters (too small → overhead, too large → behaves like FCFS)</td><td>Interactive systems</td></tr>
+<tr><td><strong>Multilevel queue</strong></td><td>Processes split into queues (system/interactive/background), each with its own policy</td><td>Treats process types differently</td><td>Complex; low queues can be starved</td><td>Systems with clear process classes</td></tr>
+<tr><td><strong>Priority</strong></td><td>Highest priority first</td><td>Critical tasks run soon</td><td><strong>Starvation</strong> of low-priority processes — fix with <strong>aging</strong> (priority rises with waiting time)</td><td>Time-critical workloads</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Gantt-style CPU timeline comparing first-come first-served with round robin for processes P1, P2 and P3" role="img" viewbox="0 0 760 300">
+<title>FCFS vs Round Robin timeline</title>
+<text class="svg-text" x="20" y="30">FCFS — arrivals P1, P2, P3 (bursts 8, 4, 12)</text>
+<rect class="svg-box" height="36" width="200" x="90" y="45"></rect>
+<text class="svg-text" x="160" y="68">P1 (0–8)</text>
+<rect class="svg-box" height="36" width="100" x="290" y="45"></rect>
+<text class="svg-text" x="310" y="68">P2 (8–12)</text>
+<rect class="svg-box" height="36" width="300" x="390" y="45"></rect>
+<text class="svg-text" x="500" y="68">P3 (12–24)</text>
+<line class="svg-line" x1="90" x2="690" y1="95" y2="95"></line>
+<text class="svg-dim" x="90" y="110">0</text>
+<text class="svg-dim" x="282" y="110">8</text>
+<text class="svg-dim" x="378" y="110">12</text>
+<text class="svg-dim" x="668" y="110">24</text>
+<text class="svg-text" x="20" y="150">ROUND ROBIN — quantum q = 4</text>
+<rect class="svg-box" height="36" width="100" x="90" y="165"></rect>
+<text class="svg-text" x="115" y="188">P1 0–4</text>
+<rect class="svg-box" height="36" width="100" x="190" y="165"></rect>
+<text class="svg-text" x="215" y="188">P2 4–8</text>
+<rect class="svg-box" height="36" width="100" x="290" y="165"></rect>
+<text class="svg-text" x="315" y="188">P3 8–12</text>
+<rect class="svg-box" height="36" width="100" x="390" y="165"></rect>
+<text class="svg-text" x="415" y="188">P1 12–16</text>
+<rect class="svg-box" height="36" width="200" x="490" y="165"></rect>
+<text class="svg-text" x="540" y="188">P3 16–24</text>
+<line class="svg-line" x1="90" x2="690" y1="215" y2="215"></line>
+<text class="svg-dim" x="90" y="230">0</text>
+<text class="svg-dim" x="182" y="230">4</text>
+<text class="svg-dim" x="282" y="230">8</text>
+<text class="svg-dim" x="382" y="230">12</text>
+<text class="svg-dim" x="482" y="230">16</text>
+<text class="svg-dim" x="668" y="230">24</text>
+<text class="svg-green" x="90" y="262">RR: every process gets first CPU time sooner — response ↑, but switching overhead ↑</text>
+</svg>
+<figcaption>Same three processes, two rules. FCFS finishes P1 first but P3 waits 12 before starting; Round Robin lets P2 and P3 start within one quantum each — responsiveness traded for switching overhead.</figcaption>
+</figure>
+<h3>Polling vs interrupt handling (A1.3.4)</h3>
+<p><strong>Polling</strong> — the CPU repeatedly checks a device (“anything yet?”). <strong>Interrupt</strong> — the device signals the CPU when an event needs attention; the CPU saves state, runs the handler, restores and continues. Polling = CPU asks; interrupt = device tells.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Factor</th><th>Polling</th><th>Interrupts</th></tr>
+<tr><td>Event frequency</td><td>Works when events are frequent (checks rarely wasted)</td><td>Very frequent events → handling overhead stacks up</td></tr>
+<tr><td>CPU overhead</td><td>Wasted checks when nothing happens</td><td>No wasted checks, but each handler costs save/restore work</td></tr>
+<tr><td>Power source</td><td>Keeps CPU active — bad for battery devices</td><td>CPU can idle in low-power states and wake on signal</td></tr>
+<tr><td>Predictability</td><td>Known check intervals — predictable</td><td>Asynchronous timing</td></tr>
+<tr><td>Latency</td><td>Waits for next check</td><td>Fast response; can still delay under heavy load or masked interrupts</td></tr>
+<tr><td>Security</td><td>Centrally controlled checks</td><td>Uncontrolled interrupt floods can consume CPU — OS must control sources and priorities</td></tr>
+</table>
+</div>
+<p>Scenarios: keyboard/mouse (unpredictable → interrupts), network packets (unpredictable, but very high rates can make interrupts expensive — batch them), disk I/O completion (interrupts free the CPU meanwhile), embedded sensors on battery (interrupts + sleep), real-time systems (choice depends on whether rapid notification or predictable timing matters more).</p>
+<h3>Multitasking and resource allocation — HL only (A1.3.5)</h3>
+<p>The OS switches CPU time between processes (on a single core, rapid switching — context switch: save one process’s state, load another’s; too much switching = overhead). Challenges: <strong>task scheduling</strong> (which process, when), <strong>resource contention</strong> (two processes need the same printer/RAM/CPU — OS queues and controls access), and <strong>deadlock</strong> — each process holds a resource the other needs, none can proceed.</p>
+<p>Deadlock needs four conditions together: <strong>M</strong>utual exclusion, <strong>H</strong>old-and-wait, <strong>N</strong>o pre-emption, <strong>C</strong>ircular wait (M-H-N-C). OS responses: <em>prevention</em> (break a condition, e.g. request resources in a fixed order), <em>avoidance</em> (check requests for unsafe states), <em>detection and recovery</em> (terminate/release/restart).</p>
+<h3>Control system components — HL only (A1.3.6)</h3>
+<p>Control systems follow <strong>input → process → output</strong>. <strong>Open-loop</strong>: no feedback — timer toaster, fixed-cycle microwave; simple, cheap, cannot correct itself. <strong>Closed-loop</strong>: a sensor feeds the actual output back to the controller, which compares desired vs actual and adjusts — thermostats, cruise control.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Component</th><th>Role</th><th>Example</th></tr>
+<tr><td>Controller</td><td>Decision-maker</td><td>Compares 22°C target with measured temperature</td></tr>
+<tr><td>Sensor</td><td>Detects a physical condition</td><td>Temperature, motion, moisture, light sensor</td></tr>
+<tr><td>Actuator</td><td>Produces the physical action</td><td>Heater, motor, valve, brake</td></tr>
+<tr><td>Transducer</td><td>Converts one energy form ↔ another</td><td>Microphone (sound→signal), speaker, motor</td></tr>
+<tr><td>Control algorithm</td><td>Rules deciding the response</td><td><code>IF temp &lt; 22 THEN heater ON</code></td></tr>
+<tr><td>Feedback</td><td>Reports the actual state/output</td><td>Measured temperature returned to controller</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Closed-loop control system: desired temperature input to controller, control signal to actuator, process heats the room, output temperature is sensed and fed back to the controller" role="img" viewbox="0 0 760 230">
+<title>Closed-loop control system</title>
+<rect class="svg-box" height="60" width="130" x="20" y="60"></rect>
+<text class="svg-text" x="38" y="84">INPUT</text>
+<text class="svg-dim" x="38" y="100">desired 22°C</text>
+<rect class="svg-box" height="60" width="150" x="190" y="60"></rect>
+<text class="svg-text" x="208" y="84">CONTROLLER</text>
+<text class="svg-dim" x="208" y="100">control algorithm</text>
+<rect class="svg-box" height="60" width="140" x="380" y="60"></rect>
+<text class="svg-text" x="400" y="84">ACTUATOR</text>
+<text class="svg-dim" x="400" y="100">heater ON</text>
+<rect class="svg-box" height="60" width="170" x="560" y="60"></rect>
+<text class="svg-text" x="590" y="84">PROCESS</text>
+<text class="svg-dim" x="590" y="100">room warms →</text>
+<text class="svg-dim" x="590" y="114">OUTPUT 22°C</text>
+<line class="svg-line" x1="150" x2="185" y1="90" y2="90"></line>
+<polygon fill="var(--ink)" points="190,90 182,86 182,94"></polygon>
+<line class="svg-line" x1="340" x2="375" y1="90" y2="90"></line>
+<polygon fill="var(--ink)" points="380,90 372,86 372,94"></polygon>
+<line class="svg-line" x1="520" x2="555" y1="90" y2="90"></line>
+<polygon fill="var(--ink)" points="560,90 552,86 552,94"></polygon>
+<path class="svg-accent" d="M645 120 L645 170 L265 170 L265 120"></path>
+<polygon fill="var(--accent)" points="265,120 261,128 269,128"></polygon>
+<text class="svg-green" x="300" y="162">FEEDBACK — sensor measures actual temperature</text>
+<text class="svg-dim" x="300" y="190">controller: IF measured ≥ 22 THEN heater OFF (closed loop)</text>
+</svg>
+<figcaption>Sense → decide → act → check. The feedback path is what makes it closed-loop: the output influences the next decision.</figcaption>
+</figure>
+<h3>Real-world control systems — HL only (A1.3.7)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Application</th><th>Sensors / inputs</th><th>Actuators / outputs</th></tr>
+<tr><td>Autonomous vehicle</td><td>Cameras, radar, lidar, positioning</td><td>Steering, brakes, motor</td></tr>
+<tr><td>Home thermostat</td><td>Temperature sensor</td><td>Heater / cooler</td></tr>
+<tr><td>Elevator controller</td><td>Floor requests, position, door sensors</td><td>Motor, brakes, doors</td></tr>
+<tr><td>Washing machine</td><td>Water level, temperature, door</td><td>Valves, heater, drum motor</td></tr>
+<tr><td>Traffic signals</td><td>Vehicle sensors, pedestrian buttons, timers</td><td>Signal lamps (fixed timer = open-loop)</td></tr>
+<tr><td>Irrigation</td><td>Soil moisture</td><td>Pump / valve</td></tr>
+<tr><td>Home security</td><td>Motion, door/window, glass-break</td><td>Alarm, notification</td></tr>
+<tr><td>Automatic doors</td><td>Proximity / motion</td><td>Door motor</td></tr>
+</table>
+</div>
+<p>Limits to mention in evaluations: sensor errors → wrong decisions, algorithm errors, hardware failure, security risks for connected systems, power dependence.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Compare scheduling approaches with a scenario (interactive OS → round robin); evaluate polling vs interrupts with the six-factor table; HL: explain OS multitasking on a robot (Mid-Term Set 2 did exactly this — processes, CPU switching, resource allocation, contention, deadlock, 3 marks); identify control-system components; justify open vs closed loop for a device.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Starvation (low priority never runs) ≠ deadlock (nobody can run). Aging is the starvation fix. Priority numbering direction varies by system — say “highest priority”. A traffic light on a fixed timer is open-loop even though it “acts automatically” — no feedback about actual traffic. Sensors detect; transducers convert.</p>
+</div>
+<p class="src">Source: LMS A1.3 Operating systems–Control systems study notes; CLM Scheduling, Polling &amp; Interrupts teaching PPT (A1.3.3–A1.3.4); OS Lesson 1 PPT (A1.3.1–A1.3.2); Mid-Term Set 2 HL MS Q1(d); A1 Formative HL Markscheme Q4–Q5.</p>
+</div>
+</details>
+<details class="topic" data-keywords="interpreter compiler translation source code machine code error detection translation time portability JIT just-in-time bytecode virtual machine cross-platform performance-critical rapid development" data-title="A1.4 Translation — HL only" data-unit="A1 Computer fundamentals" id="topic-a1-4">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">A1.4</span><span class="name">Translation</span><span class="tag">{HL}</span></summary>
+<div class="body">
+<h3>Interpreters vs compilers (A1.4.1 — HL only)</h3>
+<p>The CPU executes machine code; programmers write high-level source code; a <strong>translator</strong> bridges the two. An <strong>interpreter</strong> translates and executes <em>as the program runs</em>. A <strong>compiler</strong> translates the whole program <em>before</em> execution into machine code or an intermediate form.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Factor</th><th>Interpreter</th><th>Compiler</th></tr>
+<tr><td>Translation timing</td><td>During execution, statement by statement</td><td>Once, before execution (build step)</td></tr>
+<tr><td>Error detection</td><td>At execution, when the failing line runs; unexecuted code may hide errors</td><td>Many errors caught before the program ever runs</td></tr>
+<tr><td>Execution performance</td><td>Runtime translation overhead — slower</td><td>Fast; compiler can optimise</td></tr>
+<tr><td>Portability</td><td>Source runs anywhere a suitable interpreter exists</td><td>Output can be platform-specific (per processor/OS)</td></tr>
+<tr><td>Development loop</td><td>Write → run → fix, no build — rapid testing</td><td>Edit → compile → test; compile time cost</td></tr>
+<tr><td>Distribution</td><td>Needs the interpreter on the target machine</td><td>Ship the executable; source stays private</td></tr>
+</table>
+</div>
+<h3>JIT and bytecode</h3>
+<p><strong>Just-in-time compilation</strong> hybrids the two: at runtime, frequently executed code is compiled to efficient machine code — best of both when hot code runs many times, at the cost of runtime compilation overhead and memory. <strong>Bytecode</strong>: source is first compiled to a portable intermediate form executed by a virtual machine (e.g. Java’s model) — the same bytecode runs on any platform with the right runtime; portability depends on that runtime existing.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Scenario</th><th>Better fit</th><th>Why</th></tr>
+<tr><td>Rapid development and testing</td><td>Interpreter</td><td>Immediate run/fix cycle, no build stage</td></tr>
+<tr><td>Performance-critical (game engine, OS, simulation)</td><td>Compiler (+ JIT for hot paths)</td><td>Efficient machine code, no repeated translation</td></tr>
+<tr><td>Cross-platform app on Windows/macOS/Linux</td><td>Bytecode + per-platform runtime</td><td>One intermediate form, each OS supplies a runtime</td></tr>
+</table>
+</div>
+<div class="exam">
+<span class="label">Exam application — evaluate</span>
+<p>This is a single syllabus point with the command term <em>evaluate</em>: expect a 4–6 mark question weighing interpreter vs compiler (or JIT/bytecode) for a named scenario. Structure: criteria (development speed, execution speed, error detection, portability) → both sides → judgement with a condition (“for this performance-critical application…”)..</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Don’t claim interpreters find errors “earlier” — they report at the failing line during execution; compilers catch many errors before running. Don’t claim compiled code is always platform-independent — native machine code targets a specific architecture. Portability of any approach depends on the right translator/runtime being installed.</p>
+</div>
+<p class="src">Source: LMS A1.4 Translators study notes; IB CS guide (FA 2027) A1.4 p. 30 (HL only — mechanics, error detection, translation time, portability, JIT, bytecode, three scenario families).</p>
+</div>
+</details>
+</section>
+<!-- ==================== UNIT B1 ==================== -->
+<section class="block" id="unit-b1">
+<h2>B1 — Computational thinking</h2>
+<details class="topic" data-keywords="problem specification constraints objectives input output evaluation criteria abstraction decomposition pattern recognition algorithmic design flowchart symbols oval rectangle diamond parallelogram flowline connector trace table execution flow variables" data-title="B1.1 Approaches to computational thinking" data-unit="B1 Computational thinking" id="topic-b1-1">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">B1.1</span><span class="name">Approaches to computational thinking</span></summary>
+<div class="body">
+<h3>Constructing a problem specification (B1.1.1)</h3>
+<p>A specification states <em>what</em> the solution must do before any code is written. Remember <strong>P-C-O-I-O-E</strong>:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Part</th><th>Question it answers</th><th>School attendance example</th></tr>
+<tr><td><strong>P</strong>roblem statement</td><td>What is wrong, for whom?</td><td>Manual attendance is slow and error-prone</td></tr>
+<tr><td><strong>C</strong>onstraints &amp; limitations</td><td>What restrictions apply?</td><td>Existing computers only; only teachers may edit; data protected; fixed deadline</td></tr>
+<tr><td><strong>O</strong>bjectives &amp; goals</td><td>What should the solution achieve?</td><td>Fast recording, fewer errors, automatic percentages</td></tr>
+<tr><td><strong>I</strong>nput specifications</td><td>What data enters, in what form?</td><td>Student ID (must exist), date, Present/Absent</td></tr>
+<tr><td><strong>O</strong>utput specifications</td><td>What is produced?</td><td>Daily lists, per-student %, monthly report</td></tr>
+<tr><td><strong>E</strong>valuation criteria</td><td>How is success measured?</td><td>“Record displayed within 2 s” — specific and testable, not “fast”</td></tr>
+</table>
+</div>
+<h3>The four fundamental concepts (B1.1.2)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Concept</th><th>Meaning</th><th>Example</th></tr>
+<tr><td><strong>Abstraction</strong></td><td>Keep only relevant information; hide the rest</td><td>Navigation app keeps roads + distances, drops building colours</td></tr>
+<tr><td><strong>Algorithmic design</strong></td><td>Clear, ordered, terminating steps</td><td>Find-largest-of-three procedure</td></tr>
+<tr><td><strong>Decomposition</strong></td><td>Break one big problem into manageable sub-problems</td><td>Online shop → accounts, search, cart, payment, delivery</td></tr>
+<tr><td><strong>Pattern recognition</strong></td><td>Spot similarities, repetitions, relationships</td><td>Weekday morning traffic peaks recur; reusable input–process–check–output structure</td></tr>
+</table>
+</div>
+<p>Distinguish carefully: <strong>abstraction</strong> decides what information matters; <strong>decomposition</strong> decides how the problem divides. <strong>Pattern recognition</strong> finds what repeats; <strong>algorithmic design</strong> writes the procedure.</p>
+<h3>Applying computational thinking (B1.1.3)</h3>
+<p>CT is a <strong>toolkit, not necessarily programming</strong> — it develops the solution; programming implements it. Applications to quote: software development (decompose modules, abstract data needs), data analysis (select variables, find trends), machine learning (features + patterns in data), database design (entities, relationships), network security (detect suspicious patterns such as repeated failed logins).</p>
+<h3>Tracing flowcharts (B1.1.4)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Symbol</th><th>Shape</th><th>Purpose</th></tr>
+<tr><td>Start/End</td><td>Oval</td><td>Where execution begins / finishes</td></tr>
+<tr><td>Process</td><td>Rectangle</td><td>Calculation, assignment, variable update</td></tr>
+<tr><td>Decision</td><td>Diamond</td><td>Condition with Yes/No branches — follow only one</td></tr>
+<tr><td>Input/Output</td><td>Parallelogram</td><td>Receive data / display results</td></tr>
+<tr><td>Flowline</td><td>Arrow</td><td>Direction of control — follow arrows, not reading order</td></tr>
+<tr><td>Connector</td><td>Small circle</td><td>Flow continues elsewhere (large charts)</td></tr>
+</table>
+</div>
+<p>Trace protocol: start at Start → follow every arrow → at each process, <strong>update variables immediately</strong> → at each decision, evaluate with current values and take one branch → repeat loops until their condition fails → record every output.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Step</th><th>Operation</th><th>x</th><th>Condition</th><th>Output</th></tr>
+<tr><td>Start</td><td>x = 1</td><td>1</td><td>—</td><td>—</td></tr>
+<tr><td>1</td><td>output x; x = x + 2</td><td>1 → 3</td><td>x &lt; 6 → True</td><td>1</td></tr>
+<tr><td>2</td><td>output x; x = x + 2</td><td>3 → 5</td><td>x &lt; 6 → True</td><td>3</td></tr>
+<tr><td>3</td><td>output x; x = x + 2</td><td>5 → 7</td><td>x &lt; 6 → False</td><td>5</td></tr>
+<tr><td>End</td><td>—</td><td>7</td><td>loop exits</td><td>1, 3, 5</td></tr>
+</table>
+</div>
+<p>Trace-table discipline is the same skill used for programs (B2.1), sorts and searches (B2.4) — one row per pass, newest values only.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Expect: construct a specification from a scenario (name all six parts); identify which CT concept a described action uses; trace a flowchart and state all outputs plus final variable values. The guide flags a Paper 2 question “with a focus on algorithmic thinking without the need to interpret or write code” — flowchart tracing is exactly that.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Follow the <strong>arrows</strong>, not top-to-bottom reading order. Never follow both branches of a decision. Use the newest variable value (<code>x = x + 3</code> changes x immediately). <code>x &gt;= 5</code> is true when x = 5; <code>x &gt; 5</code> is not. Record every output inside loops, not just the last.</p>
+</div>
+<p class="src">Source: LMS B1 Computational Thinking study notes; IB CS guide (FA 2027) B1.1 pp. 37–38; B1 Revision QP-1; flowchart-practice worksheet; B2 study-note trace examples.</p>
+</div>
+</details>
+</section>
+<!-- ==================== UNIT B2 ==================== -->
+<section class="block" id="unit-b2">
+<h2>B2 — Programming</h2>
+<details class="topic" data-keywords="variables global local scope Boolean char decimal integer string data types substring extract concatenate replace find indexing exception handling try catch except finally debugging trace table breakpoint print statement step-by-step testing" data-title="B2.1 Programming fundamentals" data-unit="B2 Programming" id="topic-b2-1">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">B2.1</span><span class="name">Programming fundamentals</span></summary>
+<div class="body">
+<h3>Variables, data types and scope (B2.1.1)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Type</th><th>Stores</th><th>Example</th></tr>
+<tr><td>Boolean</td><td>True / False</td><td><code>hasPassed = True</code></td></tr>
+<tr><td>char</td><td>One character</td><td><code>grade = 'A'</code></td></tr>
+<tr><td>integer</td><td>Whole number</td><td><code>age = 17</code></td></tr>
+<tr><td>decimal</td><td>Fractional number</td><td><code>average = 82.5</code></td></tr>
+<tr><td>string</td><td>Character sequence</td><td><code>name = "Aarav"</code></td></tr>
+</table>
+</div>
+<p><strong>Global</strong> variables are declared outside functions — accessible across the program, easy sharing, but any part can change them (harder debugging). <strong>Local</strong> variables live inside a function/block — safer and independent, invisible outside their scope. Same-named global and local variables can coexist; when tracing, work out which scope each assignment touches.</p>
+<p>Trace discipline — <code>x = 10; y = 4; z = x + y; x = z * 2; y = x − 5</code> → z = 14, x = 28, y = 23; outputs <strong>28, 23, 14</strong>. Assignment <code>score = score + 10</code> means “compute with the current value, then replace”.</p>
+<h3>Substrings (B2.1.2)</h3>
+<ul>
+<li><strong>Extract</strong> by start/end or start+length: <code>word[3:6]</code> on <code>"COMPUTER"</code> → <code>"PUT"</code> (0-based, end excluded).</li>
+<li><strong>Find</strong> first: <code>email.find("@")</code> → split <code>rakesh@example.com</code> into username <code>email[:pos]</code> and domain <code>email[pos+1:]</code>.</li>
+<li><strong>Alter</strong>: upper/lowercase, strip characters. <strong>Concatenate</strong>: <code>first + " " + last</code>. <strong>Replace</strong>: <code>text.replace("cats", "dogs")</code>.</li>
+<li>Combined: rebuild <code>"STU2026A"</code> → <code>code[:3] + "2027" + code[7:]</code> = <code>"STU2027A"</code>.</li>
+</ul>
+<p>Spaces count as characters; a space has an index. Indexing convention (0- vs 1-based) must follow the question.</p>
+<h3>Exception handling (B2.1.3)</h3>
+<p>Failure points: <strong>unexpected inputs</strong> (user types “hello” for an age), <strong>resource unavailability</strong> (missing file, dead network), <strong>logic errors</strong> (runs but computes wrongly — exceptions do <em>not</em> fix these; testing and debugging do).</p>
+<div class="tablewrap">
+<table>
+<tr><th>Block</th><th>Python</th><th>Role</th></tr>
+<tr><td>Risky code</td><td><code>try:</code></td><td>Code that may raise an exception</td></tr>
+<tr><td>Handler</td><td><code>except ExceptionType:</code></td><td>Respond with a meaningful message / recovery</td></tr>
+<tr><td>Cleanup</td><td><code>finally:</code></td><td>Always runs — close files, release resources</td></tr>
+</table>
+</div>
+<p>Example: <code>int(input())</code> raising <code>ValueError</code> on “abc”; <code>10 / number</code> raising <code>ZeroDivisionError</code>; opening a missing file raising <code>FileNotFoundError</code>. Good handlers name the problem and the next step — not “Something went wrong”.</p>
+<h3>Debugging techniques (B2.1.4)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Technique</th><th>What it does</th><th>Best for</th></tr>
+<tr><td><strong>Trace table</strong></td><td>Records variable values per step/iteration</td><td>Loops and repeated updates; finding where a value first goes wrong</td></tr>
+<tr><td><strong>Breakpoint</strong></td><td>Pauses execution at a chosen line; inspect state</td><td>Long programs; inspecting values at a suspicious point</td></tr>
+<tr><td><strong>Print statements</strong></td><td>Temporarily display values/flow markers</td><td>Quick checks; which branch executed</td></tr>
+<tr><td><strong>Step-by-step execution</strong></td><td>One statement at a time (step over / into / out)</td><td>Seeing exactly when values change</td></tr>
+</table>
+</div>
+<p>Process: reproduce → expected vs actual → locate suspicious section → trace/inspect → fix one thing → re-test including boundary values. <strong>Testing</strong> reveals a failure exists; <strong>debugging</strong> finds its cause. Remove temporary prints afterwards.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Trace a program with mixed types and scope (state all outputs); construct a substring program (split an ID/email/date); explain why exception handling is used around file opening; match each debugging technique to a situation. Mid-Term Set 2 traced a 4-iteration room-monitoring loop — 1 mark per correct row plus the final output.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p><code>'A'</code> is a char, <code>"Apple"</code> is a string. <code>=</code> assigns, <code>==</code> compares. Don’t use string values in arithmetic. In traces, replace values the moment they are assigned. Logic errors need debugging — try/except cannot repair wrong formulas.</p>
+</div>
+<p class="src">Source: LMS B2.1 Programming Fundamentals study notes; Outlook Python Strings Teaching Guide; SDL Exception Handling; ThemeB-2.1 questions; Mid-Term Set 2 HL MS Section B Q1–Q2; IB CS guide (FA 2027) B2.1 pp. 38.</p>
+</div>
+</details>
+<details class="topic" data-keywords="static dynamic data structure memory allocation resizing array list ArrayList Java Python 1D 2D stack LIFO push pop peek isEmpty overflow underflow queue FIFO enqueue dequeue front circular printer buffer complexity O(1) O(n)" data-title="B2.2 Data structures" data-unit="B2 Programming" id="topic-b2-2">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">B2.2</span><span class="name">Data structures</span></summary>
+<div class="body">
+<h3>Static vs dynamic (B2.2.1)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Feature</th><th>Static (e.g. array)</th><th>Dynamic (e.g. linked list, dynamic array)</th></tr>
+<tr><td>Size</td><td>Fixed at creation</td><td>Grows/shrinks at runtime</td></tr>
+<tr><td>Memory</td><td>Allocated up front; unused capacity wasted</td><td>Allocated on demand; links/references add overhead; fragmentation possible</td></tr>
+<tr><td>Access</td><td>Direct index access — fast, predictable</td><td>May require traversal to reach an element</td></tr>
+<tr><td>Resizing</td><td>New structure + copy</td><td>Automatic (dynamic arrays copy on growth)</td></tr>
+<tr><td>Choose when</td><td>Data size known and stable (days of the week, class of 30)</td><td>Size unknown/changing (online users, playlist)</td></tr>
+</table>
+</div>
+<h3>Arrays and lists (B2.2.2)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Operation</th><th>Python list</th></tr>
+<tr><td>Size</td><td><code>len(lst)</code></td></tr>
+<tr><td>Read element</td><td><code>lst[i]</code> (negative ok: <code>lst[-1]</code>)</td></tr>
+<tr><td>Write element</td><td><code>lst[i] = v</code></td></tr>
+<tr><td>Add</td><td><code>append(v)</code> / <code>insert(i, v)</code></td></tr>
+<tr><td>Remove</td><td><code>remove(v)</code> / <code>pop(i)</code></td></tr>
+<tr><td>Traverse</td><td><code>for x in lst:</code></td></tr>
+</table>
+</div>
+<p>1D = one index, a sequence; 2D = two indexes <code>m[row][col]</code> — first row, then column; nested loops traverse row-by-row. Python lists are dynamic. Valid indexes run 0…length−1 — index 5 on a 5-element list is out of range.</p>
+<h3>Stacks — LIFO (B2.2.3)</h3>
+<p>Add and remove at the <strong>top</strong> only — last in, first out (stack of plates). Operations: <strong>push</strong> (add to top), <strong>pop</strong> (remove + return top), <strong>peek</strong> (read top without removing), <strong>isEmpty</strong> (check before popping — popping empty = <em>underflow</em>; pushing onto a full fixed stack = <em>overflow</em>). All four are typically <strong>O(1)</strong>; storing n elements is O(n) space.</p>
+<h3>Queues — FIFO (B2.2.4)</h3>
+<p>Add at the <strong>rear</strong>, remove from the <strong>front</strong> — first in, first out (ticket counter). Operations: <strong>enqueue</strong>, <strong>dequeue</strong>, <strong>front</strong> (next element without removing), <strong>isEmpty</strong>. O(1) with a good implementation; a <em>circular</em> queue reuses vacated front slots. Classic scenario: a shared printer serves documents in arrival order — a stack would print the newest job first, which is wrong.</p>
+<figure class="diagram">
+<svg aria-label="Stack versus queue: a vertical stack with push and pop at the top, and a horizontal queue with enqueue at the rear and dequeue at the front" role="img" viewbox="0 0 760 290">
+<title>Stack vs queue</title>
+<text class="svg-text" x="20" y="30">STACK — LIFO</text>
+<rect class="svg-box" height="40" width="150" x="80" y="210"></rect>
+<text class="svg-text" x="140" y="235">10</text>
+<rect class="svg-box" height="40" width="150" x="80" y="165"></rect>
+<text class="svg-text" x="140" y="190">20</text>
+<rect class="svg-box" height="40" width="150" x="80" y="120"></rect>
+<text class="svg-text" x="140" y="145">30</text>
+<rect class="svg-box" height="40" width="150" x="80" y="75"></rect>
+<text class="svg-text" x="140" y="100">40 (top)</text>
+<line class="svg-accent" x1="250" x2="120" y1="95" y2="40"></line>
+<polygon fill="var(--accent)" points="120,75 118,64 128,70"></polygon>
+<text class="svg-green" x="250" y="40">push 40 → top · pop 40 ← top · peek reads 40</text>
+<text class="svg-dim" x="80" y="272">only the top is touched — O(1) operations</text>
+<text class="svg-text" x="430" y="30">QUEUE — FIFO</text>
+<rect class="svg-box" height="50" width="60" x="430" y="80"></rect>
+<text class="svg-text" x="448" y="110">10</text>
+<rect class="svg-box" height="50" width="60" x="495" y="80"></rect>
+<text class="svg-text" x="513" y="110">20</text>
+<rect class="svg-box" height="50" width="60" x="560" y="80"></rect>
+<text class="svg-text" x="578" y="110">30</text>
+<rect class="svg-box" height="50" width="60" x="625" y="80"></rect>
+<text class="svg-text" x="643" y="110">40</text>
+<line class="svg-accent" x1="420" x2="425" y1="105" y2="105"></line>
+<polygon fill="var(--accent)" points="430,105 422,101 422,109"></polygon>
+<text class="svg-green" x="380" y="160">dequeue 10 ← front</text>
+<line class="svg-accent" x1="690" x2="690" y1="60" y2="75"></line>
+<polygon fill="var(--accent)" points="690,80 686,72 694,72"></polygon>
+<text class="svg-green" x="560" y="55">enqueue 50 → rear</text>
+<text class="svg-dim" x="430" y="200">enter at the rear, leave from the front —</text>
+<text class="svg-dim" x="430" y="214">printer jobs, process ready-queues, buffers</text>
+</svg>
+<figcaption>Stack: one door, so the newest item leaves first. Queue: two doors, so the oldest item leaves first. Both give O(1) add/remove and O(n) storage for n items.</figcaption>
+</figure>
+<p>Choosing: undo/backtracking/nested brackets/reversal → stack. Arrival-order processing → queue (printers, CPU ready queue, packet buffers, breadth-first search). Ask: “must the most recent item be handled first (stack) or the oldest (queue)?”</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Compare static vs dynamic for a scenario; construct add/remove/traverse code for a list; explain stack or queue operations with performance/memory impact; justify the right structure for a problem (undo history → stack; printer → queue). Stack/queue operations are O(1) — be ready to say why (single-end access, no traversal).</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Index vs position (first element is index 0 in Python). Use <code>len(x)</code> for the length. 2D order is <code>[row][col]</code>. Overflow = push onto full; underflow = pop/dequeue from empty. LIFO vs FIFO mixed up is the classic one-mark loss.</p>
+</div>
+<p class="src">Source: LMS B2.2 Data Structures study notes; Theme B 2.2 Data Structures student worksheet; IB CS guide (FA 2027) B2.2 pp. 38–39.</p>
+</div>
+</details>
+<details class="topic" data-keywords="sequence selection iteration if else elif else if relational operators Boolean AND OR NOT counted loop conditional while for range nested functions modularization parameters arguments return scope reusable maintainable infinite loop deadlock boundary off-by-one" data-title="B2.3 Programming constructs" data-unit="B2 Programming" id="topic-b2-3">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">B2.3</span><span class="name">Programming constructs</span></summary>
+<div class="body">
+<h3>Sequence (B2.3.1)</h3>
+<p>Instructions must run in dependency order — produce a value <em>before</em> using it. <code>average = total/3</code> before <code>total = m1+m2+m3</code> is wrong; so is printing before calculating. Sequence errors cause incorrect output, and in loops a missing update causes an <strong>infinite loop</strong> (<code>count = count + 0</code> never progresses). In concurrent programs, inconsistent order of acquiring shared resources contributes to <strong>deadlock</strong> — request resources in a consistent order, release promptly.</p>
+<h3>Selection (B2.3.2)</h3>
+<p><code>if</code> (act when true), <code>if…else</code> (one of two paths), <code>if…elif…else</code> (Python) for many outcomes. Conditions use relational operators <code>&lt; &lt;= &gt; &gt;= == !=</code> combined with <strong>AND</strong> (all true), <strong>OR</strong> (at least one), <strong>NOT</strong> (invert). Selection works with or without Boolean operators — a single comparison (<code>temp &gt; 30</code>) or a bare Boolean variable (<code>if isLoggedIn:</code>) is enough.</p>
+<p>Multi-branch order matters: check <code>marks &gt;= 90</code> before <code>marks &gt;= 60</code>, or 95 wrongly matches the pass branch first. Nested selection puts a decision inside a decision — useful but keep depth low.</p>
+<h3>Iteration (B2.3.3)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Loop type</th><th>Use when</th><th>Form</th><th>Example</th></tr>
+<tr><td><strong>Counted</strong></td><td>Repetitions known</td><td><code>for</code></td><td><code>for i in range(1, 6)</code> → 1…5 (6 excluded — off-by-one!)</td></tr>
+<tr><td><strong>Conditional</strong></td><td>Repetitions unknown</td><td><code>while</code></td><td><code>while password != "secret":</code> keep asking</td></tr>
+</table>
+</div>
+<p>Conditions inside loops decide per-iteration behaviour: print only evens (<code>if i % 2 == 0</code>), filter positives, pass/fail each mark. Compound loop conditions: <code>while age &lt; 0 or age &gt; 100:</code> re-ask until valid — a standard input-validation pattern. Termination checklist: condition correct? something inside changes? change moves toward termination?</p>
+<h3>Functions and modularization (B2.3.4)</h3>
+<ul>
+<li><strong>Function</strong> = named reusable block: name, <strong>parameters</strong> (placeholders in the definition), body, optional <strong>return</strong>. Calling with actual values supplies <strong>arguments</strong>.</li>
+<li><strong>Scope</strong>: local variables belong to the function; globals are visible more widely but risky — pass data through parameters instead of relying on globals.</li>
+<li><strong>Modularization</strong> divides a program into modules with clear responsibilities (Student / Attendance / Results modules; Product / Cart / Payment in a shop).</li>
+<li><strong>Benefits to quote</strong>: reusability, less duplication, easier maintenance (change one function, not the whole program), easier testing and debugging (isolate the faulty module), readability, parallel team development, reduced complexity — the programming face of decomposition.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Construct programs with correct sequence (grades: input → total → average → classify → display); selection with boundary marks; counted vs conditional loop choice with a reason; functions with parameters and return; modularization benefits. The Drill&amp;Practice set and Mid-Term Set 2 both used nested loops over a 2D array (5 machines × 6 days) — practise writing the double loop.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p><code>=</code> vs <code>==</code> in conditions. Boundary: pass at 50 means <code>&gt;= 50</code>, not <code>&gt; 50</code>. <code>range(1, 6)</code> excludes 6. Infinite loop = missing/wrong update of the loop variable. AND vs OR swaps produce loops that run too few or too many times. Update the variable the condition actually tests.</p>
+</div>
+<p class="src">Source: LMS B2.3 Programming Constructs study notes; Drill&amp;Practice B2.3.1–2.3.3 questions; 2.3.3 Exam-style questions; Mid-Term Set 2 HL MS Section B Q3; IB CS guide (FA 2027) B2.3 pp. 39.</p>
+</div>
+</details>
+<details class="topic" data-keywords="Big O time complexity space complexity O(1) O(log n) O(n) O(n log n) O(n squared) O(2 to the n) scalability linear search binary search sorted midpoint bounds bubble sort selection sort swap early stop best average worst case recursion base case recursive case call stack stack overflow factorial non-branching quicksort divide and conquer fractal binary tree" data-title="B2.4 Programming algorithms — Big O, search, sort, recursion" data-unit="B2 Programming" id="topic-b2-4">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">B2.4</span><span class="name">Programming algorithms</span><span class="tag">B2.4.4–B2.4.5 HL</span></summary>
+<div class="body">
+<h3>Big O notation (B2.4.1)</h3>
+<p>Big O describes how an algorithm’s required time/memory <strong>grows with input size n</strong> — not seconds on one machine. <strong>Time complexity</strong> = growth of operations; <strong>space complexity</strong> = growth of memory.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Class</th><th>Name</th><th>Behaviour</th><th>At n = 16 (illustrative operations)</th><th>Example</th></tr>
+<tr><td>O(1)</td><td>Constant</td><td>Independent of n</td><td>1</td><td>Array access by index</td></tr>
+<tr><td>O(log n)</td><td>Logarithmic</td><td>Halves the problem each step</td><td>4</td><td>Binary search</td></tr>
+<tr><td>O(n)</td><td>Linear</td><td>Proportional to n</td><td>16</td><td>Linear search</td></tr>
+<tr><td>O(n log n)</td><td>Linearithmic</td><td>Between linear and quadratic</td><td>64</td><td>Merge sort / good quicksort</td></tr>
+<tr><td>O(n²)</td><td>Quadratic</td><td>Double n → 4× work</td><td>256</td><td>Bubble/selection sort; nested loops</td></tr>
+<tr><td>O(2ⁿ)</td><td>Exponential</td><td>Add one item → double work</td><td>65,536</td><td>Exhaustive subsets; naive recursion</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Big O growth chart comparing constant, logarithmic, linear and quadratic curves for input size 1 to 16" role="img" viewbox="0 0 760 330">
+<title>Big O growth curves</title>
+<line class="svg-line" x1="70" x2="70" y1="20" y2="280"></line>
+<line class="svg-line" x1="70" x2="720" y1="280" y2="280"></line>
+<text class="svg-dim" transform="rotate(-90 30 155)" x="30" y="155">operations</text>
+<text class="svg-dim" x="380" y="305">input size n (1 → 16)</text>
+<text class="svg-dim" x="40" y="294">0</text>
+<line class="svg-dash" x1="70" x2="720" y1="40" y2="40"></line>
+<text class="svg-dim" x="660" y="35">≈280 ops</text>
+<line class="svg-dash" x1="70" x2="720" y1="160" y2="160"></line>
+<text class="svg-dim" x="665" y="155">n² = 256</text>
+<path class="svg-accent" d="M70 260 L720 260"></path>
+<text class="svg-green" x="680" y="252">O(1)</text>
+<path class="svg-accent" d="M70 260 C 300 245, 500 235, 720 227"></path>
+<text class="svg-green" x="680" y="222">O(log n)</text>
+<path class="svg-accent" d="M70 260 L720 168"></path>
+<text class="svg-green" x="680" y="160">O(n)</text>
+<path class="svg-accent" d="M70 260 C 200 240, 320 195, 400 160 C 480 115, 560 70, 620 40"></path>
+<text class="svg-green" x="630" y="32">O(n²)</text>
+<text class="svg-dim" x="90" y="315">O(2ⁿ) is off the chart: 2¹⁶ = 65,536 — grows unusably fast</text>
+</svg>
+<figcaption>Lower curves scale better. At small n everything is fine; the gaps explode as n grows — that is why scalability drives algorithm choice.</figcaption>
+</figure>
+<p>Calculation rules: sequential loops <strong>add</strong> (<code>n + n = 2n → O(n)</code>); nested loops <strong>multiply</strong> (<code>n × n → O(n²)</code>); drop constants (<code>O(5n) = O(n)</code>) and keep the dominant term (<code>n² + n + 10 → O(n²)</code>; <code>O(log n) + O(n) → O(n)</code>). Analyse best / average / worst case — introductory Big O usually means worst case. Choice depends on input size, time needs, memory limits and expected growth — the lowest Big O is not automatically best if memory or complexity costs too much (time–space trade-off).</p>
+<h3>Linear and binary search (B2.4.2)</h3>
+<p><strong>Linear</strong>: check items one by one from the start until found or end reached. Works on <em>any</em> data. Best O(1) (first item), average/worst O(n). Trace: find 19 in <code>[12, 7, 25, 19, 31]</code> → checks 12, 7, 25, 19 → found at position 4 (4 comparisons).</p>
+<p><strong>Binary</strong>: data must be <strong>sorted</strong>. Compare the middle value; equal → found; target smaller → discard the upper half; larger → discard the lower half; repeat on what remains. Always update the bounds — the classic bug is forgetting to move <code>low</code>/<code>high</code>.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Step</th><th>low</th><th>high</th><th>mid</th><th>Value at mid</th><th>Action</th></tr>
+<tr><td>1</td><td>0</td><td>8</td><td>4</td><td>21</td><td>31 &gt; 21 → low = 5</td></tr>
+<tr><td>2</td><td>5</td><td>8</td><td>6</td><td>31</td><td>found — 2 comparisons</td></tr>
+</table>
+</div>
+<p>Searching <code>[3, 8, 12, 17, 21, 26, 31, 35, 40]</code> for 31 takes 2 comparisons; a linear search could take 7. Halving scales: 1,024 items ≈ 10 comparisons; 1,048,576 ≈ 20 (2¹⁰ = 1,024, 2²⁰ ≈ 10⁶).</p>
+<figure class="diagram">
+<svg aria-label="Binary search decision tree: root compares 21, discards the left half, then compares 31 and finds the target" role="img" viewbox="0 0 760 260">
+<title>Binary search decision tree</title>
+<rect class="svg-box" height="50" width="160" x="300" y="20"></rect>
+<text class="svg-text" x="330" y="40">mid = 21</text>
+<text class="svg-dim" x="330" y="58">range [3 … 40]</text>
+<path class="svg-dash" d="M300 45 L120 45 L120 100"></path>
+<text class="svg-dim" x="30" y="88">target &lt; 21 →</text>
+<text class="svg-dim" x="30" y="102">left half [3…17]</text>
+<path class="svg-accent" d="M460 45 L620 45 L620 100"></path>
+<text class="svg-green" x="480" y="38">31 &gt; 21 → search right</text>
+<rect class="svg-box" height="50" width="160" x="540" y="100"></rect>
+<text class="svg-text" x="565" y="120">mid = 31</text>
+<text class="svg-dim" x="565" y="138">range [26 … 40]</text>
+<rect class="svg-box" height="50" width="160" x="540" y="190"></rect>
+<text class="svg-green" x="560" y="210">31 == target → FOUND</text>
+<text class="svg-dim" x="560" y="228">2 comparisons total</text>
+<line class="svg-line" x1="620" x2="620" y1="150" y2="185"></line>
+<text class="svg-dim" x="30" y="160">Each comparison removes half the remaining items —</text>
+<text class="svg-dim" x="30" y="176">that is why the tree is shallow and the growth is O(log n).</text>
+</svg>
+<figcaption>The pruned left branch never gets searched. Only the shaded path is executed: 21 → 31 → found.</figcaption>
+</figure>
+<div class="tablewrap">
+<table>
+<tr><th>Feature</th><th>Linear search</th><th>Binary search</th></tr>
+<tr><td>Data requirement</td><td>Sorted or unsorted</td><td><strong>Must be sorted</strong></td></tr>
+<tr><td>Best / average / worst</td><td>O(1) / O(n) / O(n)</td><td>O(1) / O(log n) / O(log n)</td></tr>
+<tr><td>Choose when</td><td>Small or unsorted data; few searches; data changes often</td><td>Large sorted data; many searches; fast retrieval matters</td></tr>
+</table>
+</div>
+<p>Directory example from the syllabus: names sorted alphabetically → binary search by <em>name</em> is fast; searching <em>by phone number</em> in a name-sorted list cannot use that order — you need a second index or a linear scan. The search key must match the ordering.</p>
+<h3>Bubble and selection sort (B2.4.3)</h3>
+<p><strong>Bubble</strong>: repeatedly compare adjacent pairs, swap if out of order — large values “bubble” to the end; sorted region grows from the <em>end</em>. <strong>Selection</strong>: find the smallest remaining element, swap it into the next open position — sorted region grows from the <em>start</em>.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Pass</th><th>Bubble on [5, 2, 8, 1, 3]</th><th>Selection on [5, 2, 8, 1, 3]</th></tr>
+<tr><td>1</td><td>[2, 5, 8, 1, 3] → [2, 5, 1, 8, 3] → [2, 5, 1, 3, <strong>8</strong>]</td><td>min = 1 → swap with 5 → [<strong>1</strong>, 2, 8, 5, 3]</td></tr>
+<tr><td>2</td><td>[2, 1, 5, <strong>3, 8</strong>]</td><td>min of [2, 8, 5, 3] = 2 → in place → [<strong>1, 2</strong>, 8, 5, 3]</td></tr>
+<tr><td>3</td><td>[1, 2, <strong>3, 5, 8</strong>] sorted</td><td>min of [8, 5, 3] = 3 → [<strong>1, 2, 3</strong>, 5, 8]</td></tr>
+<tr><td>4</td><td>—</td><td>min of [5, 8] = 5 → [<strong>1, 2, 3, 5</strong>, 8]</td></tr>
+</table>
+</div>
+<div class="tablewrap">
+<table>
+<tr><th>Algorithm</th><th>Best</th><th>Average</th><th>Worst</th><th>Space</th><th>Swaps</th></tr>
+<tr><td>Bubble (with early-stop check)</td><td>O(n) — one clean pass detects sorted data</td><td>O(n²)</td><td>O(n²)</td><td>O(1) in place</td><td>Many</td></tr>
+<tr><td>Selection</td><td>O(n²) — must still scan for the minimum each pass</td><td>O(n²)</td><td>O(n²)</td><td>O(1) in place</td><td>Few — one swap per pass</td></tr>
+</table>
+</div>
+<p>Trade-offs across data sets: already/nearly sorted → bubble with early stopping wins; reverse sorted → bubble does many swaps, selection does fewer; very large data → <strong>neither</strong> — O(n²) does not scale; both are simple to construct and trace, which is why the syllabus keeps them.</p>
+<h3>Recursion — HL only (B2.4.4, B2.4.5)</h3>
+<p>A recursive function <strong>calls itself</strong> on a smaller version of the problem. Two mandatory parts: a <strong>base case</strong> (answered without another call — stops the process) and a <strong>recursive case</strong> (calls itself with input that moves toward the base case).</p>
+<p><code>factorial(n): if n == 0 return 1; else return n × factorial(n−1)</code>. Trace <code>factorial(4)</code>: calls go down <code>4→3→2→1→0</code>; then results return up: <code>f(0)=1 → f(1)=1 → f(2)=2 → f(3)=6 → f(4)=24</code>. “Call down, stop, return up.” Every pending call sits on the <strong>call stack</strong> — deep recursion consumes memory and can trigger <strong>stack overflow</strong>; a missing or unreachable base case means infinite recursion. Some naive recursions (e.g. naive Fibonacci) recompute the same sub-problems — memoization caches results.</p>
+<p><strong>Non-branching</strong> is the examinable form (guide wording: “simple, non-branching recursive algorithms”): exactly one recursive call per execution — countdown, factorial, <code>sum(n) = n + sum(n−1)</code> with base <code>sum(0)=0</code>. Branching recursion (two calls, like Fibonacci) is <em>not</em> required for construction.</p>
+<p>Where recursion suits: problems with self-similar sub-problems — quicksort (divide and conquer; base case: sub-lists of 0 or 1 elements are already sorted; average O(n log n), worst O(n²) with bad pivots), mergesort, binary tree traversal (subtrees are smaller trees), fractal generation, backtracking. Advantages: elegant, short, natural for hierarchical structure. Limitations: memory (call stack), overhead, harder tracing, repeated work without memoization. Iteration (loops) often does simple repetition with less memory — recursion is a tool, not a default.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Calculate Big O of given code (loops nested vs sequential); construct + trace both searches (Mid-Term Set 2: 5-mark binary search construction + 2-mark O(log n) justification); trace sorts pass-by-pass; HL: state the base case, trace a factorial-style function fully up <em>and</em> down, and explain why a base case is needed (stack overflow). Justify algorithm choice by data size and sortedness.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Binary search on unsorted data is invalid — sort first or use linear. Update <code>low</code>/<code>high</code> every comparison. Bubble sort’s O(n) best case <em>requires</em> the early-stop optimisation — say so. Selection sort stays O(n²) even on sorted input. Recursion: base case reachable (<code>n−1</code> toward 0, not <code>n+1</code>), use the recursive call’s <strong>returned</strong> value, and when tracing, don’t stop at the deepest call — carry results back up.</p>
+</div>
+<p class="src">Source: LMS B2.4 Programming Algorithms study notes; Recursion Student Worksheet HL; Search Questions set; Mid-Term Set 2 HL MS Section B Q4; IB CS guide (FA 2027) B2.4 pp. 39–40 (B2.4.4–B2.4.5 HL only).</p>
+</div>
+</details>
+<details class="topic" data-keywords="file processing text file sequential read write append mode close readline Scanner FileWriter BufferedReader newline Python Java persistent storage" data-title="B2.5 File processing" data-unit="B2 Programming" id="topic-b2-5">
+<summary><span aria-hidden="true" class="tog"></span><span class="num">B2.5</span><span class="name">File processing</span></summary>
+<div class="body">
+<h3>Modes and the golden pattern (B2.5.1)</h3>
+<p>Variables die when a program ends; <strong>text files</strong> (.txt, .csv, .log) persist data between runs. A <strong>sequential</strong> file is processed in order from beginning to end, record by record. The pattern: <strong>OPEN → PROCESS → CLOSE</strong>.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Mode</th><th>Python</th><th>Effect on existing data</th><th>Use</th></tr>
+<tr><td><strong>Read</strong></td><td><code>open("f.txt", "r")</code></td><td>Kept</td><td>Retrieve records</td></tr>
+<tr><td><strong>Write</strong></td><td><code>open("f.txt", "w")</code></td><td><strong>Replaced/erased</strong></td><td>Create a new file or overwrite</td></tr>
+<tr><td><strong>Append</strong></td><td><code>open("f.txt", "a")</code></td><td>Kept — adds to the end</td><td>Add records without losing old ones</td></tr>
+</table>
+</div>
+<p>Python toolkit: <code>open()</code>, <code>read()</code> (whole file), <code>readline()</code> (one line — perfect when each line is a record), <code>write()</code>, <code>close()</code>. <code>write()</code> does <strong>not</strong> add newlines itself — include <code>\n</code> when records must sit on separate lines. </p>
+<p>Worked pseudocode — read marks and append the average:</p>
+<ul>
+<li><code>file = open("marks.txt", "r")</code> → <code>total = 0</code>, <code>count = 0</code></li>
+<li><code>while file has next line</code> → <code>mark = readline as number</code> → <code>total = total + mark</code> → <code>count = count + 1</code></li>
+<li><code>close file</code> → <code>average = total / count</code></li>
+<li><code>out = open("results.txt", "a")</code> → <code>write average + "\n"</code> → <code>close out</code></li>
+</ul>
+<p>Closing releases resources and helps ensure data is actually saved; pair every open with a close.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Construct a program that counts lines/records, writes a report, or appends a new record — the ThemeB 2.5 question set does exactly this. Name the correct mode with a reason (that is often a separate mark). Know the Python file functions listed in the guide.</p>
+</div>
+<div class="warn">
+<span class="label">Traps</span>
+<p>Adding data with <strong>write</strong> mode destroys the existing contents — append instead. Forgetting <code>close()</code>. Forgetting <code>\n</code> — records gluing together (<code>AaravMeeraRohan</code>). Using <code>read()</code> when the question processes records — <code>readline()</code> keeps the sequence per record.</p>
+</div>
+<p class="src">Source: LMS B2.5 File Processing study notes; ThemeB-2.5 File-programming questions; IB CS guide (FA 2027) B2.5 p. 40 (Python functions; Java Scanner/FileWriter/BufferedReader).</p>
+</div>
+</details>
+</section>
+<!-- ==================== TOOLKIT ==================== -->
+<section class="block" id="toolkit">
+<h2>Toolkit — cross-topic tools</h2>
+<p class="lead">No separate syllabus “frameworks” in CS — these are the skills examined inside their topics. One line each; open the linked topic for the full treatment.</p>
+<details class="fold" id="toolkit-fold">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Open the tool list</span></summary>
+<div class="body">
+<ul>
+<li><strong>Trace table</strong> — step/iteration rows × variable columns; the universal tool for programs, flowcharts, sorts and recursion (<a href="#topic-b1-1">B1.1</a>, <a href="#topic-b2-1">B2.1</a>).</li>
+<li><strong>Truth table</strong> — 2ⁿ rows, intermediate column per gate (<a href="#topic-a1-2">A1.2</a>).</li>
+<li><strong>Karnaugh map</strong> — group adjacent 1s to simplify Boolean expressions (<a href="#topic-a1-2">A1.2</a>).</li>
+<li><strong>Flowchart symbols</strong> — oval start/end, rectangle process, diamond decision, parallelogram I/O, arrow flowline, circle connector (<a href="#topic-b1-1">B1.1</a>).</li>
+<li><strong>Base conversion</strong> — powers-of-2 addition; ÷2 remainders bottom-up; 4-bit grouping for hex (<a href="#topic-a1-2">A1.2</a>, quick-reference below).</li>
+<li><strong>Size formulas</strong> — image: width × height × colour depth; audio: rate × depth × channels × seconds (<a href="#topic-a1-2">A1.2</a>).</li>
+<li><strong>RLE encoding</strong> — value + count per run; only worth it on long runs (<a href="#topic-a1-1">A1.1</a>).</li>
+<li><strong>Big O analysis</strong> — add sequential loops, multiply nested, drop constants, keep the dominant term (<a href="#topic-b2-4">B2.4</a>).</li>
+<li><strong>Scheduling timelines</strong> — Gantt-style bars per process to compare FCFS/RR (<a href="#topic-a1-3">A1.3</a>).</li>
+</ul>
+<p class="src">Cross-checked against the CS_HL_HYE_Checklist footer: truth tables, K-maps, flowchart symbols, trace tables and Big O are examined inside their topics — no separate tools section in the official scope.</p>
+</div>
+</details>
+</section>
+<!-- ==================== QUICK REFERENCE ==================== -->
+<section class="block" id="quickref">
+<h2>Quick-reference sheet — final revision</h2>
+<div class="tablewrap">
+<table>
+<tr><th>Dec</th><th>Bin</th><th>Hex</th><th>Dec</th><th>Bin</th><th>Hex</th></tr>
+<tr><td>0</td><td>0000</td><td>0</td><td>8</td><td>1000</td><td>8</td></tr>
+<tr><td>1</td><td>0001</td><td>1</td><td>9</td><td>1001</td><td>9</td></tr>
+<tr><td>2</td><td>0010</td><td>2</td><td>10</td><td>1010</td><td>A</td></tr>
+<tr><td>3</td><td>0011</td><td>3</td><td>11</td><td>1011</td><td>B</td></tr>
+<tr><td>4</td><td>0100</td><td>4</td><td>12</td><td>1100</td><td>C</td></tr>
+<tr><td>5</td><td>0101</td><td>5</td><td>13</td><td>1101</td><td>D</td></tr>
+<tr><td>6</td><td>0110</td><td>6</td><td>14</td><td>1110</td><td>E</td></tr>
+<tr><td>7</td><td>0111</td><td>7</td><td>15</td><td>1111</td><td>F</td></tr>
+</table>
+</div>
+<div class="twocol">
+<div>
+<p><strong>Powers of 2</strong>: 2⁴=16 · 2⁸=256 · 2¹⁰=1,024 · 2¹⁶=65,536. n bits → 2ⁿ patterns. 1 byte = 8 bits.</p>
+<p><strong>ASCII anchors</strong>: 'A' = 65 · 'a' = 97 · '0' = 48.</p>
+<p><strong>Sizes</strong>: image bits = w × h × depth; bytes = ÷8. Audio bits/s = rate × depth × channels.</p>
+<p><strong>Registers</strong>: IR current · PC next <em>address</em> · MAR address accessed · MDR in transit · AC results.</p>
+<p><strong>Buses</strong>: address WHERE (one-way) · data WHAT (two-way) · control ACTION.</p>
+<p><strong>Boolean</strong>: <code>·</code> AND · <code>+</code> OR · <code>¬</code> NOT · <code>⊕</code> XOR. De Morgan: NOT crosses brackets, AND↔OR.</p>
+</div>
+<div>
+<p><strong>Complexities</strong></p>
+<ul>
+<li>Array index access, push/pop/peek, enqueue/dequeue — O(1)</li>
+<li>Linear search — O(n) avg/worst · Binary search — O(log n), sorted only</li>
+<li>Bubble — O(n²) avg/worst, O(n) best <em>with early stop</em>, O(1) space</li>
+<li>Selection — O(n²) always, O(1) space, few swaps</li>
+<li>Quicksort — O(n log n) avg, O(n²) worst (bad pivots)</li>
+</ul>
+<p><strong>Stack</strong> LIFO push/pop top · <strong>Queue</strong> FIFO enqueue rear / dequeue front.</p>
+<p><strong>Deadlock</strong> = M-H-N-C: mutual exclusion, hold-and-wait, no pre-emption, circular wait.</p>
+<p><strong>Files</strong>: read keeps · write replaces · append adds — OPEN → PROCESS → CLOSE.</p>
+</div>
+</div>
+<p class="src">Compiled from the LMS study notes and school markschemes cited per topic above.</p>
+</section>
+<!-- ==================== SOURCES ==================== -->
+<section class="block" id="sources">
+<h2>Sources &amp; how this was built</h2>
+<ul>
+<li><strong>Official scope:</strong> <em>Grade 11 HYE Syllabus Focus (Final) 2026–27</em> and <em>HYE Timetable G11 2026–27</em> — Outlook mails from Kingsley C (IBDP coordinator), 6 Nov 2026, reconfirmed 27 Nov 2026. CS HL row: Wed 16 Dec, 12:15–14:15, 2 hr, one paper, max 80 marks.</li>
+<li><strong>Subject guide:</strong> <em>IB Computer science guide</em> (first assessment 2027) — <code>Computer Science HL/Direct_Resources/Core_computer-science-guide-en_FA 2027.pdf</code>. Used for: syllabus content A1 (pp. 27–30), B1–B2 (pp. 37–40), HL assessment outline (pp. 46–50), assessment objectives (pp. 22–23), command terms (pp. 59–60).</li>
+<li><strong>LMS study notes (Indus shared resources, mirrored in the repo):</strong> A1.1 Computer fundamentals; A1.2 Data representation and computer logic; A1.3 Operating systems–Control systems; A1.4 Translators (all <code>Computer Architecture/Study-Notes/</code>); B1 Computational Thinking (<code>Theme B Computational Thinking/</code>); B2.1–B2.5 (<code>Theme B Programming Fundamentals/</code>).</li>
+<li><strong>School assessment evidence:</strong> <em>A1 Formative Assessment HL + SL markschemes</em> (root); <em>Mid-Term Examination Set 2 Marking Scheme HL</em> (Oct 2026) — source of the marking conventions and question patterns quoted in the playbook.</li>
+<li><strong>Teaching materials:</strong> CLM <em>Scheduling, Polling &amp; Interrupts</em> PPT (A1.3.3–A1.3.4); <em>OS Lesson 1</em> PPT, Week 6 (A1.3.1–A1.3.2); <em>Revision-practice – A1 topics</em> (registers, FDE, compression, pipelining, number conversions, logic drills); <em>Python Strings Teaching Guide</em>; <em>SDL Exception Handling</em>; <em>Recursion Student Worksheet HL</em>; <em>Search Questions</em>; <em>Algorithm-tracing</em> page; Theme A/B worksheets; B1 Revision QP-1; ThemeB-2.1 and 2.5 question sets.</li>
+<li><strong>Existing workspace guide:</strong> <code>Computer Science HL/Agent_Workspace/A1_Formative_Study_Guide.html</code> — checked for coverage overlap; this page replaces it for HYE revision with the full A1+B scope.</li>
+</ul>
+<div class="warn">
+<span class="label">Acquisition note</span>
+<p>The <code>induslms-academics</code> MCP server (LMS <code>list_resources</code> / <code>schoolmail_search</code>) was not connected in this session, so no live LMS listing or mail search was possible. All LMS/Outlook content above is the locally mirrored set listed in <code>Computer Science HL/Direct_Resources/INDEX.md</code>. If the teacher has shared anything after 27 Nov 2026 (paper structure, extra practice), it is not reflected here.</p>
+</div>
+<div class="warn">
+<span class="label">Scope warning</span>
+<p>This page follows the school HYE focus sheet exactly — HL-only points are included and labelled, and nothing outside A1/B1/B2 is taught as required. If the teacher confirms a different section split, a case-study element, or a language restriction (Python-only / Java-only), adjust the format section; the topic content stands either way.</p>
+</div>
+</section>
+
+</main>
+  </div>
+</section>
+
+<section class="view" id="v-formulas" aria-labelledby="t-formulas">
+  <h2 style="margin-bottom:10px">Formula booklet</h2>
+  <div class="blinks" id="fblinks"></div>
+  <div class="fsheet"><h2 style="margin-bottom:4px">Typed sheet</h2><p class="soft" style="margin:0 0 6px">The formulas that matter for DP1, typeset. Check them against the booklet.</p><div class="notes" id="fsheet"><section class="block"><h2>Data representation</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Rule</th></tr>
+<tr><td>Values in \(n\) bits</td><td>\(2^n\) different values; unsigned range \(0\) to \(2^n-1\)</td></tr>
+<tr><td>Binary place values</td><td>128 · 64 · 32 · 16 · 8 · 4 · 2 · 1</td></tr>
+<tr><td>Hex to binary</td><td>each hex digit is 4 bits: \(\text{A}=1010\), \(\text{F}=1111\); \(\text{3F}_{16}=0011\,1111_2=63\)</td></tr>
+<tr><td>Data units</td><td>8 bits = 1 byte; 1 KB = 1000 bytes; 1 KiB = 1024 bytes</td></tr>
+<tr><td>File size (image)</td><td>width × height × colour depth (bits) ÷ 8 bytes</td></tr>
+<tr><td>File size (sound)</td><td>sample rate × bit depth × channels × seconds ÷ 8 bytes</td></tr>
+</table></div></section>
+<section class="block"><h2>Logic</h2><div class="tablewrap"><table>
+<tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>XOR</th><th>NAND</th><th>NOR</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+</table></div><p>A truth table for \(n\) inputs has \(2^n\) rows.</p></section>
+<section class="block"><h2>Algorithm efficiency</h2><div class="tablewrap"><table>
+<tr><th>Algorithm</th><th>Best</th><th>Worst</th><th>Note</th></tr>
+<tr><td>Linear search</td><td>\(O(1)\)</td><td>\(O(n)\)</td><td>works on unsorted data</td></tr>
+<tr><td>Binary search</td><td>\(O(1)\)</td><td>\(O(\log n)\)</td><td>data must be sorted</td></tr>
+<tr><td>Bubble sort</td><td>\(O(n)\) with early exit</td><td>\(O(n^2)\)</td><td>swaps adjacent pairs</td></tr>
+<tr><td>Selection sort</td><td>\(O(n^2)\)</td><td>\(O(n^2)\)</td><td>finds the minimum each pass</td></tr>
+<tr><td>Stack / queue push, pop, enqueue, dequeue</td><td>\(O(1)\)</td><td>\(O(1)\)</td><td></td></tr>
+</table></div><p class="src">IB Computer Science has no formula booklet. Check sorting and search algorithm complexities against your notes for the 2027 syllabus.</p></section>
+</div></div>
+</section>
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "cs", "units": [{"name": "Unit 01 //A1 Computer fundamentals", "topics": [{"num": "A1.1", "name": "Computer hardware and operation", "tag": "", "items": [["a1.1.1", "CPU components — ALU and control unit; IR, PC, MAR, MDR, AC; address, data and control buses; single-core, multi-core and co-processors"], ["a1.1.2", "GPU role — architecture for graphics and complex computation; gaming, AI, simulation and machine-learning use"], ["a1.1.3", "CPU vs GPU — design philosophy, core architecture, processing power, memory access, power efficiency; working together [HL]"], ["a1.1.4", "Primary memory — RAM, ROM, cache L1–L3 and registers; CPU–memory interaction; cache hits and misses"], ["a1.1.5", "Fetch–decode–execute — machine-instruction cycle; memory–register interaction over the three buses"], ["a1.1.6", "Pipelining — fetch, decode, execute and write-back; cores working independently and in parallel [HL]"], ["a1.1.7", "Secondary storage — internal SSD, HDD, eMMC; external SSD, HDD, optical, flash, memory cards, NAS; use cases"], ["a1.1.8", "Compression — lossy vs lossless; run-length encoding and transform coding"], ["a1.1.9", "Cloud services — SaaS, PaaS and IaaS; control, flexibility, resource management and availability"]]}, {"num": "A1.2", "name": "Data representation and computer logic", "tag": "", "items": [["a1.2.1", "Representing data — binary and hexadecimal integers; binary/hex ↔ decimal and binary ↔ hex conversion"], ["a1.2.2", "Binary storage — encoding fundamentals; integers, strings, characters, images, audio and video in binary"], ["a1.2.3", "Logic gates — purpose and applications; AND, OR, NOT, NAND, NOR, XOR, XNOR"], ["a1.2.4", "Truth tables — outputs from circuits and problem descriptions; Boolean expressions; logic diagrams; Karnaugh maps and algebraic simplification"], ["a1.2.5", "Logic diagrams — standard gate symbols; input-to-output flow; combined gates; Boolean algebra simplification"]]}, {"num": "A1.3", "name": "Operating systems and control systems", "tag": "", "items": [["a1.3.1", "Role of an OS — abstracting hardware complexity; managing system resources"], ["a1.3.2", "OS functions — memory, file system, devices, scheduling, security, accounting, GUI, virtualisation, networking; system integrity"], ["a1.3.3", "Scheduling — CPU-time allocation; first-come first-served, round robin, multilevel queue, priority"], ["a1.3.4", "Polling vs interrupts — event frequency, CPU overhead, power source, predictability, latency, security; real-world cases"], ["a1.3.5", "Multitasking and resource allocation — task scheduling, resource contention, deadlock [HL]"], ["a1.3.6", "Control-system components — input, process, output, feedback; open/closed loop; controller, sensors, actuators, transducers, control algorithm [HL]"], ["a1.3.7", "Control systems in use — autonomous vehicles, thermostats, elevators, washing machines, traffic signals, irrigation, security, automatic doors [HL]"]]}, {"num": "A1.4", "name": "Translation", "tag": "HL", "items": [["a1.4.1", "Interpreters vs compilers — mechanics and use cases; error detection, translation time, portability; JIT and bytecode; rapid development, performance-critical and cross-platform scenarios [HL]"]]}]}, {"name": "Unit 02 //B1 Computational thinking", "topics": [{"num": "B1.1", "name": "Approaches to computational thinking", "tag": "", "items": [["b1.1.1", "Problem specification — problem statement, constraints, objectives, input/output specifications, evaluation criteria"], ["b1.1.2", "Computational thinking concepts — abstraction, algorithmic design, decomposition, pattern recognition"], ["b1.1.3", "Applying computational thinking — a problem-solving toolkit, not necessarily programming; software, data analysis, ML, databases, network security"], ["b1.1.4", "Flowcharts — connector, decision, flowline, input/output, process, start/end; execution flow, variable changes, output"]]}]}, {"name": "Unit 03 //B2 Programming", "topics": [{"num": "B2.1", "name": "Programming fundamentals", "tag": "", "items": [["b2.1.1", "Variables — global and local; Boolean, char, decimal, integer, string; construct and trace"], ["b2.1.2", "Substrings — identify, extract, alter, concatenate and replace"], ["b2.1.3", "Exception handling — unexpected input, unavailable resources, logic errors; try/catch, try/except and finally"], ["b2.1.4", "Debugging — trace tables, breakpoints, print statements, step-by-step execution"]]}, {"num": "B2.2", "name": "Data structures", "tag": "", "items": [["b2.2.1", "Static vs dynamic structures — memory allocation and resizing; speed, memory and flexibility trade-offs"], ["b2.2.2", "Arrays and lists — 1D/2D arrays; Python 1D/2D lists; add, remove and traverse"], ["b2.2.3", "Stack — LIFO; push, pop, peek, isEmpty; performance and memory impact; choose for a problem"], ["b2.2.4", "Queue — FIFO; enqueue, dequeue, front, isEmpty; performance and memory impact; choose for a problem"]]}, {"num": "B2.3", "name": "Programming constructs", "tag": "", "items": [["b2.3.1", "Sequence — instruction order; avoiding infinite loops, deadlock and incorrect output"], ["b2.3.2", "Selection — if, else, else if/elif; Boolean and relational operators"], ["b2.3.3", "Loops — counted vs conditional; conditions inside loops; Boolean and relational operators"], ["b2.3.4", "Functions and modularisation — reusable blocks, inputs, scope, maintainability"]]}, {"num": "B2.4", "name": "Programming algorithms", "tag": "", "items": [["b2.4.1", "Big O — time and space complexity; calculate; choose algorithms for scalability"], ["b2.4.2", "Linear and binary search — construct and trace; efficiency differences; choose by requirement"], ["b2.4.3", "Bubble and selection sort — construct and trace; time/space complexity; trade-offs across data sets"], ["b2.4.4", "Recursion — fundamentals, advantages, limits; subproblems; quicksort; fractals, binary trees, sorting [HL]"], ["b2.4.5", "Recursive algorithms — construct and trace simple, non-branching recursion [HL]"]]}, {"num": "B2.5", "name": "File processing", "tag": "", "items": [["b2.5.1", "File processing — text files; read, write and append modes; open, read, write, append, close; Python open/read/readline/write/close"]]}]}], "papers": {"hl": [{"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_3_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_3_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_3_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_3_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_3_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_3_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_1_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_2_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/Computer_Science_HL_P1_TZ2.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_1_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_3_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_3_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_3_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_3_TZ3_HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_1__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_1__HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_2__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_2__HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_3__HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "", "p": "P1", "paper": "https://ibdocs.re/IB%20PAST%20PAPERS%20-%20YEAR/2024%20Examination%20Session/More%20Papers%20M24/Computer%20Science%20HL%20Paper%201.txt", "ms": ""}, {"sess": "May 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_2__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_2__HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_3__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_3__TZ1_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_3__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_3__TZ2_HL_markscheme.pdf"}, {"sess": "November 2023", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_1__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_1__HL_markscheme.pdf"}, {"sess": "November 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_2__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_2__HL_markscheme.pdf"}, {"sess": "November 2023", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_3__HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_2__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_2__HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_3__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_3__TZ1_HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_3__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_3__TZ2_HL_markscheme.pdf"}], "sl": [{"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_1_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Computer_science_paper_2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/Computer_Science_SL_P1_TZ2.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_1_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/Computer_Science_SL_P2_TZ2.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Computer_science_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "November 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_1__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_1__SL_markscheme.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_2__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Experimental sciences/Computer_science_paper_2__SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_2__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_2__SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_SL_markscheme.pdf"}, {"sess": "November 2023", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_1__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_1__SL_markscheme.pdf"}, {"sess": "November 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_2__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Experimental sciences/Computer_science_paper_2__SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_2__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_2__SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Experimental sciences/Computer_science_paper_1__TZ2_SL_markscheme.pdf"}]}, "notes": {"A1.1": "topic-a1-1", "A1.2": "topic-a1-2", "A1.3": "topic-a1-3", "A1.4": "topic-a1-4", "B1.1": "topic-b1-1", "B2.1": "topic-b2-1", "B2.2": "topic-b2-2", "B2.3": "topic-b2-3", "B2.4": "topic-b2-4", "B2.5": "topic-b2-5"}, "tips": {}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 4 - Sciences/Computer Science/index.html"}, {"l": "Specimen papers (new-syllabus PDF)", "u": "https://brilliantlearning.in/wp-content/uploads/2026/11/Computer-Science-Specimen-Papers-2027.pdf"}, {"l": "Subject reports (examiner feedback)", "u": "https://repo.pirateib.sh/IB SUBJECT REPORTS/Group 4 - Sciences/Computer Science/index.html"}], "links": []}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

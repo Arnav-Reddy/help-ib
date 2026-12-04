@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>Business Management · help-ib</title>
+<meta name="description" content="Business Management for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band bm" style="--c:var(--bm)">
+  <div class="wrap row">
+    <div>
+      <h1>Business Management<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Paper 2-style paper, 40 marks. Section A: two structured questions (20). Section B: one question (20). Units 1, 3 and 5.5.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  <a href="#formulas" id="t-formulas" role="tab">Formulas</a>
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<main class="wrap">
+
+<nav aria-label="Index" class="index" id="index">
+<h2>Index</h2>
+<div class="indexgrid">
+<div class="indexgroup">
+<h3>Exam playbook</h3>
+<a href="#exam-format">Exam format &amp; scope</a>
+<a href="#assessment">Assessment objectives</a>
+<a href="#answer-frames">Answer frames, SADEC &amp; command terms</a>
+<a href="#common-errors">Common mark leaks</a>
+</div>
+<div class="indexgroup">
+<h3>Unit 1 — Introduction</h3>
+<a href="#topic-1-1">1.1 What is a business?</a>
+<a href="#topic-1-2">1.2 Types of business entities</a>
+<a href="#topic-1-3">1.3 Business objectives</a>
+<a href="#topic-1-4">1.4 Stakeholders</a>
+<a href="#topic-1-5">1.5 Growth and evolution</a>
+<a href="#topic-1-6">1.6 Multinational companies</a>
+</div>
+<div class="indexgroup">
+<h3>Unit 3 — Finance</h3>
+<a href="#topic-3-1">3.1 Introduction to finance</a>
+<a href="#topic-3-2">3.2 Sources of finance</a>
+<a href="#topic-3-3">3.3 Costs and revenues</a>
+<a href="#topic-3-4">3.4 Final accounts</a>
+<a href="#topic-3-5">3.5 Profitability &amp; liquidity ratios</a>
+<a href="#topic-5-5">5.5 Break-even analysis</a>
+</div>
+<div class="indexgroup">
+<h3>Toolkit &amp; revision</h3>
+<a href="#tools">SL toolkit</a>
+<a href="#tool-swot">SWOT</a>
+<a href="#tool-steeple">STEEPLE</a>
+<a href="#tool-ansoff">Ansoff matrix</a>
+<a href="#tool-decision">Decision tree</a>
+<a href="#tool-plan">Business plan</a>
+<a href="#formulae">Formula sheet</a>
+<a href="#sources">Sources</a>
+</div>
+</div>
+</nav>
+<section class="block" id="exam-format">
+<h2>Exam format &amp; scope</h2>
+<p class="lead">Confirmed by the department's HYE pattern mail (27 Nov 2026), the teacher's weekly updates, and the school HYE focus sheet.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Component</th><th>SL paper</th></tr>
+<tr><td>Papers</td><td>1 — Paper 2 style</td></tr>
+<tr><td>Duration</td><td>1 hr 45 min</td></tr>
+<tr><td>Section A</td><td>2 compulsory questions — 20 marks total</td></tr>
+<tr><td>Section B</td><td>1 question — 20 marks</td></tr>
+<tr><td>Total</td><td>40 marks</td></tr>
+<tr><td>Tools allowed</td><td>Clean formula sheet; calculator required (per SL specimen)</td></tr>
+</table>
+</div>
+<h3>What is actually examinable</h3>
+<div class="twocol">
+<div>
+<p><strong>In scope</strong></p>
+<ul>
+<li>Unit 1: 1.1–1.6</li>
+<li>Unit 3: 3.1–3.5</li>
+<li>5.5 Break-even analysis</li>
+<li>SL toolkit: SWOT, STEEPLE, business plan, Ansoff, decision tree</li>
+<li>Key concepts: change, creativity, ethics, sustainability</li>
+</ul>
+</div>
+<div>
+<p><strong>Not in scope at SL</strong></p>
+<ul>
+<li>3.6 efficiency / gearing ratios</li>
+<li>Depreciation methods</li>
+<li>Gantt charts</li>
+<li>Force-field analysis</li>
+</ul>
+</div>
+</div>
+<div class="warn">
+<span class="label">Specimen ≠ HYE scope</span>
+<p>The official SL specimen in the OneDrive folder also tests <strong>3.7 cash flow</strong> and <strong>3.8 investment appraisal</strong> (payback, ARR). Those are SL syllabus topics but <strong>not in the school HYE focus</strong>. Use the specimen for question format and mark allocations, not as a topic list.</p>
+</div>
+<div class="callout">
+<span class="label">Timing</span>
+<p>105 minutes ÷ 40 marks ≈ <strong>2.5 minutes per mark</strong>. Aim for ~50 minutes on Section A, ~50 on Section B, and 5 minutes to plan/check. A 10-mark answer needs ~25 minutes — do not leave it to the last five minutes.</p>
+</div>
+<div class="exam">
+<span class="label">Paper personality</span>
+<p>This is a quantitative, case-based paper: calculation accuracy plus 10-mark evaluation. Unit 1 recall alone will not carry it — practise the formulas and the SADEC structure.</p>
+</div>
+<p class="src">Sources: the department HYE mail 27 Nov 2026; the teacher weekly updates 20 &amp; 27 Nov 2026; school HYE Syllabus Focus 2026–27; OneDrive “Gr 11 HYE 2026” SL Paper 2 QP/MS.</p>
+</section>
+<details class="fold" id="assessment">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Assessment objectives — what the examiner is actually rewarding</span></summary>
+<div class="body">
+<div class="aogrid">
+<div class="aocard"><b>AO1 — Knowledge</b><span>Define, describe, identify, list, outline, state. Accurate terms and features.</span></div>
+<div class="aocard"><b>AO2 — Application &amp; analysis</b><span>Apply, analyse, comment, demonstrate, distinguish, explain, suggest. Use the case and explain consequences.</span></div>
+<div class="aocard"><b>AO3 — Synthesis &amp; evaluation</b><span>Compare, contrast, discuss, evaluate, examine, justify, recommend, to what extent. Weigh both sides and judge.</span></div>
+<div class="aocard"><b>AO4 — Skills</b><span>Calculate, construct, prepare, draw, label, plot, determine. Correct method, units, format.</span></div>
+</div>
+<p>Paper 2 tests <strong>all four AOs</strong>. Section A is mostly AO1/AO2/AO4 with short AO3 comments. Section B is where AO2 and AO3 separate the middle bands from the top bands.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Command term</th><th>AO</th><th>What to do</th><th>Sentence frame</th></tr>
+<tr><td>Define</td><td>AO1</td><td>Precise meaning; no example needed unless it clarifies.</td><td>“X is …”</td></tr>
+<tr><td>State / identify / list</td><td>AO1</td><td>Brief points; no development.</td><td>“Two advantages are … and …”</td></tr>
+<tr><td>Outline / describe</td><td>AO1</td><td>Brief account or detailed features.</td><td>“One feature is … This means …”</td></tr>
+<tr><td>Explain</td><td>AO2</td><td>Reason or cause, linked to the case.</td><td>“This is because … As a result, …”</td></tr>
+<tr><td>Analyse</td><td>AO2</td><td>Break into parts; show how/why they connect.</td><td>“This affects … because … which leads to …”</td></tr>
+<tr><td>Comment</td><td>AO2</td><td>Judgment based on a result or statement.</td><td>“This is [good/bad] because …”</td></tr>
+<tr><td>Compare / contrast</td><td>AO3</td><td>Both items throughout; similarities/differences.</td><td>“Both …; however, X …, whereas Y …”</td></tr>
+<tr><td>Discuss</td><td>AO3</td><td>Balanced review + supported conclusion.</td><td>“On one hand … On the other … Overall …”</td></tr>
+<tr><td>Evaluate</td><td>AO3</td><td>Weigh strengths and limitations; make a judgment.</td><td>“The main strength is … but … Therefore …”</td></tr>
+<tr><td>Justify / recommend</td><td>AO3</td><td>Choose an option using criteria and evidence.</td><td>“X is preferable because … The trade-off is …”</td></tr>
+<tr><td>Calculate</td><td>AO4</td><td>Formula, substitution, answer, units, workings.</td><td>“Formula → values → answer (units)”</td></tr>
+<tr><td>Construct / prepare</td><td>AO4</td><td>Correct format, headings, totals, labels.</td><td>“Table/statement with …”</td></tr>
+</table>
+</div>
+<div class="callout">
+<span class="label">The fastest way to gain marks</span>
+<p>For every paragraph after AO1, add a <strong>case consequence</strong> (“this means GBF can…”) and, in 10-mark answers, a <strong>limitation of the case data</strong> (“the forecast assumes…, but…”). Those two habits move answers from “some application” to “integrated and balanced”.</p>
+</div>
+<p class="src">Sources: IB Business Management guide (first assessment 2024), assessment objectives pp. 18–20 and command-term glossary pp. 67–68; SL Paper 2 mark scheme markbands.</p>
+</div>
+</details>
+<details class="fold" id="answer-frames">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Answer frames — how to structure each question type</span></summary>
+<div class="body">
+<h3>Section A — short answers (2, 4, 6 marks)</h3>
+<p>In the SL specimen, Section A Q1 is five 2-mark parts and Q2 is 2 + 6 + 2; each question totals 10 marks. The school paper may vary the tariffs — read the marks on the day.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Marks / command</th><th>Structure</th><th>Check</th></tr>
+<tr><td><strong>2 — define</strong></td><td>Precise definition + one qualifier (e.g. liability, ownership, purpose).</td><td>No case needed; no story.</td></tr>
+<tr><td><strong>2 — state / identify</strong></td><td>Two separate points, one line each.</td><td>Do not explain; do not repeat.</td></tr>
+<tr><td><strong>2 — explain</strong></td><td>Point → because → consequence. One developed chain.</td><td>Link to the case if a case is given.</td></tr>
+<tr><td><strong>4 — explain</strong></td><td>Two points × two-mark chains, or one point with two consequences.</td><td>Each chain must reach a business outcome.</td></tr>
+<tr><td><strong>6 — analyse / explain</strong></td><td>Three developed chains (2 + 2 + 2), or two chains plus a counterpoint.</td><td>Use case data and a tool/concept in each chain; do not force a conclusion unless asked.</td></tr>
+<tr><td><strong>6 — calculate / prepare</strong></td><td>Formula → substitution → answer with units → short comment if asked. For a table: headings, all lines, totals, labels, neatness.</td><td>Workings visible; own-figure rule applies.</td></tr>
+<tr><td><strong>2 — comment</strong></td><td>Judgment (“this is favourable/unfavourable”) + reason using the number/result.</td><td>Use the figure you calculated; compare if possible.</td></tr>
+</table>
+</div>
+<h3>Section B — the 10-mark discuss / evaluate: SADEC</h3>
+<p>Use <strong>SADEC</strong> for the order of the answer. It is the school's structure for a 10-mark response: state the issue, develop both sides, weigh them, then conclude.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Stage</th><th>What to write</th></tr>
+<tr><td><strong>S — Statement</strong></td><td>Name the decision/issue and set the case context. One or two sentences, no history dump.</td></tr>
+<tr><td><strong>A — Advantages</strong></td><td>Two developed arguments in favour. Each: point → case evidence → mechanism → stakeholder effect → mini-judgment.</td></tr>
+<tr><td><strong>D — Disadvantages</strong></td><td>Two developed arguments against. Use different stakeholders and the long term, not just the opposite of A.</td></tr>
+<tr><td><strong>E — Evaluation</strong></td><td>Weigh A against D using explicit criteria: profit, risk, control, cash, stakeholders, sustainability. State the trade-off.</td></tr>
+<tr><td><strong>C — Conclusion</strong></td><td>Recommend/decide. State the condition (“if demand holds…”), and what the case does <em>not</em> tell you that could change the decision.</td></tr>
+</table>
+</div>
+<div class="exam">
+<span class="label">SADEC is the order — SLAP and ATE are the quality tests</span>
+<p><strong>SLAP audit:</strong> <strong>S</strong>takeholders affected · <strong>L</strong>ong term vs short term · <strong>A</strong>dvantages vs disadvantages · <strong>P</strong>ersonal judgement. <strong>ATE test for each paragraph:</strong> <strong>A</strong>pplied to this case · <strong>T</strong>ool/theory named and used · <strong>E</strong>valuation/trade-off stated.</p>
+</div>
+<div class="exam">
+<span class="label">10-mark paragraph formula</span>
+<p><strong>P</strong>oint (tool/concept) → <strong>E</strong>vidence (case fact/number) → <strong>E</strong>xplanation (why it matters) → <strong>L</strong>ink (stakeholder / short vs long term) → <strong>J</strong>udgment (so what?).</p>
+</div>
+<h3>Before you hand in — 10-mark check</h3>
+<ul class="checklist">
+<li>Did I answer the exact command term, not just the topic?</li>
+<li>Is each paragraph applied to <em>this</em> case (name, number, fact)?</li>
+<li>Did I name and accurately use a tool/theory?</li>
+<li>Did I develop both advantages and disadvantages?</li>
+<li>Did I name the stakeholders who gain or lose?</li>
+<li>Did I compare the short term with the long term?</li>
+<li>Did I weigh the two sides rather than list them?</li>
+<li>Did I give a clear, justified recommendation?</li>
+<li>Did I state what the case does <em>not</em> tell me?</li>
+<li>Did I stay within the mark/time budget?</li>
+</ul>
+<h3>Markband 9–10 — what “top band” looks like</h3>
+<ul>
+<li>Relevant stimulus information is <strong>integrated</strong>, not just named.</li>
+<li>Arguments are <strong>substantiated and balanced</strong>.</li>
+<li>You explain the <strong>limitations of the case/stimulus</strong> (missing data, forecast uncertainty, one-sided source).</li>
+<li>Business tools/theory are accurate and relevant.</li>
+</ul>
+<p class="src">Sources: SL Paper 2 mark scheme markbands (pp. 5); IB guide command terms; school answer guide (SADEC / SLAP / ATE); school practice paper structure.</p>
+</div>
+</details>
+<details class="fold" id="common-errors">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Common mark leaks — and the fix</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Leak</th><th>What it looks like</th><th>Fix</th></tr>
+<tr><td>Description instead of application</td><td>“A sole trader has unlimited liability.”</td><td>Add: “This matters to Daniel because a failed lease could put his personal savings at risk.”</td></tr>
+<tr><td>No case evidence</td><td>Generic textbook answer.</td><td>Use a name, number, stakeholder or constraint from the stimulus in every paragraph.</td></tr>
+<tr><td>One-sided evaluation</td><td>Only benefits, then “therefore it is good”.</td><td>Add a counter-argument and a condition (“only if demand holds”).</td></tr>
+<tr><td>No judgment</td><td>Ends with a summary of both sides.</td><td>Choose and prioritise: “On balance, X is better because criterion A outweighs B.”</td></tr>
+<tr><td>Tool name only</td><td>“Use Ansoff.”</td><td>Apply the quadrant: “market development — existing product, new regional market”.</td></tr>
+<tr><td>Calculation with no method</td><td>Answer only.</td><td>Formula → substitution → answer → units; show workings for method marks.</td></tr>
+<tr><td>Confusing terms</td><td>Profit vs cash; PLC vs public sector; revenue vs profit.</td><td>Use the definitions in this file; say “profit is not cash”.</td></tr>
+<tr><td>Ignoring the command term</td><td>Explain when asked to state; discuss when asked to calculate.</td><td>Underline the command term and match the frame above.</td></tr>
+</table>
+</div>
+</div>
+</details>
+<!-- UNIT 1 -->
+<section class="block" id="unit-1">
+<h2>Unit 1 — Introduction to business management</h2>
+<p class="lead">20 checklist items. Learn definitions, comparisons, and how to apply them to a case.</p>
+<details class="topic" data-keywords="business inputs process outputs functions departments sectors primary secondary tertiary quaternary reasons starting up challenges business plan SWOT STEEPLE value added" data-title="1.1 What is a business?" data-unit="Unit 1" id="topic-1-1">
+<summary><span class="tog"></span><span class="num">1.1</span><span class="name">What is a business?</span><span class="tag">AO1 · AO2</span></summary>
+<div class="body">
+<p><strong>Business:</strong> an organisation that combines inputs to produce goods or services that satisfy customer needs, usually to achieve objectives such as profit, growth or social impact.</p>
+<figure class="diagram">
+<svg aria-label="Transformation process: inputs, process, outputs, feedback" role="img" viewbox="0 0 760 190">
+<title>The transformation process</title>
+<rect class="svg-box" height="80" width="180" x="20" y="55"></rect>
+<text class="svg-text" x="35" y="80">INPUTS</text>
+<text class="svg-dim" x="35" y="98">land, labour, capital,</text>
+<text class="svg-dim" x="35" y="112">enterprise, information</text>
+<rect class="svg-box" height="80" width="180" x="290" y="55"></rect>
+<text class="svg-text" x="305" y="80">PROCESS</text>
+<text class="svg-dim" x="305" y="98">production, operations,</text>
+<text class="svg-dim" x="305" y="112">value added</text>
+<rect class="svg-box" height="80" width="180" x="560" y="55"></rect>
+<text class="svg-text" x="575" y="80">OUTPUTS</text>
+<text class="svg-dim" x="575" y="98">goods / services,</text>
+<text class="svg-dim" x="575" y="112">customer satisfaction</text>
+<line class="svg-line" x1="200" x2="285" y1="95" y2="95"></line>
+<polygon fill="var(--ink)" points="285,95 276,90 276,100"></polygon>
+<line class="svg-line" x1="470" x2="555" y1="95" y2="95"></line>
+<polygon fill="var(--ink)" points="555,95 546,90 546,100"></polygon>
+<path class="svg-dash" d="M650 140 L650 165 L110 165 L110 140"></path>
+<polygon fill="var(--dim)" points="110,140 105,149 115,149"></polygon>
+<text class="svg-dim" x="330" y="180">feedback / customer needs</text>
+</svg>
+<figcaption>Inputs are transformed into outputs; feedback informs the next cycle. Value added = output value − input cost.</figcaption>
+</figure>
+<h3>Business functions</h3>
+<ul>
+<li><strong>Operations:</strong> produces the good/service; quality, capacity, stock.</li>
+<li><strong>Finance:</strong> records, funds, budgets, cash flow.</li>
+<li><strong>Marketing:</strong> research, segmentation, mix, branding.</li>
+<li><strong>Human resources:</strong> recruitment, training, motivation, retention.</li>
+</ul>
+<p>Departments may be specialised; small businesses often combine roles. Specialisation improves expertise but can create silos and communication costs.</p>
+<h3>Business sectors</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Sector</th><th>Activity</th><th>Examples</th></tr>
+<tr><td>Primary</td><td>Extraction of raw materials</td><td>Farming, mining, fishing</td></tr>
+<tr><td>Secondary</td><td>Manufacturing / processing</td><td>Food processing, furniture, car assembly</td></tr>
+<tr><td>Tertiary</td><td>Services</td><td>Retail, banking, transport, education</td></tr>
+<tr><td>Quaternary</td><td>Knowledge-based services</td><td>R&amp;D, data analytics, consultancy</td></tr>
+</table>
+</div>
+<p>As economies develop, employment usually shifts from primary → secondary → tertiary → quaternary. Businesses may operate across sectors (vertical integration).</p>
+<h3>Why start a business?</h3>
+<ul>
+<li>Independence, control, profit, passion/interest, filling a market gap, redundancy/unemployment, social mission, family tradition.</li>
+</ul>
+<h3>Steps in starting up</h3>
+<ol>
+<li>Idea and market research; identify a gap and target customers.</li>
+<li>Business plan: purpose, market, operations, finance, risks.</li>
+<li>Choose legal structure (1.2) and register name/tax.</li>
+<li>Arrange finance, premises, suppliers, staff.</li>
+<li>Launch and market; monitor cash flow and feedback.</li>
+</ol>
+<h3>Challenges new businesses face</h3>
+<ul>
+<li>Cash-flow problems, underestimated costs, weak demand, competition, lack of skills/experience, regulation, late payment, difficulty raising finance, owner workload.</li>
+</ul>
+<h3>Business plan</h3>
+<p>A written document setting out the business idea, market, operations, finance and risks. It supports finance applications and forces the owner to test assumptions. Limitations: forecasts can be wrong, plans become outdated, and a plan does not guarantee success.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>“Explain one challenge a new business may face” → name the challenge (cash flow), explain the cause (revenue starts slowly while fixed costs are paid), then the consequence (cannot pay suppliers → reputational damage). Link to the case.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 1.1; shared Unit 1 Simplified Notes; IB guide 1.1.</p>
+</div>
+</details>
+<details class="topic" data-keywords="sole trader partnership private limited public limited PLC Ltd cooperative NGO private sector public sector liability incorporation shareholder dividend social enterprise LLC LLP" data-title="1.2 Types of business entities" data-unit="Unit 1" id="topic-1-2">
+<summary><span class="tog"></span><span class="num">1.2</span><span class="name">Types of business entities</span><span class="tag">AO1 · AO3</span></summary>
+<div class="body">
+<p><strong>Private sector:</strong> the part of the economy owned and controlled by private individuals and firms, not government. <strong>Public sector:</strong> parts owned or controlled by government, usually funded by taxation.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Type</th><th>Ownership / control</th><th>Liability</th><th>Finance</th><th>Continuity</th><th>Profit / surplus</th></tr>
+<tr><td><strong>Sole trader</strong></td><td>1 owner; full control</td><td>Unlimited</td><td>Personal funds, retained profit, small loans</td><td>Ends with owner</td><td>Owner keeps all</td></tr>
+<tr><td><strong>Partnership</strong></td><td>2–20 partners; shared control via agreement</td><td>Usually unlimited for general partners</td><td>Partners' capital, retained profit, loans</td><td>Changes when partner leaves/dies</td><td>Shared per agreement</td></tr>
+<tr><td><strong>Private limited (Ltd)</strong></td><td>Private shareholders; directors run</td><td>Limited</td><td>Private share issue, loans, retained profit</td><td>Perpetual succession</td><td>Dividends</td></tr>
+<tr><td><strong>Public limited (PLC)</strong></td><td>Public shareholders; board/management</td><td>Limited</td><td>Public share issue, loans, retained profit</td><td>Perpetual succession</td><td>Dividends</td></tr>
+<tr><td><strong>Cooperative</strong></td><td>Member-owners; one member, one vote</td><td>Varies by legal form</td><td>Member contributions, surplus, loans</td><td>Depends on legal form</td><td>Shared/reinvested</td></tr>
+<tr><td><strong>NGO</strong></td><td>No owners; board/trustees; independent of government</td><td>Varies by legal form</td><td>Donations, grants, fundraising</td><td>Depends on legal form</td><td>Surplus reinvested; non-profit</td></tr>
+</table>
+</div>
+<h3>Key distinctions</h3>
+<ul>
+<li><strong>Incorporation</strong> creates a separate legal identity: the company can own assets, sign contracts and continue when shareholders change.</li>
+<li><strong>Limited liability:</strong> shareholders can lose only the capital invested; personal assets are protected. <strong>Unlimited:</strong> owners are personally responsible for business debts.</li>
+<li><strong>Private vs public limited:</strong> private shares are not traded on a stock exchange and are sold to selected investors; public shares can be traded publicly, enabling larger capital but bringing disclosure, scrutiny and takeover risk.</li>
+<li><strong>PLC ≠ public sector.</strong> A PLC is a private-sector company whose shares are publicly traded.</li>
+</ul>
+<h3>Quick advantages / disadvantages</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Type</th><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>Sole trader</td><td>Easy/cheap to set up; full control; keeps profit; close to customers</td><td>Unlimited liability; limited finance; heavy workload; no continuity</td></tr>
+<tr><td>Partnership</td><td>More capital and skills; shared workload/risk; easy to establish</td><td>Usually unlimited liability; conflict; slower decisions; shared profit</td></tr>
+<tr><td>Private limited (Ltd)</td><td>Limited liability; separate identity; continuity; private control</td><td>Administration; limited capital vs PLC; share-transfer restrictions</td></tr>
+<tr><td>Public limited (PLC)</td><td>Large capital; liquidity; prestige; can attract talent</td><td>Disclosure; takeover risk; short-term pressure; cost/complexity</td></tr>
+<tr><td>Cooperative</td><td>Member loyalty; democratic control; mission focus</td><td>Slower decisions; limited external capital; member conflict</td></tr>
+<tr><td>NGO</td><td>Mission focus; public trust; grants/donations</td><td>Funding dependence; impact measurement; donor influence</td></tr>
+</table>
+</div>
+<h3>Social enterprises</h3>
+<ul>
+<li><strong>For-profit social enterprise:</strong> earns a profit but prioritises a social/environmental mission; profit is not maximised at the mission's expense.</li>
+<li><strong>Private sector company:</strong> a company owned by private individuals/shareholders; the guide also uses this label for for-profit social enterprises operating privately.</li>
+<li><strong>Public sector company:</strong> a company owned/controlled by government; may earn revenue but primarily serves a public aim.</li>
+<li><strong>Cooperative:</strong> owned and democratically controlled by members; surplus shared or reinvested.</li>
+<li><strong>Non-profit social enterprise / NGO:</strong> mission-led; surplus reinvested, not distributed to owners; NGOs are independent of government but may receive grants.</li>
+</ul>
+<div class="callout">
+<span class="label">LLC / LLP — not required</span>
+<p>An <strong>LLC</strong> is a limited liability company (US-style); in DP terms it is a privately held company. An <strong>LLP</strong> is a partnership with limited liability for partners (scope varies by country); in DP terms it is a partnership variant. Do not treat them as separate syllabus types.</p>
+</div>
+<h3>Choosing a structure — criteria</h3>
+<ul>
+<li><strong>Risk/liability:</strong> high debts or leases → limited liability may matter.</li>
+<li><strong>Capital need:</strong> large expansion → Ltd/PLC; small start → sole trader/partnership.</li>
+<li><strong>Control:</strong> sole trader keeps full control; PLC dilutes control.</li>
+<li><strong>Continuity:</strong> companies continue beyond owners.</li>
+<li><strong>Privacy/disclosure:</strong> PLC must publish audited accounts.</li>
+<li><strong>Purpose:</strong> social mission → social enterprise/cooperative/NGO.</li>
+</ul>
+<p class="src">Sources: Oxford IB BM 2022, 1.2 (pp. 14–27); shared Unit 1 Simplified Notes, 1.2; IB guide 1.2, p. 23.</p>
+</div>
+</details>
+<details class="topic" data-keywords="vision mission aim objective strategy tactic SMART growth profit shareholder value ethical CSR corporate social responsibility strategic tactical" data-title="1.3 Business objectives" data-unit="Unit 1" id="topic-1-3">
+<summary><span class="tog"></span><span class="num">1.3</span><span class="name">Business objectives</span><span class="tag">AO1 · AO2</span></summary>
+<div class="body">
+<p><strong>Vision:</strong> the long-term aspiration — what the business wants to become. <strong>Mission:</strong> the organisation's purpose and raison d'être, often expressed in a mission statement.</p>
+<p><strong>Aim:</strong> a broad long-term goal. <strong>Objective:</strong> a specific, measurable target derived from an aim. <strong>Strategy:</strong> the long-term plan to achieve objectives. <strong>Tactic:</strong> a short-term action implementing strategy.</p>
+<figure class="diagram">
+<svg aria-label="Hierarchy from vision to tactics" role="img" viewbox="0 0 760 250">
+<title>From vision to tactics</title>
+<rect class="svg-box" height="30" width="700" x="30" y="20"></rect><text class="svg-text" x="45" y="40">VISION — long-term aspiration</text>
+<rect class="svg-box" height="30" width="620" x="70" y="65"></rect><text class="svg-text" x="85" y="85">MISSION — purpose / why the business exists</text>
+<rect class="svg-box" height="30" width="540" x="110" y="110"></rect><text class="svg-text" x="125" y="130">AIMS — broad long-term goals</text>
+<rect class="svg-box" height="30" width="460" x="150" y="155"></rect><text class="svg-text" x="165" y="175">OBJECTIVES — SMART targets</text>
+<rect class="svg-box" height="30" width="380" x="190" y="200"></rect><text class="svg-text" x="205" y="220">STRATEGY → TACTICS — plan → action</text>
+</svg>
+<figcaption>Each level becomes more specific and shorter-term. Objectives should be SMART.</figcaption>
+</figure>
+<h3>SMART objectives</h3>
+<p><strong>S</strong>pecific, <strong>M</strong>easurable, <strong>A</strong>chievable, <strong>R</strong>elevant, <strong>T</strong>ime-bound. Example: “Increase revenue by 15% by 2027” rather than “grow”.</p>
+<h3>Common objectives</h3>
+<ul>
+<li><strong>Growth:</strong> sales, market share, expansion.</li>
+<li><strong>Profit:</strong> maximise or satisfy a target return.</li>
+<li><strong>Protecting shareholder value:</strong> share price, dividends, long-term returns.</li>
+<li><strong>Ethical objectives:</strong> fair trade, sustainability, animal welfare, community impact.</li>
+<li>Survival, cash flow, quality, customer satisfaction, market standing.</li>
+</ul>
+<p><strong>Strategic objectives</strong> are long-term and organisation-wide; <strong>tactical objectives</strong> are short-term and functional. They must align; conflicting objectives create trade-offs (e.g. profit vs sustainability).</p>
+<h3>Corporate social responsibility (CSR)</h3>
+<p>A business taking responsibility for its impact on stakeholders and society beyond legal minimums. Benefits: reputation, customer loyalty, employee motivation, risk reduction. Costs: higher expenses, possible competitive disadvantage, accusations of “greenwashing” if not genuine.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>“Explain one advantage of a clear mission statement during expansion” → gives stakeholders a shared direction → helps prioritise resources and motivates employees → supports consistent decisions during growth. Link to the case’s expansion.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 1.3; shared Unit 1 notes; IB guide 1.3.</p>
+</div>
+</details>
+<details class="topic" data-keywords="stakeholders internal external conflict shareholders employees customers suppliers creditors government community pressure groups objectives" data-title="1.4 Stakeholders" data-unit="Unit 1" id="topic-1-4">
+<summary><span class="tog"></span><span class="num">1.4</span><span class="name">Stakeholders</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<p><strong>Stakeholder:</strong> any individual or group with an interest in, or affected by, a business's activities.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Internal stakeholders</th><th>What they usually want</th></tr>
+<tr><td>Owners / shareholders</td><td>Profit, dividends, share value, growth</td></tr>
+<tr><td>Managers</td><td>Authority, career progression, performance bonuses</td></tr>
+<tr><td>Employees</td><td>Fair pay, job security, safe conditions, training</td></tr>
+</table>
+</div>
+<div class="tablewrap">
+<table>
+<tr><th>External stakeholders</th><th>What they usually want</th></tr>
+<tr><td>Customers</td><td>Quality, low prices, choice, ethical sourcing</td></tr>
+<tr><td>Suppliers</td><td>Prompt payment, stable orders, fair terms</td></tr>
+<tr><td>Creditors / lenders</td><td>Interest, repayment, low risk</td></tr>
+<tr><td>Government</td><td>Tax, jobs, compliance, growth</td></tr>
+<tr><td>Local community</td><td>Jobs, environment, local investment</td></tr>
+<tr><td>Pressure groups / media</td><td>Ethical behaviour, transparency, change</td></tr>
+</table>
+</div>
+<h3>Stakeholder conflict</h3>
+<ul>
+<li>Employees want higher wages; shareholders want lower costs and higher profit.</li>
+<li>Customers want lower prices; owners want higher margins.</li>
+<li>Local community wants less pollution; shareholders may resist costly investment.</li>
+<li>Suppliers want prompt payment; the business may want to delay payment to protect cash flow.</li>
+</ul>
+<p>Conflict is not always zero-sum: ethical sourcing can raise costs but improve brand loyalty. The exam skill is to identify <strong>who gains, who loses, and over what time horizon</strong>.</p>
+<div class="exam">
+<span class="label">Use in a 10-mark answer</span>
+<p>For each option, ask: Which stakeholder is affected? Is the impact short-term or long-term? Does it create a conflict? Example: biodegradable packaging raises costs (shareholders) but improves reputation and customer loyalty (customers/community), with long-term benefit.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 1.4; shared Unit 1 notes; IB guide 1.4.</p>
+</div>
+</details>
+<details class="topic" data-keywords="internal growth external growth economies of scale diseconomies merger acquisition takeover joint venture strategic alliance franchise Ansoff matrix reasons grow stay small" data-title="1.5 Growth and evolution" data-unit="Unit 1" id="topic-1-5">
+<summary><span class="tog"></span><span class="num">1.5</span><span class="name">Growth and evolution</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<p><strong>Internal (organic) growth:</strong> expansion from within — new outlets, products, customers, capacity. <strong>External growth:</strong> expansion through deals with other businesses — mergers, acquisitions, takeovers, joint ventures, strategic alliances, franchising.</p>
+<h3>Economies and diseconomies of scale</h3>
+<p><strong>Economies of scale:</strong> falling average cost as output rises. <strong>Diseconomies:</strong> rising average cost beyond an optimal size, usually from coordination/communication problems.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Internal economies</th><th>Example</th></tr>
+<tr><td>Technical</td><td>Larger machinery / specialisation</td></tr>
+<tr><td>Purchasing</td><td>Bulk buying discounts</td></tr>
+<tr><td>Marketing</td><td>Advertising spread over more units</td></tr>
+<tr><td>Financial</td><td>Cheaper loans for larger firms</td></tr>
+<tr><td>Managerial</td><td>Specialist managers</td></tr>
+<tr><td>Risk-bearing</td><td>Diversified products/markets</td></tr>
+</table>
+</div>
+<p><strong>External economies:</strong> benefits from the industry/location (skilled labour pool, suppliers, infrastructure). <strong>External diseconomies:</strong> congestion, rising rents, labour shortages in a cluster.</p>
+<p><strong>Diseconomies:</strong> communication breakdowns, slower decisions, reduced motivation, duplicated functions, loss of control.</p>
+<h3>Why grow?</h3>
+<ul>
+<li>Higher market share/pricing power, economies of scale, more profit, diversified risk, access to finance, prestige, ability to attract talent.</li>
+</ul>
+<h3>Why stay small?</h3>
+<ul>
+<li>Control, flexibility, close customer relationships, lower risk, less bureaucracy, niche focus, lifestyle choice.</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Ansoff matrix" role="img" viewbox="0 0 700 360">
+<title>Ansoff matrix</title>
+<text class="svg-dim" x="245" y="18">Existing products</text>
+<text class="svg-dim" x="500" y="18">New products</text>
+<text class="svg-dim" transform="rotate(-90 10 120)" x="10" y="120">Existing markets</text>
+<text class="svg-dim" transform="rotate(-90 10 300)" x="10" y="300">New markets</text>
+<rect class="svg-box" height="135" width="250" x="130" y="30"></rect>
+<rect class="svg-box" height="135" width="250" x="390" y="30"></rect>
+<rect class="svg-box" height="135" width="250" x="130" y="180"></rect>
+<rect class="svg-box" height="135" width="250" x="390" y="180"></rect>
+<text class="svg-text" x="145" y="60">MARKET PENETRATION</text>
+<text class="svg-dim" x="145" y="80">existing product / existing market</text>
+<text class="svg-dim" x="145" y="96">lower risk</text>
+<text class="svg-dim" x="145" y="112">promotion · price · loyalty</text>
+<text class="svg-text" x="405" y="60">PRODUCT DEVELOPMENT</text>
+<text class="svg-dim" x="405" y="80">new product / existing market</text>
+<text class="svg-dim" x="405" y="96">innovation</text>
+<text class="svg-dim" x="405" y="112">differentiation</text>
+<text class="svg-text" x="145" y="210">MARKET DEVELOPMENT</text>
+<text class="svg-dim" x="145" y="230">existing product / new market</text>
+<text class="svg-dim" x="145" y="246">new regions, segments</text>
+<text class="svg-dim" x="145" y="262">channels</text>
+<text class="svg-text" x="405" y="210">DIVERSIFICATION</text>
+<text class="svg-dim" x="405" y="230">new product / new market</text>
+<text class="svg-dim" x="405" y="246">highest risk</text>
+<text class="svg-dim" x="405" y="262">unrelated diversification</text>
+</svg>
+<figcaption>Risk generally rises as you move away from the top-left quadrant.</figcaption>
+</figure>
+<h3>External growth methods</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Method</th><th>Meaning</th><th>Key trade-off</th></tr>
+<tr><td>Merger / acquisition / takeover</td><td>Combine with or buy another business</td><td>Speed and control vs cost, integration and culture clashes</td></tr>
+<tr><td>Joint venture</td><td>Two or more firms create a separate shared project</td><td>Shared cost/risk/expertise vs shared control and profit</td></tr>
+<tr><td>Strategic alliance</td><td>Cooperation without a new entity</td><td>Flexibility vs weaker control/commitment</td></tr>
+<tr><td>Franchising</td><td>Franchisor licenses brand/format; franchisee invests and pays fees</td><td>Fast growth/fees vs loss of control and brand risk</td></tr>
+</table>
+</div>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>“Using Ansoff, explain GBF's expansion into two additional regional markets” → existing product in a new market = <strong>market development</strong>; requires distribution and local marketing; lower risk than diversification but still needs market research.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 1.5; shared Unit 1 notes; IB guide 1.5; SL specimen Q1(c).</p>
+</div>
+</details>
+<details class="topic" data-keywords="MNC multinational company host country FDI jobs tax technology transfer repatriation local firms environment culture" data-title="1.6 Multinational companies" data-unit="Unit 1" id="topic-1-6">
+<summary><span class="tog"></span><span class="num">1.6</span><span class="name">Multinational companies</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<p><strong>MNC:</strong> a business that operates in more than one country, usually with headquarters in one country and subsidiaries/operations in others.</p>
+<h3>Impact on host countries</h3>
+<div class="twocol">
+<div>
+<p><strong>Benefits</strong></p>
+<ul>
+<li>FDI, jobs, wages, tax revenue.</li>
+<li>Technology transfer, skills/training.</li>
+<li>Infrastructure, supplier development.</li>
+<li>Higher standards, exports, economies of scale.</li>
+</ul>
+</div>
+<div>
+<p><strong>Costs / criticisms</strong></p>
+<ul>
+<li>Profits repatriated to headquarters.</li>
+<li>Exploitation, poor wages/conditions.</li>
+<li>Environmental damage; weak regulation.</li>
+<li>Crowds out local firms; cultural homogenisation; political influence.</li>
+</ul>
+</div>
+</div>
+<p>Whether the host country gains depends on: the MNC's behaviour, local regulation, the strength of local suppliers, the type of investment (extraction vs high-value production), and whether skills/technology stay in the country.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>“Discuss the impact of an MNC on the host country” → one benefit (jobs/skills) and one cost (profit repatriation/environmental pressure), then judge based on regulation and the country's needs. Use stakeholder language: workers, local firms, government, community.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 1.6; shared Unit 1 notes; IB guide 1.6.</p>
+</div>
+</details>
+</section>
+<!-- UNIT 3 -->
+<section class="block" id="unit-3">
+<h2>Unit 3 — Finance and accounts</h2>
+<p class="lead">Highest-yield section for calculations. Learn the formats, then practise with the shared question bank and specimen-style data.</p>
+<details class="topic" data-keywords="capital expenditure revenue expenditure finance investment asset expense" data-title="3.1 Introduction to finance" data-unit="Unit 3" id="topic-3-1">
+<summary><span class="tog"></span><span class="num">3.1</span><span class="name">Introduction to finance</span><span class="tag">AO1 · AO2</span></summary>
+<div class="body">
+<p><strong>Capital expenditure:</strong> spending on long-term assets that provide benefit over more than one year — machinery, buildings, vehicles, IT systems.</p>
+<p><strong>Revenue expenditure:</strong> day-to-day operating spending — wages, rent, utilities, raw materials, advertising.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Capital expenditure</th><th>Revenue expenditure</th></tr>
+<tr><td>Long-term asset</td><td>Short-term expense</td></tr>
+<tr><td>Appears on balance sheet</td><td>Appears in profit &amp; loss</td></tr>
+<tr><td>Depreciated over useful life (HL method)</td><td>Deducted in the year incurred</td></tr>
+<tr><td>Example: delivery van</td><td>Example: fuel, insurance, wages</td></tr>
+</table>
+</div>
+<p><strong>Why it matters:</strong> misclassifying spending distorts profit and asset values; capital spending also affects cash flow and financing needs.</p>
+<p class="src">Source: Oxford IB BM 2022, 3.1; shared notes.</p>
+</div>
+</details>
+<details class="topic" data-keywords="internal sources external sources personal funds retained profit sale of assets share capital loan capital overdraft trade credit crowdfunding business angels leasing microfinance short term long term" data-title="3.2 Sources of finance" data-unit="Unit 3" id="topic-3-2">
+<summary><span class="tog"></span><span class="num">3.2</span><span class="name">Sources of finance</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Internal source</th><th>How it works</th><th>Trade-off</th></tr>
+<tr><td>Personal funds</td><td>Owner's savings</td><td>No interest, but personal risk / limited amount</td></tr>
+<tr><td>Retained profit</td><td>Profit kept in the business</td><td>No interest, but reduces dividends and may be insufficient</td></tr>
+<tr><td>Sale of unused assets</td><td>Sell assets no longer needed</td><td>Raises cash, but loses future use / may sell at a loss</td></tr>
+</table>
+</div>
+<div class="tablewrap">
+<table>
+<tr><th>External source</th><th>Type</th><th>Best for / caveat</th></tr>
+<tr><td>Share capital</td><td>Equity</td><td>Long-term; dilutes control; no repayment</td></tr>
+<tr><td>Loan capital</td><td>Debt</td><td>Long-term; interest and repayment; keeps ownership</td></tr>
+<tr><td>Bank overdraft</td><td>Short-term debt</td><td>Flexible cash-flow gap; high interest, repayable on demand</td></tr>
+<tr><td>Trade credit</td><td>Short-term</td><td>Buy now, pay later; may lose discounts / damage supplier relations</td></tr>
+<tr><td>Crowdfunding</td><td>Equity/debt/donation</td><td>Small amounts from many; may need a strong pitch and disclosure</td></tr>
+<tr><td>Business angels</td><td>Equity</td><td>Capital + mentoring; loss of control/ownership</td></tr>
+<tr><td>Leasing</td><td>Asset use</td><td>Avoids large upfront cost; total cost may exceed buying</td></tr>
+<tr><td>Microfinance</td><td>Small loan</td><td>Access for small entrepreneurs; higher interest / small amounts</td></tr>
+</table>
+</div>
+<h3>Choosing a source — criteria</h3>
+<ul>
+<li><strong>Time horizon:</strong> short-term gap → overdraft/trade credit; long-term asset → loan/share capital/leasing.</li>
+<li><strong>Cost:</strong> interest, fees, dividends, dilution.</li>
+<li><strong>Control:</strong> equity finance dilutes ownership; debt keeps control but adds risk.</li>
+<li><strong>Risk:</strong> fixed interest must be paid even in a downturn.</li>
+<li><strong>Amount and asset base:</strong> lenders may require collateral.</li>
+<li><strong>Purpose:</strong> match the finance to the asset's life.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>“Recommend a source for a new machine” → long-term asset → loan/leasing/share issue, not an overdraft. Justify with cost, control and risk; acknowledge the trade-off.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 3.2; shared notes; IB guide 3.2 (AO3).</p>
+</div>
+</details>
+<details class="topic" data-keywords="fixed cost variable cost direct cost indirect cost total cost revenue revenue streams average cost contribution" data-title="3.3 Costs and revenues" data-unit="Unit 3" id="topic-3-3">
+<summary><span class="tog"></span><span class="num">3.3</span><span class="name">Costs and revenues</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Cost</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>Fixed</td><td>Does not change with output in the short run</td><td>Rent, insurance</td></tr>
+<tr><td>Variable</td><td>Changes directly with output</td><td>Raw materials, packaging</td></tr>
+<tr><td>Direct</td><td>Can be traced to a product</td><td>Components, direct labour</td></tr>
+<tr><td>Indirect / overhead</td><td>Cannot be traced easily to one product</td><td>Factory rent, admin salaries</td></tr>
+</table>
+</div>
+<p><strong>Total cost</strong> = fixed cost + variable cost. <strong>Average cost</strong> = total cost ÷ output. <strong>Revenue</strong> = price × quantity sold. <strong>Revenue stream</strong> = a source of income (product sales, subscriptions, advertising, licensing).</p>
+<p><strong>Contribution</strong> = revenue − variable costs. It contributes to fixed costs and profit. This links directly to break-even in 5.5.</p>
+<div class="exam">
+<span class="label">Exam tip</span>
+<p>If a question asks for “total revenue”, show price × quantity. If it asks for “profit”, subtract total costs, not just variable costs.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 3.3; shared notes.</p>
+</div>
+</details>
+<details class="topic" data-keywords="final accounts profit and loss income statement balance sheet assets liabilities equity intangible assets goodwill patent trademark retained profit depreciation HL only" data-title="3.4 Final accounts" data-unit="Unit 3" id="topic-3-4">
+<summary><span class="tog"></span><span class="num">3.4</span><span class="name">Final accounts</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Final accounts</strong> are the financial statements produced at the end of a period: the profit and loss account (income statement) and the balance sheet (statement of financial position).</p>
+<h3>Purpose to stakeholders</h3>
+<ul>
+<li><strong>Owners/shareholders:</strong> profit, dividends, value of investment.</li>
+<li><strong>Lenders:</strong> ability to repay, collateral, risk.</li>
+<li><strong>Suppliers:</strong> creditworthiness.</li>
+<li><strong>Government:</strong> tax and compliance.</li>
+<li><strong>Employees/unions:</strong> job security, pay negotiation.</li>
+<li><strong>Management:</strong> performance and planning.</li>
+</ul>
+<h3>Profit and loss account — structure</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Line</th><th>Calculation</th></tr>
+<tr><td>Revenue</td><td>Sales income</td></tr>
+<tr><td>Cost of goods sold (COGS)</td><td>Opening stock + purchases − closing stock</td></tr>
+<tr><td>Gross profit</td><td>Revenue − COGS</td></tr>
+<tr><td>Expenses</td><td>Admin, marketing, distribution and other operating expenses</td></tr>
+<tr><td>Operating profit</td><td>Gross profit − expenses</td></tr>
+<tr><td>Interest</td><td>Cost of borrowing</td></tr>
+<tr><td>Profit before tax</td><td>Operating profit − interest</td></tr>
+<tr><td>Tax</td><td>Corporate tax</td></tr>
+<tr><td>Net profit / profit for the year</td><td>Profit before tax − tax</td></tr>
+</table>
+</div>
+<h3>Balance sheet — structure</h3>
+<figure class="diagram">
+<svg aria-label="Balance sheet structure" role="img" viewbox="0 0 760 250">
+<title>Balance sheet structure</title>
+<rect class="svg-box" height="190" width="330" x="30" y="25"></rect>
+<text class="svg-text" x="45" y="48">ASSETS</text>
+<text class="svg-dim" x="45" y="70">Non-current assets</text>
+<text class="svg-dim" x="55" y="86">property, plant, equipment</text>
+<text class="svg-dim" x="45" y="110">Current assets</text>
+<text class="svg-dim" x="55" y="126">inventory, receivables, cash</text>
+<text class="svg-dim" x="45" y="160">Intangible assets</text>
+<text class="svg-dim" x="55" y="176">goodwill, patents, trademarks</text>
+<rect class="svg-box" height="190" width="330" x="400" y="25"></rect>
+<text class="svg-text" x="415" y="48">EQUITY + LIABILITIES</text>
+<text class="svg-dim" x="415" y="70">Equity</text>
+<text class="svg-dim" x="425" y="86">share capital + retained profit</text>
+<text class="svg-dim" x="415" y="110">Non-current liabilities</text>
+<text class="svg-dim" x="425" y="126">long-term loans</text>
+<text class="svg-dim" x="415" y="150">Current liabilities</text>
+<text class="svg-dim" x="425" y="166">payables, overdraft, short-term loans</text>
+<text class="svg-green" x="285" y="238">ASSETS = EQUITY + LIABILITIES</text>
+</svg>
+<figcaption>The accounting equation must balance. Working capital = current assets − current liabilities.</figcaption>
+</figure>
+<h3>Intangible assets</h3>
+<ul>
+<li><strong>Goodwill:</strong> premium paid above net asset value in an acquisition.</li>
+<li><strong>Patent:</strong> legal right to an invention.</li>
+<li><strong>Trademark/brand:</strong> protected name/symbol and reputation.</li>
+<li>No physical substance but can create future value.</li>
+</ul>
+<div class="warn">
+<span class="label">SL boundary</span>
+<p><strong>Depreciation methods are HL only</strong> in the IB guide (straight-line and units of production). For SL, know that depreciation is a non-cash expense that spreads an asset's cost; do not spend revision time on the methods. The school HYE focus excludes them.</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 3.4; shared notes; IB guide 3.4 (depreciation marked HL only); SL Paper 2 specimen Q3(c).</p>
+</div>
+</details>
+<details class="topic" data-keywords="gross profit margin profit margin ROCE current ratio quick ratio acid test liquidity profitability ratio analysis strategies limitations" data-title="3.5 Profitability and liquidity ratios" data-unit="Unit 3" id="topic-3-5">
+<summary><span class="tog"></span><span class="num">3.5</span><span class="name">Profitability and liquidity ratios</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Ratio</th><th>Formula</th><th>What it shows</th></tr>
+<tr><td>Gross profit margin</td><td>(Gross profit ÷ revenue) × 100</td><td>Mark-up after cost of goods sold; pricing/production efficiency</td></tr>
+<tr><td>Profit margin</td><td>(Profit before interest and tax ÷ revenue) × 100</td><td>Operating profitability before financing costs and tax</td></tr>
+<tr><td>Return on capital employed (ROCE)</td><td>(Profit before interest and tax ÷ capital employed) × 100</td><td>Return generated on the capital invested</td></tr>
+<tr><td>Current ratio</td><td>Current assets ÷ current liabilities</td><td>Ability to pay short-term debts; ~1.5–2 often comfortable</td></tr>
+<tr><td>Quick (acid-test) ratio</td><td>(Current assets − inventory) ÷ current liabilities</td><td>Liquidity without relying on selling stock; ~1 is a common benchmark</td></tr>
+</table>
+</div>
+<p><strong>Capital employed</strong> = equity + non-current liabilities (or total assets − current liabilities). Use the figure given in the case. <strong>Profit margin uses PBIT</strong> — profit before interest and tax (operating profit), not profit for the year.</p>
+<h3>Interpreting ratios</h3>
+<ul>
+<li>Compare over time, against competitors, and against industry norms. A single ratio is not “good” or “bad” by itself.</li>
+<li><strong>High gross margin, low net margin:</strong> expenses are eating profit.</li>
+<li><strong>Low current ratio:</strong> possible liquidity risk; <strong>very high:</strong> idle cash/stock, inefficient use of assets.</li>
+<li><strong>Quick ratio much lower than current:</strong> inventory-heavy business; stock may be slow-moving.</li>
+<li><strong>ROCE:</strong> compare with the cost of borrowing — if ROCE &lt; interest rate, debt is expensive.</li>
+</ul>
+<h3>Strategies to improve</h3>
+<ul>
+<li><strong>Profitability:</strong> raise prices, cut costs, improve product mix, increase capacity utilisation, negotiate supplier terms.</li>
+<li><strong>Liquidity:</strong> chase receivables, extend payables (carefully), reduce stock, arrange overdraft, sell unused assets.</li>
+</ul>
+<h3>Uses and limitations</h3>
+<ul>
+<li>Uses: performance comparison, trend analysis, lender/investor decisions, identifying problems.</li>
+<li>Limitations: based on historical accounts; different accounting policies; inflation; one-year snapshot; ignores qualitative factors, brand, staff, risk; window dressing.</li>
+</ul>
+<div class="exam">
+<span class="label">Comment frame</span>
+<p>“The current ratio is 1.3 (from 1.8), which means … This may be caused by … The consequence is … To improve it, the business could …”</p>
+</div>
+<p class="src">Sources: Oxford IB BM 2022, 3.5; shared notes; IB guide 3.5; SL Paper 2 specimen Q3(c).</p>
+</div>
+</details>
+<details class="topic" data-keywords="break even contribution margin of safety target profit fixed costs variable costs BEP BEQ BER chart graph assumptions limitations" data-title="5.5 Break-even analysis" data-unit="Unit 3" id="topic-5-5">
+<summary><span class="tog"></span><span class="num">5.5</span><span class="name">Break-even analysis</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Break-even point (BEP):</strong> the output at which total revenue equals total costs; profit is zero.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Formula</th><th>Expression</th></tr>
+<tr><td>Contribution per unit</td><td>Price − variable cost per unit</td></tr>
+<tr><td>Total contribution</td><td>Total revenue − total variable costs</td></tr>
+<tr><td>Break-even output (BEQ)</td><td>Fixed costs ÷ contribution per unit</td></tr>
+<tr><td>Break-even revenue (BER)</td><td>BEQ × price (or fixed costs ÷ (contribution per unit ÷ price))</td></tr>
+<tr><td>Margin of safety (units)</td><td>Actual/forecast output − BEQ</td></tr>
+<tr><td>Target profit output</td><td>(Fixed costs + target profit) ÷ contribution per unit</td></tr>
+</table>
+</div>
+<h3>Worked example</h3>
+<p>Price = ₹4,000; variable cost = ₹2,400; fixed costs = ₹1,600,000; forecast sales = 1,200 desks.</p>
+<ul>
+<li>Contribution = 4,000 − 2,400 = <strong>₹1,600</strong> per desk.</li>
+<li>BEQ = 1,600,000 ÷ 1,600 = <strong>1,000 desks</strong>.</li>
+<li>BER = 1,000 × 4,000 = <strong>₹4,000,000</strong>.</li>
+<li>MOS = 1,200 − 1,000 = <strong>200 desks</strong>.</li>
+<li>Profit at 1,200 = (1,200 × 1,600) − 1,600,000 = <strong>₹320,000</strong>.</li>
+<li>Target profit ₹480,000 → output = (1,600,000 + 480,000) ÷ 1,600 = <strong>1,300 desks</strong>.</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Break-even chart with total revenue, total cost, fixed cost, break-even point, margin of safety" role="img" viewbox="0 0 760 340">
+<title>Break-even chart</title>
+<line class="svg-line" x1="80" x2="730" y1="280" y2="280"></line>
+<line class="svg-line" x1="80" x2="80" y1="280" y2="35"></line>
+<text class="svg-dim" x="360" y="318">output (units)</text>
+<text class="svg-dim" transform="rotate(-90 18 160)" x="18" y="160">cost / revenue (₹)</text>
+<line class="svg-dash" x1="80" x2="690" y1="215" y2="215"></line>
+<text class="svg-dim" x="88" y="233">fixed cost 1.6m</text>
+<line class="svg-line" x1="80" x2="690" y1="215" y2="68"></line>
+<text class="svg-dim" x="610" y="88">total cost</text>
+<line class="svg-accent" x1="80" x2="690" y1="280" y2="35"></line>
+<text class="svg-green" x="600" y="30">total revenue</text>
+<line class="svg-dash" x1="487" x2="487" y1="280" y2="117"></line>
+<line class="svg-dash" x1="80" x2="487" y1="117" y2="117"></line>
+<circle cx="487" cy="117" fill="var(--accent)" r="4"></circle>
+<text class="svg-green" x="430" y="108">BEP 1,000</text>
+<line class="svg-dash" x1="568" x2="568" y1="280" y2="84"></line>
+<path class="svg-dash" d="M487 292 L568 292"></path>
+<text class="svg-dim" x="497" y="306">MOS 200</text>
+<text class="svg-dim" x="580" y="268">forecast 1,200</text>
+<text class="svg-dim" x="120" y="270">0</text>
+<text class="svg-dim" x="660" y="270">1,500</text>
+</svg>
+<figcaption>At the BEP, TR = TC. The vertical gap between TR and TC at forecast output is profit; the horizontal gap from BEP to forecast output is the margin of safety.</figcaption>
+</figure>
+<h3>Assumptions</h3>
+<ul>
+<li>Selling price constant; variable cost per unit constant; fixed costs constant; single product or constant mix; all output sold; no stock changes.</li>
+</ul>
+<h3>Benefits and limitations</h3>
+<ul>
+<li><strong>Benefits:</strong> simple, visual, shows risk (MOS), supports pricing/output decisions, target profit.</li>
+<li><strong>Limitations:</strong> assumptions rarely hold; ignores cash flow, multi-product complexity, stepped fixed costs, discounts, competition; static.</li>
+</ul>
+<p class="src">Sources: Oxford IB BM 2022, 5.5; shared BEP notes/question bank; SL Paper 2 specimen Q2-style chart; school practice paper Q2(b).</p>
+</div>
+</details>
+</section>
+<!-- TOOLKIT -->
+<section class="block" id="tools">
+<h2>SL toolkit — use, don't just name</h2>
+<p class="lead">Gantt charts and force-field analysis are HL only. The SL tools below are the ones to apply in answers.</p>
+<details class="topic" data-keywords="SWOT strengths weaknesses opportunities threats internal external" data-title="SWOT analysis" data-unit="Toolkit" id="tool-swot">
+<summary><span class="tog"></span><span class="num">T1</span><span class="name">SWOT</span><span class="tag">tool</span></summary>
+<div class="body">
+<p><strong>SWOT</strong> = internal <strong>strengths</strong> and <strong>weaknesses</strong>; external <strong>opportunities</strong> and <strong>threats</strong>.</p>
+<ul>
+<li>Strengths/weaknesses are inside the business (brand, cash, skills, costs).</li>
+<li>Opportunities/threats are outside (market growth, regulation, competition, technology).</li>
+</ul>
+<p>Use it to organise a situation analysis, then <strong>prioritise</strong> the most material factors and link them to a decision. SWOT itself is not an evaluation; the judgment comes from weighing the factors.</p>
+<p class="src">Source: Oxford IB BM 2022, 1.1/1.2; IB toolkit.</p>
+</div>
+</details>
+<details class="topic" data-keywords="STEEPLE social technological economic environmental political legal ethical external environment" data-title="STEEPLE analysis" data-unit="Toolkit" id="tool-steeple">
+<summary><span class="tog"></span><span class="num">T2</span><span class="name">STEEPLE</span><span class="tag">tool</span></summary>
+<div class="body">
+<p><strong>STEEPLE</strong> = <strong>S</strong>ocial, <strong>T</strong>echnological, <strong>E</strong>conomic, <strong>E</strong>nvironmental, <strong>P</strong>olitical, <strong>L</strong>egal, <strong>E</strong>thical factors in the external environment.</p>
+<ul>
+<li>Use to identify opportunities/threats and to explain why a decision may be constrained.</li>
+<li>Don't list all seven; select the 2–3 most relevant and explain the impact.</li>
+<li>Example: stricter environmental regulation (legal/environmental) raises costs but rewards sustainable packaging.</li>
+</ul>
+<p class="src">Source: Oxford IB BM 2022; IB toolkit.</p>
+</div>
+</details>
+<details class="topic" data-keywords="Ansoff matrix market penetration product development market development diversification risk growth" data-title="Ansoff matrix" data-unit="Toolkit" id="tool-ansoff">
+<summary><span class="tog"></span><span class="num">T3</span><span class="name">Ansoff matrix</span><span class="tag">tool</span></summary>
+<div class="body">
+<p>See the diagram in <a href="#topic-1-5">1.5</a>. The four strategies:</p>
+<ul>
+<li><strong>Market penetration:</strong> existing product, existing market — promotion, price, loyalty; lowest risk.</li>
+<li><strong>Product development:</strong> new product, existing market — innovation; medium risk.</li>
+<li><strong>Market development:</strong> existing product, new market — new region/segment; medium risk.</li>
+<li><strong>Diversification:</strong> new product, new market — highest risk; related diversification is safer than unrelated.</li>
+</ul>
+<p>In an answer, name the quadrant and explain why it fits the case evidence, plus one risk.</p>
+<p class="src">Source: Oxford IB BM 2022, 1.5; IB toolkit.</p>
+</div>
+</details>
+<details class="topic" data-keywords="decision tree expected value net gain probability option choice EV" data-title="Decision tree" data-unit="Toolkit" id="tool-decision">
+<summary><span class="tog"></span><span class="num">T4</span><span class="name">Decision tree</span><span class="tag">tool</span></summary>
+<div class="body">
+<p>A decision tree compares options with uncertain outcomes. Each branch has a probability and a financial outcome.</p>
+<p><strong>Expected value (EV)</strong> = Σ (probability × outcome). <strong>Net gain</strong> = EV − initial investment. Choose the option with the higher net gain, but also consider risk, control and qualitative factors.</p>
+<figure class="diagram">
+<svg aria-label="Decision tree with two options and probability outcomes" role="img" viewbox="0 0 760 280">
+<title>Decision tree</title>
+<rect class="svg-box" height="50" width="90" x="20" y="110"></rect>
+<text class="svg-text" x="35" y="140">DECIDE</text>
+<line class="svg-line" x1="110" x2="260" y1="135" y2="75"></line>
+<line class="svg-line" x1="110" x2="260" y1="135" y2="195"></line>
+<circle cx="260" cy="75" fill="var(--panel)" r="6" stroke="var(--ink)"></circle>
+<circle cx="260" cy="195" fill="var(--panel)" r="6" stroke="var(--ink)"></circle>
+<text class="svg-dim" x="150" y="90">option A</text>
+<text class="svg-dim" x="150" y="185">option B</text>
+<line class="svg-line" x1="260" x2="520" y1="75" y2="40"></line>
+<line class="svg-line" x1="260" x2="520" y1="75" y2="110"></line>
+<line class="svg-line" x1="260" x2="520" y1="195" y2="160"></line>
+<line class="svg-line" x1="260" x2="520" y1="195" y2="230"></line>
+<text class="svg-dim" x="330" y="52">p = 0.6 → +₹8m</text>
+<text class="svg-dim" x="330" y="94">p = 0.4 → +₹2m</text>
+<text class="svg-dim" x="330" y="172">p = 0.7 → +₹5m</text>
+<text class="svg-dim" x="330" y="222">p = 0.3 → +₹1m</text>
+<text class="svg-text" x="620" y="58">EV A = 5.6</text>
+<text class="svg-text" x="620" y="178">EV B = 3.8</text>
+<text class="svg-green" x="250" y="265">A EV 5.6 · B EV 3.8 — higher EV, but check risk and net gain</text>
+</svg>
+<figcaption>EV is a weighted average, not a guarantee. Compare net gain after investment and consider risk.</figcaption>
+</figure>
+<p class="src">Source: Oxford IB BM 2022, toolkit; shared decision-tree question bank.</p>
+</div>
+</details>
+<details class="topic" data-keywords="business plan purpose sections market operations finance risks audience" data-title="Business plan" data-unit="Toolkit" id="tool-plan">
+<summary><span class="tog"></span><span class="num">T5</span><span class="name">Business plan</span><span class="tag">tool</span></summary>
+<div class="body">
+<p>A business plan sets out the idea, market, operations, finance and risks. It is used to test viability, raise finance and guide the start-up.</p>
+<ul>
+<li><strong>Purpose:</strong> clarify strategy, secure funding, communicate with stakeholders.</li>
+<li><strong>Typical sections:</strong> executive summary; business description; market research; marketing plan; operations; management; financial forecasts; risk assessment.</li>
+<li><strong>Limitations:</strong> forecasts are uncertain; plans date quickly; writing a plan does not guarantee execution.</li>
+</ul>
+<p class="src">Source: Oxford IB BM 2022, 1.1; shared business plan resources.</p>
+</div>
+</details>
+</section>
+<!-- FORMULA SHEET -->
+<section class="block" id="formulae">
+<h2>Formula sheet — SL only</h2>
+<div class="tablewrap">
+<table>
+<tr><th>Area</th><th>Formula</th></tr>
+<tr><td>Revenue</td><td>Price × quantity sold</td></tr>
+<tr><td>Total cost</td><td>Fixed cost + variable cost</td></tr>
+<tr><td>Average cost</td><td>Total cost ÷ output</td></tr>
+<tr><td>Contribution per unit</td><td>Price − variable cost per unit</td></tr>
+<tr><td>Break-even output</td><td>Fixed costs ÷ contribution per unit</td></tr>
+<tr><td>Break-even revenue</td><td>Break-even output × price</td></tr>
+<tr><td>Margin of safety</td><td>Actual output − break-even output</td></tr>
+<tr><td>Target profit output</td><td>(Fixed costs + target profit) ÷ contribution per unit</td></tr>
+<tr><td>Gross profit</td><td>Revenue − cost of goods sold</td></tr>
+<tr><td>Operating profit</td><td>Gross profit − expenses</td></tr>
+<tr><td>Net profit</td><td>Profit before tax − tax</td></tr>
+<tr><td>Gross profit margin</td><td>(Gross profit ÷ revenue) × 100</td></tr>
+<tr><td>Profit margin</td><td>(Profit before interest and tax ÷ revenue) × 100</td></tr>
+<tr><td>ROCE</td><td>(Profit before interest and tax ÷ capital employed) × 100</td></tr>
+<tr><td>Current ratio</td><td>Current assets ÷ current liabilities</td></tr>
+<tr><td>Quick ratio</td><td>(Current assets − inventory) ÷ current liabilities</td></tr>
+<tr><td>Working capital</td><td>Current assets − current liabilities</td></tr>
+<tr><td>Expected value</td><td>Σ (probability × outcome)</td></tr>
+</table>
+</div>
+<p class="src">Sources: Oxford IB BM 2022 formulae; IB BM formula booklet; shared BEP/ratio notes. Check the clean formula sheet provided in the exam.</p>
+</section>
+<section class="block" id="sources">
+<h2>Sources &amp; how this was built</h2>
+<ul>
+<li><strong>Indus LMS shared resources:</strong> <em>Unit 1 – Intro to BM – Simplified Notes</em>; <em>1.1 and 1.2 Drill questions</em>; BEP mini-worksheets and question bank; final accounts/ratio question bank.</li>
+<li><strong>Guides:</strong> <em>Oxford IB Business Management 2022</em> (Units 1 and 3, toolkit, exam guidance); <em>IB Business Management guide</em> (first assessment 2024), assessment objectives and command terms; school <em>HYE Syllabus Focus 2026–27</em>.</li>
+<li><strong>Exam papers:</strong> OneDrive <em>Gr 11 HYE 2026</em> → <em>SL Paper 2-QP.pdf</em> and <em>SL Paper 2-MS.pdf</em> (specimen format); the teacher's HL-style practice paper (<em>BM_P2.pdf</em>) and revision worksheet for question style. The HL paper's HL-only questions were not used for scope.</li>
+<li><strong>School answer guide:</strong> <em>IB_BM_Syllabus_and_Exam_Answer_Guide.md</em> — SADEC, SLAP and ATE 10-mark frameworks, calculation protocol and markband decoder.</li>
+<li><strong>Mails:</strong> the department's HYE pattern mail (27 Nov 2026, forwarded 3 Dec); the teacher's weekly updates (20 and 27 Nov 2026); practice-paper and marking-scheme mails.</li>
+</ul>
+<div class="warn">
+<span class="label">Scope warning</span>
+<p>If your teacher confirms that a topic outside this file is examinable — especially HL-taught content — add it manually. The school focus sheet and the SL paper pattern are the authority for this HYE.</p>
+</div>
+</section>
+
+</main>
+  </div>
+</section>
+
+<section class="view" id="v-formulas" aria-labelledby="t-formulas">
+  <h2 style="margin-bottom:10px">Formula booklet</h2>
+  <div class="blinks" id="fblinks"></div>
+  <div class="fsheet"><h2 style="margin-bottom:4px">Typed sheet</h2><p class="soft" style="margin:0 0 6px">The formulas that matter for DP1, typeset. Check them against the booklet.</p><div class="notes" id="fsheet"><section class="block"><h2>Ratios</h2><div class="tablewrap"><table>
+<tr><th>Ratio</th><th>Formula</th><th>Level</th></tr>
+<tr><td>Gross profit margin</td><td>\(\dfrac{\text{gross profit}}{\text{sales revenue}}\times100\)</td><td>SL/HL</td></tr>
+<tr><td>Profit margin</td><td>\(\dfrac{\text{profit before interest and tax}}{\text{sales revenue}}\times100\)</td><td>SL/HL</td></tr>
+<tr><td>ROCE</td><td>\(\dfrac{\text{profit before interest and tax}}{\text{capital employed}}\times100\), capital employed \(=\) non-current liabilities \(+\) equity</td><td>SL/HL</td></tr>
+<tr><td>Current ratio</td><td>\(\dfrac{\text{current assets}}{\text{current liabilities}}\)</td><td>SL/HL</td></tr>
+<tr><td>Acid test (quick) ratio</td><td>\(\dfrac{\text{current assets} - \text{stock}}{\text{current liabilities}}\)</td><td>SL/HL</td></tr>
+<tr><td>Stock turnover</td><td>\(\dfrac{\text{cost of sales}}{\text{average stock}}\) times, or \(\dfrac{\text{average stock}}{\text{cost of sales}}\times365\) days</td><td>HL</td></tr>
+<tr><td>Debtor days</td><td>\(\dfrac{\text{debtors}}{\text{total sales revenue}}\times365\)</td><td>HL</td></tr>
+<tr><td>Creditor days</td><td>\(\dfrac{\text{creditors}}{\text{cost of sales}}\times365\)</td><td>HL</td></tr>
+<tr><td>Gearing</td><td>\(\dfrac{\text{non-current liabilities}}{\text{capital employed}}\times100\)</td><td>HL</td></tr>
+</table></div></section>
+<section class="block"><h2>Break-even (5.5)</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th></tr>
+<tr><td>Contribution per unit</td><td>\(\text{price} - \text{average variable cost}\)</td></tr>
+<tr><td>Total contribution</td><td>\(\text{contribution per unit}\times\text{units sold}\)</td></tr>
+<tr><td>Break-even quantity</td><td>\(\dfrac{\text{fixed costs}}{\text{contribution per unit}}\)</td></tr>
+<tr><td>Profit</td><td>\(\text{total contribution} - \text{fixed costs}\)</td></tr>
+<tr><td>Margin of safety</td><td>\(\text{actual output} - \text{break-even quantity}\)</td></tr>
+<tr><td>Target profit output</td><td>\(\dfrac{\text{fixed costs} + \text{target profit}}{\text{contribution per unit}}\)</td></tr>
+<tr><td>Target profit price</td><td>\(\dfrac{\text{fixed costs} + \text{target profit}}{\text{output}} + \text{AVC}\)</td></tr>
+</table></div></section>
+<section class="block"><h2>Statement of profit or loss layout</h2><div class="tablewrap"><table>
+<tr><th>Line</th><th>Working</th></tr>
+<tr><td>Sales revenue</td><td></td></tr><tr><td>Cost of sales</td><td>(subtract)</td></tr><tr><td><b>Gross profit</b></td><td>revenue − cost of sales</td></tr>
+<tr><td>Expenses</td><td>(subtract)</td></tr><tr><td><b>Profit before interest and tax</b></td><td>gross profit − expenses</td></tr>
+<tr><td>Interest</td><td>(subtract)</td></tr><tr><td><b>Profit before tax</b></td><td></td></tr><tr><td>Tax</td><td>(subtract)</td></tr>
+<tr><td><b>Profit for period</b></td><td></td></tr><tr><td>Dividends</td><td>(subtract)</td></tr><tr><td><b>Retained profit</b></td><td></td></tr>
+</table></div><p class="src">From the IB Business Management guide (first assessment 2024), appendices: formulae and presentation of financial statements.</p></section>
+</div></div>
+</section>
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "bm", "units": [{"name": "Unit 01 //Introduction to Business Management", "topics": [{"num": "1.1", "name": "What is a business?", "tag": "", "items": [["1.1.1", "Nature of business — inputs, process and outputs; business functions and departments"], ["1.1.2", "Business sectors"], ["1.1.3", "Reasons for starting up a business"], ["1.1.4", "Steps in the process of starting up a business"], ["1.1.5", "Problems and challenges a new business may face"]]}, {"num": "1.2", "name": "Types of business entities", "tag": "", "items": [["1.2.1", "Private sector vs public sector"], ["1.2.2", "Sole traders, partnerships, privately held and publicly held companies"], ["1.2.3", "Cooperatives and NGOs"]]}, {"num": "1.3", "name": "Business objectives", "tag": "", "items": [["1.3.1", "Vision and mission statements"], ["1.3.2", "Common objectives — growth, profit, protecting shareholder value, ethical objectives"], ["1.3.3", "Strategic vs tactical objectives"], ["1.3.4", "Corporate social responsibility"]]}, {"num": "1.4", "name": "Stakeholders", "tag": "", "items": [["1.4.1", "Internal and external stakeholders"], ["1.4.2", "Conflict between stakeholders"]]}, {"num": "1.5", "name": "Growth and evolution", "tag": "", "items": [["1.5.1", "Internal and external economies and diseconomies of scale"], ["1.5.2", "Difference between internal and external growth"], ["1.5.3", "Reasons for businesses to grow"], ["1.5.4", "Reasons for businesses to stay small"], ["1.5.5", "External growth methods — mergers, acquisitions, takeovers, joint ventures, strategic alliances, franchising"]]}, {"num": "1.6", "name": "Multinational companies", "tag": "", "items": [["1.6.1", "Impact of MNCs on host countries"]]}]}, {"name": "Unit 03 //Finance and Accounts", "topics": [{"num": "3.1", "name": "Introduction to finance", "tag": "", "items": [["3.1.1", "Capital expenditure"], ["3.1.2", "Revenue expenditure"]]}, {"num": "3.2", "name": "Sources of finance", "tag": "AO3", "items": [["3.2.1", "Internal sources — personal funds, retained profit, sale of unused assets"], ["3.2.2", "External sources — share capital, loan capital, overdrafts, trade credit, crowdfunding, business angels, leasing, microfinance"], ["3.2.3", "Appropriateness of short-term vs long-term finance for a given situation"]]}, {"num": "3.3", "name": "Costs and revenues", "tag": "", "items": [["3.3.1", "Types of costs — fixed, variable, direct and indirect"], ["3.3.2", "Revenue and revenue streams"]]}, {"num": "5.5", "name": "Break-even analysis", "tag": "", "items": [["5.5.1", "Meaning of break-even and its assumptions"], ["5.5.2", "Contribution — per unit and total"], ["5.5.3", "Margin of safety"], ["5.5.4", "Calculation of the break-even point"], ["5.5.5", "Break-even graph"], ["5.5.6", "Target profit output, target profit and target price"], ["5.5.7", "Benefits and limitations of break-even as a decision-making tool"]]}, {"num": "3.4", "name": "Final accounts", "tag": "AO2 · AO4", "items": [["3.4.1", "Purpose of final accounts to different stakeholders"], ["3.4.2", "The profit and loss statement"], ["3.4.3", "The balance sheet"], ["3.4.4", "Types of intangible assets"]]}, {"num": "3.5", "name": "Profitability and liquidity ratios", "tag": "", "items": [["3.5.1", "Purpose of ratio analysis"], ["3.5.2", "Profitability ratios — gross profit margin, profit margin, ROCE"], ["3.5.3", "Liquidity ratios — current ratio, quick ratio"], ["3.5.4", "Strategies to improve these ratios"], ["3.5.5", "Uses and limitations of ratio analysis"]]}]}, {"name": "Toolkit //Frameworks", "topics": [{"num": "★", "name": "Frameworks", "tag": "", "items": [["tool.swot", "SWOT — internal strengths/weaknesses, external opportunities/threats"], ["tool.steeple", "STEEPLE — social, technological, economic, environmental, political, legal, ethical"], ["tool.business-plan", "Business plan — purpose, sections, audience"], ["tool.decision-tree", "Decision tree — probabilities, expected value, net gain, limitations"], ["tool.ansoff", "Ansoff matrix — penetration, product development, market development, diversification"]]}]}], "papers": {"hl": [{"sess": "May 2026", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_3_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_3_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_3_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_3_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_3_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_3_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-HL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-HL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-HL-TZ3-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-HL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-HL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-HL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-HL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-HL-TZ3-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_3__HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-HL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-HL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-HL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-HL-TZ2-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_3__HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/11/M24-Business-Management-HL-P1-TZ1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/11/M24-Business-Management-HL-P1-TZ1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2024/11/M24-Business-Management-HL-P1-TZ2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2024/11/M24-Business-Management-HL-P1-TZ2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_HL_markscheme.pdf"}], "sl": [{"sess": "May 2026", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-SL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Business-Management-SL-TZ3-P1-MS.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-SL-TZ3-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Business-Management-SL-TZ3-P1-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Business_management_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_SL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Business-Management-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Business-Management-SL-TZ1-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Business-Management-SL-TZ1-P1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ1_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Business-Management-SL-TZ2-P1-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Business-Management-SL-TZ2-P1-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Business_management_paper_2__TZ2_SL_markscheme.pdf"}]}, "notes": {"1.1": "topic-1-1", "1.2": "topic-1-2", "1.3": "topic-1-3", "1.4": "topic-1-4", "1.5": "topic-1-5", "1.6": "topic-1-6", "3.1": "topic-3-1", "3.2": "topic-3-2", "3.3": "topic-3-3", "5.5": "topic-5-5", "3.4": "topic-3-4", "3.5": "topic-3-5", "★": "tool-swot"}, "tips": {"3.1": ["Repairs are revenue expenditure; improvements and renovations are capital expenditure."], "3.2": ["Internal finance avoids debt but can limit how fast the business grows."], "3.4": ["Link each stakeholder to the specific financial information they care about."]}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 3 - Individuals and Societies/Business Management/index.html"}, {"l": "Subject reports (examiner feedback)", "u": "https://repo.pirateib.sh/IB SUBJECT REPORTS/Group 3 - Individuals and Societies/Business Management/index.html"}], "links": []}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>Economics · help-ib</title>
+<meta name="description" content="Economics for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band econ" style="--c:var(--econ)">
+  <div class="wrap row">
+    <div>
+      <h1>Economics<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Paper 2 (25 marks structured + 15-mark essay) and, at HL, Paper 3 (30 marks). Units 1 and 2.1–2.5.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  <a href="#formulas" id="t-formulas" role="tab">Formulas</a>
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<main class="wrap">
+
+<nav aria-label="Index" class="index" id="index">
+<h2>Index</h2>
+<div class="indexgrid">
+<div class="indexgroup">
+<h3>Exam playbook</h3>
+<a href="#exam-format">Exam format &amp; scope</a>
+<a href="#assessment">Assessment objectives &amp; command terms</a>
+<a href="#answer-frames">Answer frames: 2 / 4 / 10 / 15 / Paper 3</a>
+<a href="#common-errors">Common mark leaks</a>
+</div>
+<div class="indexgroup">
+<h3>Unit 1 — Introduction</h3>
+<a href="#topic-1-1">1.1 Understanding the nature of economics</a>
+<a href="#topic-1-2">1.2 The three basic economic questions</a>
+<a href="#topic-1-3">1.3 Understanding the world by use of models</a>
+<a href="#topic-1-4">1.4 The method of economics</a>
+<a href="#topic-1-5">1.5 A brief history of economic thought</a>
+</div>
+<div class="indexgroup">
+<h3>Focus 2.1 — Competitive markets</h3>
+<a href="#topic-2-1-1">2.1.1 Introduction to competitive markets</a>
+<a href="#topic-2-1-2">2.1.2 Demand</a>
+<a href="#topic-2-1-3">2.1.3 Supply</a>
+<a href="#topic-2-1-4">2.1.4 Competitive market equilibrium</a>
+<a href="#topic-2-1-5">2.1.5 The price mechanism &amp; market efficiency</a>
+<a href="#topic-2-1-6">2.1.6 Critique of maximising behaviour (HL)</a>
+</div>
+<div class="indexgroup">
+<h3>Focus 2.2 — Elasticities</h3>
+<a href="#topic-2-2-1">2.2.1 Price elasticity of demand (PED)</a>
+<a href="#topic-2-2-2">2.2.2 Income elasticity of demand (YED)</a>
+<a href="#topic-2-2-3">2.2.3 Price elasticity of supply (PES)</a>
+</div>
+<div class="indexgroup">
+<h3>Focus 2.3 — Government intervention</h3>
+<a href="#topic-2-3-1">2.3.1 Government intervention in markets</a>
+<a href="#topic-2-3-2">2.3.2 Price controls</a>
+<a href="#topic-2-3-3">2.3.3 Indirect taxes</a>
+<a href="#topic-2-3-4">2.3.4 Subsidies</a>
+</div>
+<div class="indexgroup">
+<h3>Focus 2.4 — Market failure I</h3>
+<a href="#topic-2-4-1">2.4.1 The meaning of common pool resources</a>
+<a href="#topic-2-4-2">2.4.2 Market failure &amp; externalities</a>
+<a href="#topic-2-4-3">2.4.3 Negative production externalities</a>
+<a href="#topic-2-4-4">2.4.4 Negative consumption externalities</a>
+</div>
+<div class="indexgroup">
+<h3>Focus 2.5 — Market failure II</h3>
+<a href="#topic-2-5-1">2.5.1 Positive production externalities</a>
+<a href="#topic-2-5-2">2.5.2 Positive consumption externalities</a>
+<a href="#topic-2-5-3">2.5.3 Market failure &amp; public goods</a>
+<a href="#topic-2-5-4">2.5.4 Asymmetric information (HL)</a>
+<a href="#topic-2-5-5">2.5.5 Equity in income &amp; wealth (HL)</a>
+</div>
+<div class="indexgroup">
+<h3>Toolkit &amp; revision</h3>
+<a href="#formulae">Formula / calculation sheet</a>
+<a href="#diagrams">Diagram bank</a>
+<a href="#sources">Sources</a>
+</div>
+</div>
+</nav>
+<section class="block" id="exam-format">
+<h2>Exam format &amp; scope</h2>
+<p class="lead">Confirmed by the school HYE focus sheet and timetable (11 Dec 2026). The shared practice papers show the question patterns to expect.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Component</th><th>This HYE</th></tr>
+<tr><td>Slot</td><td>Fri 11 Dec 2026 · 08:30–10:25 · 1 hr 55 total</td></tr>
+<tr><td>Paper 2 (data response)</td><td>1 hour · structured parts (25 marks: a, b, c, d) + one 15-mark essay (e) = 40 marks. Pattern per the shared US-healthcare Paper 2 QP: define [2], explain-with-diagram [4] parts, then a 15-mark evaluation.</td></tr>
+<tr><td>Paper 3 (HL policy paper)</td><td>55 minutes · one question · 30 marks. Pattern per the shared May 2022 HL specimen: short structured parts — calculations, definitions, diagram sketches — then a 10-mark policy recommendation. Calculator allowed; answers exact or to 2 decimal places; show all working.</td></tr>
+<tr><td>What is NOT in this HYE</td><td>Paper 1; macroeconomics (Unit 3); the global economy (Unit 4); market power (guide 2.11 — monopoly, oligopoly, perfect competition, HL profit-maximisation).</td></tr>
+</table>
+</div>
+<h3>What is actually examinable</h3>
+<div class="twocol">
+<div>
+<p><strong>In scope — Unit 1</strong></p>
+<ul>
+<li>1.1 Nature of economics · 1.2 Three basic questions · 1.3 Models (incl. PPC, circular flow) · 1.4 Method · 1.5 History of economic thought</li>
+</ul>
+<p><strong>In scope — Unit 2 (focus topics)</strong></p>
+<ul>
+<li>2.1 Competitive markets: demand, supply, equilibrium, price mechanism + <strong>(HL)</strong> critique of maximising behaviour</li>
+<li>2.2 Elasticities: PED, YED, PES</li>
+<li>2.3 Government intervention: price controls, indirect taxes, subsidies</li>
+<li>2.4 Market failure I: common pool resources, negative production/consumption externalities</li>
+<li>2.5 Market failure II: positive externalities, public goods, <strong>(HL)</strong> asymmetric information, <strong>(HL)</strong> equity in income and wealth</li>
+</ul>
+</div>
+<div>
+<p><strong>Calculations in scope</strong></p>
+<ul>
+<li>PED, and change in price / quantity demanded / total revenue from data</li>
+<li>YED, change in income / quantity demanded from data</li>
+<li>PES, change in price / quantity supplied from data</li>
+<li><strong>(HL)</strong> consumer surplus and producer surplus from a diagram</li>
+<li><strong>(HL)</strong> effects of price ceilings/floors, indirect taxes and subsidies on markets and stakeholders</li>
+<li><strong>(HL)</strong> welfare loss from a diagram</li>
+</ul>
+</div>
+</div>
+<div class="warn">
+<span class="label">Specimen ≠ HYE scope</span>
+<p>The shared May 2022 Paper 3 specimen also tests macro/development content (unemployment, trade, HDI, AD/AS). Those topics are <strong>not in your HYE scope</strong>. Use the specimen for format, tariffs and the policy-question style only. Same for the workbook: its later chapters (trade protection, monopoly) are out of scope.</p>
+</div>
+<div class="callout">
+<span class="label">Timing</span>
+<p>Paper 2: 60 min ÷ 40 marks ≈ <strong>1.5 min per mark</strong> — about 33 min on the structured parts, 22 min on the 15-mark essay, 5 min to read and check. Paper 3: 55 min ÷ 30 marks ≈ <strong>1.8 min per mark</strong> — about 30 min on parts (a), 18 min on the 10-mark recommendation, and a final check of units and 2-dp answers.</p>
+</div>
+<div class="exam">
+<span class="label">Paper personality</span>
+<p>Both papers reward the same three habits: <strong>fully labelled diagrams</strong>, <strong>visible working with units</strong>, and <strong>application to the text's own numbers</strong> (Paper 2) or to the policy's stakeholders (Paper 3). Definitions are the cheapest marks on the paper — learn them word-perfect.</p>
+</div>
+<p class="src">Sources: Grade 11 HYE Syllabus Focus (Final) 2026–27; HYE timetable (11 Dec 2026, Economics HL P2+P3, 08:30–10:25); shared Paper 2 QP (US healthcare); shared Economics Paper 3 HL specimen (May 2022).</p>
+</section>
+<details class="fold" id="assessment">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Assessment objectives — what the examiner is actually rewarding</span></summary>
+<div class="body">
+<div class="aogrid">
+<div class="aocard"><b>AO1 — Knowledge &amp; understanding</b><span>Define, describe, list, outline, state. Accurate terms, definitions, content.</span></div>
+<div class="aocard"><b>AO2 — Application &amp; analysis</b><span>Analyse, apply, comment, distinguish, explain, suggest. Use theory on the text's data; interpret diagrams.</span></div>
+<div class="aocard"><b>AO3 — Synthesis &amp; evaluation</b><span>Compare, discuss, evaluate, examine, justify, recommend, to what extent. Weigh both sides; make policy judgements.</span></div>
+<div class="aocard"><b>AO4 — Use of skills</b><span>Calculate, construct, derive, determine, draw, identify, label, measure, plot, show, sketch, solve. Diagrams, calculations, working.</span></div>
+</div>
+<p>Both HYE papers test all four AOs. The structured parts are mostly AO1/AO2/AO4; the 15-mark essay and the Paper 3 recommendation are where AO3 separates the bands.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Command term</th><th>AO</th><th>What to do</th><th>Sentence frame</th></tr>
+<tr><td>Define</td><td>AO1</td><td>Precise meaning, textbook wording.</td><td>“X is …” — one sentence.</td></tr>
+<tr><td>State / list / outline</td><td>AO1</td><td>Brief points; no development unless asked.</td><td>“Two reasons are … and …”</td></tr>
+<tr><td>Describe</td><td>AO1</td><td>Detailed account of features or a process.</td><td>“The PPC shows …”</td></tr>
+<tr><td>Explain</td><td>AO2</td><td>Reasons or cause → effect, linked to the text.</td><td>“Because … as a result … so …”</td></tr>
+<tr><td>Distinguish</td><td>AO2</td><td>Both terms defined, difference made explicit.</td><td>“X is …, whereas Y is …”</td></tr>
+<tr><td>Comment</td><td>AO2</td><td>Judgement on a value or result.</td><td>“The value is 0.3, which means …”</td></tr>
+<tr><td>Analyse</td><td>AO2</td><td>Break into parts; show how they connect.</td><td>“This affects … because … leading to …”</td></tr>
+<tr><td>Draft: discuss / evaluate</td><td>AO3</td><td>Both sides + supported conclusion.</td><td>“On one hand … on the other … overall …”</td></tr>
+<tr><td>Justify / recommend</td><td>AO3</td><td>Choose using criteria and evidence (Paper 3).</td><td>“Policy X is preferable because …; the trade-off is …”</td></tr>
+<tr><td>To what extent</td><td>AO3</td><td>Judge how far a statement holds; qualify it.</td><td>“Only to the extent that …; however …”</td></tr>
+<tr><td>Calculate / derive</td><td>AO4</td><td>Formula → substitution → answer + units; 2 dp where needed.</td><td>“PED = −6% ÷ +20% = −0.30”</td></tr>
+<tr><td>Draw / sketch / construct</td><td>AO4</td><td>Labelled axes, labelled curves, letters for points.</td><td>Title, P and Q axes, curve names, Pe/Qe.</td></tr>
+<tr><td>Show (that)</td><td>AO4</td><td>Work to a given result, step by step.</td><td>“Setting Qd = Qs: … therefore P = 8, Q = 600.”</td></tr>
+</table>
+</div>
+<p class="src">Sources: IB Economics guide (first assessment 2024), assessment objectives and command-term tables; school sample-answer marking notes.</p>
+</div>
+</details>
+<details class="fold" id="answer-frames">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Answer frames — how to structure each question type</span></summary>
+<div class="body">
+<h3>[2]-mark define (Paper 2 a(i) style)</h3>
+<ul>
+<li>One precise, textbook-accurate sentence. No diagram, no example needed.</li>
+<li>Model: “A merit good is a good that is considered socially desirable and is under-consumed in a free market, because individuals may be unaware of the full private and external benefits of consuming it.”</li>
+</ul>
+<h3>[4]-mark explain with a diagram (Paper 2 a(ii)/b(ii)/c(ii) style)</h3>
+<p>Three-beat frame: <strong>define → draw → chain</strong>.</p>
+<ol>
+<li>One-sentence definition if the term has not been defined in an earlier part.</li>
+<li>Fully labelled diagram (title, axes, curves, letters).</li>
+<li>Cause-and-effect chain that refers to the diagram's letters and to the text: “the subsidy lowers costs, so S shifts right from S1 to S2; price falls from P* to Pc; because of the law of demand quantity rises from Q* to Qsb — as in the text, surgical procedures become more affordable…”</li>
+</ol>
+<h3>[10]-mark explain / analyse (school sample-answer rubric: T[2] + D[2] + EX[6])</h3>
+<p>The school's marked sample splits 10 marks as: <strong>terminology [2]</strong>, <strong>diagrams [2]</strong>, <strong>explanation [6]</strong>.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Component</th><th>Marks</th><th>What the marker wants</th></tr>
+<tr><td>Terminology</td><td>2</td><td>Key terms used correctly (e.g. “quantity supplied” vs “supply”).</td></tr>
+<tr><td>Diagrams</td><td>2</td><td>Correctly labelled, showing the exact distinction asked (movement vs shift).</td></tr>
+<tr><td>Explanation</td><td>6</td><td>Two developed chains: point → because (profit/cost mechanism) → resource reallocation → market outcome.</td></tr>
+</table>
+</div>
+<div class="exam">
+<span class="label">Worked example from the school's marked sample</span>
+<p>“Explain one reason for increased quantity supplied and one reason for an increase in supply [10]”: define both terms (T); draw movement-along and shift diagrams (D); explain that a price rise makes each unit more profitable so firms reallocate resources (EX), and that a non-price determinant — e.g. lower costs of production, lower indirect taxes, higher subsidies, better technology, more firms — raises profitability at every price (EX).</p>
+</div>
+<h3>[15]-mark Paper 2 essay — DEEDE</h3>
+<p>The school's exam tip: <strong>Remember DEEDE — define, explain, example, diagram, evaluate.</strong> The marked sample splits 15 marks as:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Component</th><th>Marks</th><th>What it looks like</th></tr>
+<tr><td>Terminology</td><td>2</td><td>Define the key terms exactly (e.g. command-and-control regulation, demerit good).</td></tr>
+<tr><td>Diagrams</td><td>3</td><td>Fully labelled externality/market diagram, linked to the argument.</td></tr>
+<tr><td>Explanation</td><td>3</td><td>Theory chains: why the free market fails; how the policy moves Q toward Q*.</td></tr>
+<tr><td>Synthesis &amp; evaluation</td><td>4</td><td>Reasoned arguments for and against; short vs long run; stakeholders; a judgement that resolves the question.</td></tr>
+<tr><td>Real-world examples</td><td>3</td><td>Specific, developed examples woven through — not a list at the end.</td></tr>
+</table>
+</div>
+<ul>
+<li>Open with the definition(s) and the diagram in the first third of the answer.</li>
+<li>Weave real-world examples early: the school's samples used the UK's 2020 credit-card gambling ban, Australia's plain packaging and smoking rates falling from 20% to 12%, Saudi alcohol laws, and US agricultural subsidies (~$20bn a year).</li>
+<li>Evaluate with criteria: effectiveness (did Q move?), cost/enforcement, equity effects, political acceptability, short vs long run.</li>
+<li>Conclude with a judgement that answers the exact wording (“can only benefit”, “will always be beneficial”) — qualify it.</li>
+</ul>
+<h3>Paper 3 [10]-mark policy recommendation</h3>
+<p>“Recommend a policy which could be introduced by the government of X to …” — build the answer in six moves:</p>
+<ol>
+<li><strong>Problem:</strong> name the market failure / objective in one or two lines, using the data.</li>
+<li><strong>Policy:</strong> choose ONE policy and define it. (Choosing and defending one beats listing three.)</li>
+<li><strong>Theory + diagram:</strong> show how it moves the market (tax shifts S up; subsidy shifts S down; regulation shifts demand toward MSB). Use any data given (elasticities, tax rates, quantities).</li>
+<li><strong>Stakeholders:</strong> consumers, producers, government budget, workers, third parties — who gains, who loses.</li>
+<li><strong>Short vs long run + limitations:</strong> measurement problems, enforcement costs, PED/PES realities, opportunity cost.</li>
+<li><strong>Justified recommendation:</strong> why this policy beats the obvious alternative, on stated criteria.</li>
+</ol>
+<h3>Calculation protocol (both papers)</h3>
+<ol>
+<li>Write the formula. 2. Substitute the numbers. 3. Show the working. 4. Answer exact or to <strong>2 decimal places</strong>, with <strong>units</strong> — Paper 3 rules; they earn method marks even if you slip.</li>
+</ol>
+<h3>Before you hand in — final check</h3>
+<ul class="checklist">
+<li>Did I answer the command term, not just the topic?</li>
+<li>Does every diagram have a title, labelled axes, labelled curves and letters?</li>
+<li>Did I refer to the diagram's letters in the written explanation?</li>
+<li>Did I use the text's own numbers and names (Paper 2)?</li>
+<li>Are calculations shown with formula, substitution, units and 2 dp?</li>
+<li>In the essay: both sides, real-world examples, short vs long run, stakeholders, judgement?</li>
+<li>Did I stay inside the mark/time budget?</li>
+</ul>
+<p class="src">Sources: school sample-answer file (marked 10-mark and 15-mark rubrics, DEEDE tip); Paper 2 QP part tariffs; Paper 3 HL specimen instructions.</p>
+</div>
+</details>
+<details class="fold" id="common-errors">
+<summary><span aria-hidden="true" class="tog"></span><span class="name">Common mark leaks — and the fix</span></summary>
+<div class="body">
+<div class="tablewrap">
+<table>
+<tr><th>Leak</th><th>What it looks like</th><th>Fix</th></tr>
+<tr><td>Movement vs shift</td><td>“Price rose so supply increased.”</td><td>Own price → movement along; non-price determinant → shift of the curve. (The school's 10-marker sample exists because of this.)</td></tr>
+<tr><td>Wrong externality diagram</td><td>Drawing MSC above MPC for a consumption externality.</td><td>Ask: is the problem in production (supply side: MSC ≠ MPC) or consumption (demand side: MSB ≠ MPB)?</td></tr>
+<tr><td>Welfare triangle in the wrong place</td><td>Shading below MPB instead of between MSB and MSC for a positive consumption externality.</td><td>The potential welfare gain lies <em>below the MSB curve and above the MSC curve</em>, between Qm and Q*.</td></tr>
+<tr><td>Shortage as an area</td><td>Shading a big region as “the shortage”.</td><td>Shortage/surplus is a <strong>distance</strong> on the quantity axis at the controlled price — Qd − Qs.</td></tr>
+<tr><td>Subsidy shifts demand</td><td>Drawing D1 for a producer subsidy.</td><td>Per-unit producer subsidies shift <strong>supply</strong> down/right. (Income-type transfers shift demand — read the question.)</td></tr>
+<tr><td>Missing PED sign or value sense</td><td>“PED = 0.3 so demand is elastic.”</td><td>PED is negative; classify by absolute value. |PED| &lt; 1 inelastic, = 1 unitary, &gt; 1 elastic.</td></tr>
+<tr><td>Tax revenue without quantity</td><td>“Revenue = tax × price.”</td><td>Revenue = tax per unit × <strong>quantity traded after the tax</strong>: (Pc − Pp) × Qt.</td></tr>
+<tr><td>Generic essay, no real-world example</td><td>Textbook theory only.</td><td>The 15-marker's RWE marks need specific, developed examples from the start of the answer.</td></tr>
+<tr><td>Bare calculations</td><td>Answer only, no formula.</td><td>Formula → substitution → working → units; 2 dp. Method marks are cheap insurance.</td></tr>
+<tr><td>Ignoring the text</td><td>Any correct theory, none of the case's numbers.</td><td>Every Paper 2 explanation should quote a figure or name from the text (“PPE prices rose by up to 1300%…”).</td></tr>
+</table>
+</div>
+</div>
+</details>
+<!-- ================= UNIT 1 ================= -->
+<section class="block" id="unit-1">
+<h2>Unit 1 — Introduction to economics</h2>
+<p class="lead">The foundations: scarcity, choice, systems, models and where economic ideas came from. Short, definition-heavy — cheap marks in both papers.</p>
+<details class="topic" data-keywords="economics social science microeconomics macroeconomics scarcity choice factors of production land labour capital entrepreneurship opportunity cost free goods central concepts sustainability well-being" data-title="1.1 Understanding the nature of economics" data-unit="Unit 1" id="topic-1-1">
+<summary><span class="tog"></span><span class="num">1.1</span><span class="name">Understanding the nature of economics</span><span class="tag">AO1 · AO2</span></summary>
+<div class="body">
+<p><strong>Economics</strong> is a <strong>social science</strong>: it studies how people <strong>interact</strong> with each other and make <strong>choices</strong> to improve their <strong>economic well-being</strong>, using limited resources. As a social science it is based on logic and empirical data, and influenced by values and the natural environment.</p>
+<p>Its two levels (the coursebook's microscope/telescope idea):</p>
+<div class="tablewrap">
+<table>
+<tr><th>Level</th><th>Studies</th><th>Examples</th></tr>
+<tr><td><strong>Microeconomics</strong></td><td>Individual decision-making units — consumers (households) and firms — their choices, interactions in markets, and the prices that result.</td><td>The market for face masks; a sugar tax; milk subsidies.</td></tr>
+<tr><td><strong>Macroeconomics</strong></td><td>The economy as a whole, using aggregates (totals) — total income and output, total employment, the overall price level.</td><td>National unemployment; inflation; economic growth. <em>(Out of HYE scope — but know the distinction.)</em></td></tr>
+</table>
+</div>
+<h3>Nine central concepts</h3>
+<p><strong>Scarcity · choice · efficiency · equity · economic well-being · sustainability · change · interdependence · intervention.</strong> Every topic in this exam can be read through them (e.g. a carbon tax = <em>intervention</em> to restore <em>efficiency</em>; equity = who gains).</p>
+<h3>The economic problem</h3>
+<p><strong>Scarcity:</strong> human wants and needs are unlimited, while resources are limited. Scarcity does not mean “rare” — it means <em>not enough of the resource to satisfy all wants</em>. Because resources are scarce, individuals, firms and governments must choose, and every choice has an opportunity cost. Scarcity also links to <strong>sustainability</strong>: endless growth built on finite resources cannot continue indefinitely.</p>
+<h3>Factors of production</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Factor</th><th>Meaning</th><th>Reward</th></tr>
+<tr><td>Land</td><td>All natural resources (soil, minerals, water, forests)</td><td>Rent</td></tr>
+<tr><td>Labour</td><td>Human physical and mental effort</td><td>Wages</td></tr>
+<tr><td>Capital</td><td>Man-made resources used to produce (machines, buildings)</td><td>Interest</td></tr>
+<tr><td>Entrepreneurship</td><td>Organises the other factors, takes risk</td><td>Profit</td></tr>
+</table>
+</div>
+<h3>Opportunity cost and free goods</h3>
+<p><strong>Opportunity cost:</strong> the value of the <strong>next best alternative given up</strong> when a choice is made. Example: a government budget spent on education cannot be spent on healthcare. A <strong>free good</strong> is so abundant that it has no opportunity cost (e.g. air). Everything scarce has one.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Expect a [2]-mark define (scarcity, opportunity cost, factors of production) or a short “outline the basis of the study of economics”. One precise sentence each; the factor–reward pairs above are a favourite quick-check.</p>
+</div>
+<p class="src">Sources: IB Economics guide (first assessment 2024), Unit 1 key concepts and 1.1; Economics for the IB Diploma coursebook 1.1; LMS PPC material (scarcity, opportunity cost).</p>
+</div>
+</details>
+<details class="topic" data-keywords="three basic economic questions what how much produce how for whom resource allocation output income distribution economic systems free market planned mixed economy government intervention" data-title="1.2 The three basic economic questions" data-unit="Unit 1" id="topic-1-2">
+<summary><span class="tog"></span><span class="num">1.2</span><span class="name">The three basic economic questions</span><span class="tag">AO1 · AO2</span></summary>
+<div class="body">
+<p>Every economy — whatever its system — must answer the same three questions created by scarcity:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Question</th><th>What it decides</th><th>Key phrase</th></tr>
+<tr><td><strong>What and how much to produce?</strong></td><td>Which goods and services, and in what quantities — <strong>resource allocation</strong>.</td><td>More masks or more restaurants?</td></tr>
+<tr><td><strong>How to produce?</strong></td><td>The production method — which combination of the factors of production.</td><td>Labour-intensive or capital-intensive farming?</td></tr>
+<tr><td><strong>For whom to produce?</strong></td><td>How output and income are <strong>distributed</strong> — who actually gets the goods.</td><td>Market shares by ability to pay, or shares by need?</td></tr>
+</table>
+</div>
+<h3>Economic systems — who answers the questions</h3>
+<div class="tablewrap">
+<table>
+<tr><th>System</th><th>How the questions are answered</th><th>Strengths</th><th>Weaknesses</th></tr>
+<tr><td><strong>Free market economy</strong></td><td>Prices and profit motives; buyers and sellers in markets.</td><td>Efficient allocation through the price mechanism; consumer sovereignty; incentives to innovate.</td><td>No provision for those who cannot pay; market failure (externalities, public goods); inequality.</td></tr>
+<tr><td><strong>Planned (command) economy</strong></td><td>The government/central authority decides all three.</td><td>Can direct resources to social goals; less inequality in principle.</td><td>Information problem — planners cannot know every price and preference; weak incentives; shortages.</td></tr>
+<tr><td><strong>Mixed economy</strong></td><td>Markets answer most questions; government intervenes where markets fail (taxes, subsidies, price controls, direct provision).</td><td>Combines efficiency with correction of market failure and some equity protection.</td><td>Debates over <em>how much</em> intervention; policy can create its own distortions.</td></tr>
+</table>
+</div>
+<p>“Market versus government intervention” is a spectrum, not a binary — it is the same debate that runs through all of Unit 2 (should the state tax sugary drinks? subsidise hospitals? cap rents?), and the same debate that divides the schools of economic thought from 1.5: Smith's invisible hand, Keynes's case for management, Friedman's counter-revolution.</p>
+<p>The three questions are not independent: what and how much you produce determines the incomes that answer “for whom”, and the technology you choose for “how” determines which factors are rewarded. That linkage is why a change aimed at one question (say, subsidising hospital care to answer “for whom”) inevitably disturbs the others.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>The US-healthcare practice paper is a “for whom to produce” story: the poor with no insurance get poor healthcare, so the government intervenes (ACA subsidies). Use the three questions as a frame in the 15-mark essay's opening.</p>
+</div>
+<p class="src">Sources: coursebook 1.2; IB guide Unit 1 (basic economic questions, economic systems).</p>
+</div>
+</details>
+<details class="topic" data-keywords="models assumptions ceteris paribus production possibility curve PPC constant increasing opportunity cost unemployment resources efficiency actual growth potential growth circular flow income leakages injections households firms government banks foreign sector" data-title="1.3 Understanding the world by use of models" data-unit="Unit 1" id="topic-1-3">
+<summary><span class="tog"></span><span class="num">1.3</span><span class="name">Understanding the world by use of models</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Model:</strong> a simplified representation of complex reality, built on assumptions, used to explain and predict. The key assumption in almost every model you will draw is <strong>ceteris paribus</strong> — “all other things remaining equal”. Models are judged by how well they predict, not by how realistic every assumption is.</p>
+<h3>The production possibilities curve (PPC)</h3>
+<p><strong>A PPC shows the maximum possible combinations of two goods an economy can produce with its available resources and technology.</strong> It makes scarcity, choice and opportunity cost visible.</p>
+<ul>
+<li><strong>Point on the curve</strong> — resources fully and efficiently used (productive efficiency).</li>
+<li><strong>Point inside</strong> — underutilisation/unemployment of resources: the economy is <strong>not</strong> productively efficient.</li>
+<li><strong>Point outside</strong> — unattainable with current resources and technology.</li>
+<li><strong>Movement along</strong> — producing more of one good costs the other: opportunity cost.</li>
+<li><strong>Bowed-outward shape</strong> — resources are not equally suited to both uses, so opportunity cost <strong>rises</strong> as production shifts. A straight-line PPC means constant opportunity cost.</li>
+<li><strong>Outward shift</strong> — growth in production possibilities (more/better resources or technology). <strong>Actual growth</strong> = moving from an inside point to the curve; <strong>potential growth</strong> = the curve itself shifting out.</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Production possibilities curve with points on, inside and outside the curve, and an outward shift" role="img" viewbox="0 0 760 350">
+<title>PPC: scarcity, choice, opportunity cost, inefficiency and growth</title>
+<line class="svg-line" x1="70" x2="730" y1="310" y2="310"></line>
+<line class="svg-line" x1="70" x2="70" y1="310" y2="30"></line>
+<text class="svg-dim" x="330" y="340">consumer goods (units)</text>
+<text class="svg-dim" transform="rotate(-90 14 180)" x="14" y="180">healthcare (units)</text>
+<path class="svg-accent" d="M 95 60 Q 330 300 700 292" fill="none"></path>
+<text class="svg-green" x="620" y="282">PPC</text>
+<circle cx="250" cy="182" fill="var(--accent)" r="4"></circle>
+<text class="svg-text" x="262" y="178">A — on curve: efficient</text>
+<circle cx="300" cy="260" fill="var(--ink)" r="4"></circle>
+<text class="svg-text" x="312" y="262">B — inside: unemployed resources</text>
+<circle cx="390" cy="90" fill="var(--ink)" r="4"></circle>
+<text class="svg-text" x="402" y="88">C — outside: unattainable</text>
+<path class="svg-dash" d="M 55 40 Q 310 285 715 275" fill="none"></path>
+<line class="svg-line" x1="520" x2="560" y1="200" y2="160"></line>
+<polygon fill="var(--ink)" points="560,160 549,163 556,171"></polygon>
+<text class="svg-dim" x="570" y="150">PPC2: potential growth</text>
+</svg>
+<figcaption>The bowed shape means rising opportunity cost. B→A is actual growth; PPC→PPC2 (e.g. a healthier, more productive workforce) is growth in production possibilities. The practice paper asked exactly this: a PPC part explained how better healthcare shifts the curve outward.</figcaption>
+</figure>
+<h3>The circular flow of income</h3>
+<p>Shows the continuous movement of <strong>income, expenditure and output</strong>. In the two-sector model, <strong>households</strong> supply factors of production to <strong>firms</strong> and receive factor incomes; they spend that income on firms' goods and services. Two loops: the <strong>real flow</strong> (factors, goods) and the <strong>money flow</strong> (factor incomes, consumption spending). Production → income → expenditure → production.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Leakages (out of the flow)</th><th>Injections (into the flow)</th></tr>
+<tr><td>Saving (S)</td><td>Investment (I)</td></tr>
+<tr><td>Taxation (T)</td><td>Government spending (G)</td></tr>
+<tr><td>Imports (M)</td><td>Exports (X)</td></tr>
+</table>
+</div>
+<p>The other decision-makers in the full model: government, banks/financial sector, and the foreign sector — all <strong>interdependent</strong>.</p>
+<div class="exam">
+<span class="label">Exam application — straight from the practice QP</span>
+<p>(d)(i) “Outline what a PPC shows” [2] — maximum combinations of two goods with given resources and technology. (d)(ii) “State how efficient an economy operating inside the PPC is” [1] — not (productively) efficient; resources underemployed. (d)(iii) “Using a PPC diagram explain how improved healthcare might increase potential output” [4] — healthier workers = more effective labour → PPC shifts outward.</p>
+</div>
+<p class="src">Sources: LMS PPC material (read file); coursebook 1.3; IB guide 1.1 (PPC and circular flow models); Paper 2 QP part (d).</p>
+</div>
+</details>
+<details class="topic" data-keywords="method positive normative economics value judgments hypotheses empirical evidence refutation ceteris paribus equity equality logic" data-title="1.4 The method of economics" data-unit="Unit 1" id="topic-1-4">
+<summary><span class="tog"></span><span class="num">1.4</span><span class="name">The method of economics</span><span class="tag">AO2</span></summary>
+<div class="body">
+<p>Economists work like scientists, but on human behaviour. The method runs: observe the world → form a <strong>hypothesis</strong> (“a higher price of apples results in fewer apples purchased”) → build a <strong>model</strong> of the mechanism → test it against <strong>empirical evidence</strong> → keep what survives <strong>refutation</strong>, discard or revise what does not. Every step is done under <strong>ceteris paribus</strong> — hold everything else constant so the one relationship under study is visible.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Positive economics</th><th>Normative economics</th></tr>
+<tr><td>Deals with <strong>what is</strong> — statements that can be tested against evidence and refuted.</td><td>Deals with <strong>what ought to be</strong> — statements based on value judgments.</td></tr>
+<tr><td>“A higher price of apples results in fewer apples purchased.” “Unemployment will increase next year.”</td><td>“The unemployment rate <em>should</em> be lower.” “Healthcare should be available free of charge.”</td></tr>
+<tr><td>Settled by logic and data.</td><td>Cannot be settled by evidence alone — depends on beliefs about what is good or fair.</td></tr>
+<tr><td>Uses: hypotheses, models, theories, prediction.</td><td>Uses: making <strong>economic policy</strong> — every policy goal is a value judgment.</td></tr>
+</table>
+</div>
+<p>The two work as a pair, not rivals: positive analysis tells you what a carbon tax <em>would do</em> to prices, quantities and revenue; the normative judgement that pollution “should” be reduced is what makes you enact it. A top-band essay keeps them visibly separate.</p>
+<h3>Equity vs equality</h3>
+<p><strong>Equality:</strong> everyone gets the same share. <strong>Equity:</strong> the distribution is <em>fair</em> — which may or may not mean equal shares. Equity is a <strong>value judgment</strong> (normative), and it reappears twice in Unit 2: government intervention aims (2.3.1) and the HL topic on the market's inability to achieve equity (2.5.5).</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>A favourite [2]-mark distinguish: classify a statement as positive or normative, or define each. Rule of thumb: if you could imagine data settling it, it is positive; if it contains “should”, it is normative. In evaluation paragraphs, flag your own value judgments as value judgments — the guide rewards knowing the difference.</p>
+</div>
+<p class="src">Sources: coursebook 1.4 (positive/normative examples); IB guide 1.2 (economic methodology, equity and equality).</p>
+</div>
+</details>
+<details class="topic" data-keywords="history of economic thought Adam Smith invisible hand laissez faire Say law Marx socialism Keynes monetarist Friedman Hayek behavioural economics circular economy sustainability mercantilism feudalism marginal revolution utility Marshall" data-title="1.5 A brief history of economic thought" data-unit="Unit 1" id="topic-1-5">
+<summary><span class="tog"></span><span class="num">1.5</span><span class="name">A brief history of economic thought</span><span class="tag">AO2</span></summary>
+<div class="body">
+<p><strong>Key idea: economic theories develop in response to the problems and historical context of their time.</strong> Learn the timeline as story + school + key idea.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Period</th><th>Development</th><th>Key idea / person</th></tr>
+<tr><td>Before the 18th century</td><td>Feudalism → mercantilism</td><td>Land-and-tradition economies; then merchants and trade grow, governments protect favoured monopolies — intervention matters.</td></tr>
+<tr><td>c. 1750</td><td>Industrial revolution</td><td>Machines, division of labour, mass production; urbanisation; growth with poor conditions and inequality.</td></tr>
+<tr><td>1776</td><td>Adam Smith — classical economics</td><td><em>Wealth of Nations</em>; laissez-faire; the <strong>invisible hand</strong>: self-interest + competition coordinate demand and supply and allocate resources efficiently with minimal government.</td></tr>
+<tr><td>1803</td><td>Say's law</td><td>“Supply creates its own demand” — production creates the income that buys the output; encourage production, not consumption.</td></tr>
+<tr><td>1867</td><td>Karl Marx</td><td>Critique of capitalism: inequality, exploitation, poor conditions; predicted replacement by socialism — the state owns the means of production.</td></tr>
+<tr><td>1870s</td><td>Neoclassical marginal revolution</td><td>Jevons, Menger, Walras: value comes from <strong>utility</strong>; the <strong>margin</strong> (extra unit) is where decisions happen; diminishing marginal utility. Marshall's demand-and-supply model makes economics mathematical.</td></tr>
+<tr><td>1936</td><td>Keynesian revolution</td><td>Great Depression: markets do not self-correct quickly; government should manage demand with fiscal (and monetary) policy, even running budget deficits, to cut unemployment.</td></tr>
+<tr><td>1970s–1990s</td><td>Monetarist / new-classical counter-revolution</td><td>Stagflation challenges Keynes. Hayek and Friedman revive free-market thinking: stable money growth to control inflation, supply-side policies, privatisation and deregulation in the 1980s.</td></tr>
+<tr><td>21st century</td><td>New approaches</td><td><strong>Behavioural economics</strong> (dialogue with psychology; consumers lack information/time/perfect rationality); <strong>circular economy</strong> (design out waste: reuse, restore, recycle); <strong>sustainability</strong> — meeting present needs without preventing future generations from meeting theirs.</td></tr>
+</table>
+</div>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Tie every school to its historical problem — that is what “the origins of economic ideas” means. Chains examiners reward: Depression → Keynes; stagflation → Friedman; 21st-century overconsumption and climate risk → behavioural economics and the circular economy. The HL critique of maximising behaviour (2.1.6) is literally the behavioural-economics chapter of this story.</p>
+</div>
+<p class="src">Sources: LMS Economic Thought Short Notes (full timeline); coursebook 1.5; IB guide 1.2 (economic thought, 18th–21st century).</p>
+</div>
+</details>
+</section>
+<!-- ================= UNIT 2 : FOCUS 2.1 ================= -->
+<section class="block" id="unit-2-1">
+<h2>Unit 2 · Focus 2.1 — Competitive markets: demand and supply</h2>
+<p class="lead">The engine room of the paper. Every diagram you draw all exam sits on these six sections.</p>
+<details class="topic" data-keywords="market buyers sellers competitive markets price demand supply homogeneous product factor markets" data-title="2.1.1 Introduction to competitive markets" data-unit="Focus 2.1" id="topic-2-1-1">
+<summary><span class="tog"></span><span class="num">2.1.1</span><span class="name">Introduction to competitive markets</span><span class="tag">AO1 · AO2</span></summary>
+<div class="body">
+<p><strong>Market:</strong> any arrangement that brings <strong>buyers and sellers</strong> together to exchange goods, services, or factors of production — physical, virtual, local or global. A market does not need a building; the global market for personal protective equipment (PPE) in 2020 existed mostly on phone lines and shipping contracts.</p>
+<p><strong>Competitive market:</strong> a market with <strong>many buyers and sellers</strong> of a homogeneous (similar) product, where <strong>no single buyer or seller can influence the price</strong> — the price is determined by the interaction of <strong>demand and supply</strong>. Sellers are <strong>price-takers</strong>: they accept the going market price rather than set it. Competition works because participants are free to enter and exit, and information about prices and products circulates.</p>
+<h3>Two kinds of market to name in answers</h3>
+<ul>
+<li><strong>Product markets:</strong> finished goods and services — masks, petrol, rented housing, milk.</li>
+<li><strong>Factor markets:</strong> the factors of production — labour, land, capital (link back to 1.1's factor rewards).</li>
+</ul>
+<h3>Why this section matters more than its size suggests</h3>
+<ul>
+<li>Competitive markets answer the three basic economic questions through prices — the direct link back to 1.2 (what/how/for whom is decided by demand, supply and purchasing power).</li>
+<li>Everything later in Unit 2 is measured <strong>against</strong> the competitive benchmark: the price mechanism's efficiency (2.1.5), the distortions caused by controls, taxes and subsidies (2.3), and each market failure (2.4, 2.5). Say “in a competitive market…” when you draw your baseline diagram, and you have named your assumptions before the examiner looks for them.</li>
+<li>When a market stops being competitive — one dominant seller, barriers to entry — outcomes can shift from the benchmark; that is market power (guide 2.11), which is <strong>out of HYE scope</strong>.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Know the definition cold for a [2]-mark define. In bigger answers, one sentence of market context (“the market for PPE is highly competitive, so the surge in demand translated into a higher price rather than rationing by suppliers…”) earns AO2 application before you draw. If asked to “suggest” a market outcome, start from the price-taker assumption: individual firms respond to price, they do not make it.</p>
+</div>
+<p class="src">Sources: coursebook 2.1; IB guide Unit 2, real-world issue 1; Paper 2 QP (PPE context).</p>
+</div>
+</details>
+<details class="topic" data-keywords="demand law of demand demand curve individual market demand non-price determinants income tastes preferences expectations substitutes complements number of consumers movements shifts income effect substitution effect diminishing marginal utility HL" data-title="2.1.2 Demand" data-unit="Focus 2.1" id="topic-2-1-2">
+<summary><span class="tog"></span><span class="num">2.1.2</span><span class="name">Demand</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Demand:</strong> the quantity of a good consumers are <strong>willing and able</strong> to buy at a given price, over a period of time, ceteris paribus.</p>
+<p><strong>Law of demand:</strong> price and quantity demanded are inversely related — as price rises, quantity demanded falls. The demand curve slopes <strong>downward</strong>. <strong>Market demand</strong> is the horizontal sum of all individual consumers' demands.</p>
+<h3>(HL) Why the curve slopes downward</h3>
+<ul>
+<li><strong>Income effect:</strong> a higher price reduces real income, so less can be bought.</li>
+<li><strong>Substitution effect:</strong> a higher price makes other goods relatively cheaper, so consumers switch.</li>
+<li><strong>Law of diminishing marginal utility:</strong> each extra unit gives less satisfaction, so consumers only buy more at lower prices.</li>
+</ul>
+<h3>Non-price determinants of demand (shift the curve)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Determinant</th><th>Change → effect on demand</th></tr>
+<tr><td>Income</td><td>Income ↑ → demand ↑ for <em>normal</em> goods; ↓ for <em>inferior</em> goods (see YED, 2.2.2).</td></tr>
+<tr><td>Tastes and preferences</td><td>More popular → demand shifts right. (Healthy Eating Week → fruit bowls.)</td></tr>
+<tr><td>Future price expectations</td><td>Expected price ↑ → buy now → current demand ↑.</td></tr>
+<tr><td>Prices of related goods</td><td>Substitute's price ↑ → demand for this good ↑; complement's price ↑ → demand ↓.</td></tr>
+<tr><td>Number of consumers</td><td>More consumers → market demand shifts right.</td></tr>
+</table>
+</div>
+<h3>Movement vs shift — the classic trap</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Change in the good's OWN price</th><th>Change in a non-price determinant</th></tr>
+<tr><td><strong>Movement along</strong> the demand curve (extension/contraction of demand).</td><td><strong>Shift</strong> of the whole demand curve (increase/decrease in demand).</td></tr>
+</table>
+</div>
+<figure class="diagram">
+<svg aria-label="Two panels: movement along a demand curve when price changes; shift of the demand curve when a non-price determinant changes" role="img" viewbox="0 0 760 300">
+<title>Movement along vs shift of the demand curve</title>
+<line class="svg-line" x1="40" x2="360" y1="260" y2="260"></line>
+<line class="svg-line" x1="40" x2="40" y1="260" y2="40"></line>
+<text class="svg-dim" x="150" y="288">quantity</text>
+<text class="svg-dim" transform="rotate(-90 8 150)" x="8" y="150">price</text>
+<line class="svg-line" x1="60" x2="330" y1="60" y2="240"></line>
+<text class="svg-green" x="300" y="250">D</text>
+<circle cx="150" cy="120" fill="var(--ink)" r="4"></circle>
+<text class="svg-text" x="160" y="116">A</text>
+<circle cx="240" cy="180" fill="var(--ink)" r="4"></circle>
+<text class="svg-text" x="250" y="176">B</text>
+<line class="svg-accent" x1="150" x2="231" y1="120" y2="174"></line>
+<polygon fill="var(--accent)" points="240,180 228,175 235,166"></polygon>
+<text class="svg-dim" x="62" y="52">price falls → move along D: A to B</text>
+<line class="svg-line" x1="420" x2="740" y1="260" y2="260"></line>
+<line class="svg-line" x1="420" x2="420" y1="260" y2="40"></line>
+<text class="svg-dim" x="530" y="288">quantity</text>
+<text class="svg-dim" transform="rotate(-90 388 150)" x="388" y="150">price</text>
+<line class="svg-line" x1="440" x2="710" y1="60" y2="240"></line>
+<text class="svg-green" x="680" y="250">D</text>
+<line class="svg-accent" x1="490" x2="740" y1="40" y2="220"></line>
+<text class="svg-green" x="695" y="215">D1</text>
+<line class="svg-accent" x1="560" x2="620" y1="130" y2="95"></line>
+<polygon fill="var(--accent)" points="620,95 609,97 616,106"></polygon>
+<text class="svg-dim" x="470" y="30">non-price determinant changes → D shifts right to D1</text>
+</svg>
+<figcaption>Own price → movement (A to B). A determinant like income or tastes → the whole curve relocates. Mislabelling these two is the single most common mark leak in the school's marked samples.</figcaption>
+</figure>
+<div class="exam">
+<span class="label">Exam application — school's marked 10-marker</span>
+<p>“Explain one reason for increased quantity supplied and one reason for an increase in supply” was worth T[2] D[2] EX[6]. The demand-side twin: a price rise causes an upward <em>movement along</em> D (quantity demanded falls), while a non-price determinant causes a <em>shift</em>. Always name the determinant, then the direction, then the outcome: determinant → curve change → market outcome.</p>
+</div>
+<p class="src">Sources: coursebook 2.2; IB guide 2.1; LMS Marker equilibrium reading task (fruit-bowl market); school sample-answer file (10-mark marking notes).</p>
+</div>
+</details>
+<details class="topic" data-keywords="supply law of supply supply curve individual market supply non-price determinants costs of production joint competitive supply indirect taxes subsidies technology expectations number of firms diminishing marginal returns increasing marginal costs HL" data-title="2.1.3 Supply" data-unit="Focus 2.1" id="topic-2-1-3">
+<summary><span class="tog"></span><span class="num">2.1.3</span><span class="name">Supply</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Supply:</strong> the quantity producers are <strong>willing and able</strong> to sell at a given price, over a period of time, ceteris paribus. <strong>Law of supply:</strong> price and quantity supplied move together — the supply curve slopes <strong>upward</strong>. <strong>Market supply</strong> is the horizontal sum of individual producers' supply.</p>
+<h3>(HL) Why the curve slopes upward</h3>
+<p>Rising output eventually faces the <strong>law of diminishing marginal returns</strong> and <strong>increasing marginal costs</strong> — producers need a higher price to make extra units profitable. A price rise therefore <em>moves the firm along</em> its supply curve; it is more profitable to reallocate resources toward this good.</p>
+<h3>Non-price determinants of supply (shift the curve)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Determinant</th><th>Change → effect on supply</th></tr>
+<tr><td>Costs of factors of production</td><td>Costs ↓ → supply shifts right (each unit more profitable).</td></tr>
+<tr><td>Prices of related outputs</td><td>Joint supply (beef ↑ → hides ↑) and competitive supply (land switched between crops).</td></tr>
+<tr><td>Indirect taxes / subsidies</td><td>Tax ↑ → supply shifts left; subsidy ↑ → right (see 2.3).</td></tr>
+<tr><td>Technology</td><td>Improvement → costs fall → supply right.</td></tr>
+<tr><td>Future price expectations</td><td>Expect prices to rise → sell later → current supply ↓.</td></tr>
+<tr><td>Number of firms</td><td>More firms → market supply shifts right.</td></tr>
+</table>
+</div>
+<div class="tablewrap">
+<table>
+<tr><th>Movement along S</th><th>Shift of S</th></tr>
+<tr><td>Caused only by a change in the good's <strong>own price</strong>.</td><td>Caused by any <strong>non-price determinant</strong>.</td></tr>
+<tr><td>Firms slide up/down the existing curve.</td><td>The whole curve relocates: more supplied at every price (S→S1) or less (S→S2).</td></tr>
+</table>
+</div>
+<p>Watch the tax/subsidy rows carefully: an indirect tax behaves like a cost increase (supply left), a subsidy like a cost decrease (supply right) — that is exactly why they appear again in 2.3.3 and 2.3.4.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>The school's marked sample rewards this chain: “non-price determinants of supply often relate to the per-unit cost of production; when costs fall, each unit is more profitable, so firms produce more at every price — supply shifts right.” Reuse that chain word-for-word in any supply-shift explanation, and pair it with the movement/shift diagram.</p>
+</div>
+<p class="src">Sources: coursebook 2.3; IB guide 2.2; school sample-answer file (10-mark explanation notes).</p>
+</div>
+</details>
+<details class="topic" data-keywords="market equilibrium equilibrium price quantity excess demand shortage excess supply surplus adjustment consumer surplus producer surplus triangle willingness to pay HL calculation" data-title="2.1.4 Competitive market equilibrium: demand and supply" data-unit="Focus 2.1" id="topic-2-1-4">
+<summary><span class="tog"></span><span class="num">2.1.4</span><span class="name">Competitive market equilibrium: demand and supply</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Equilibrium:</strong> the price at which quantity demanded equals quantity supplied — there is no shortage or surplus, and no tendency to change. At any other price, market forces push back toward it.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Situation</th><th>Meaning</th><th>Adjustment</th></tr>
+<tr><td>Price above Pe</td><td><strong>Excess supply (surplus)</strong> — Qs &gt; Qd</td><td>Sellers cut price → quantity demanded rises, supplied falls → back to Pe.</td></tr>
+<tr><td>Price below Pe</td><td><strong>Excess demand (shortage)</strong> — Qd &gt; Qs</td><td>Buyers bid price up → quantity supplied rises, demanded falls → back to Pe.</td></tr>
+</table>
+</div>
+<h3>Worked example — the fruit-bowl market (school reading task)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Price (₹)</th><th class="num">Q demanded</th><th class="num">Q supplied</th></tr>
+<tr><td class="num">40</td><td class="num">160</td><td class="num">80</td></tr>
+<tr><td class="num">50</td><td class="num">140</td><td class="num">100</td></tr>
+<tr><td class="num">60</td><td class="num">120</td><td class="num">120</td></tr>
+<tr><td class="num">70</td><td class="num">100</td><td class="num">140</td></tr>
+<tr><td class="num">80</td><td class="num">80</td><td class="num">160</td></tr>
+</table>
+</div>
+<ul>
+<li>Equilibrium: <strong>₹60, 120 bowls</strong> (Qd = Qs).</li>
+<li>Shortage at ₹50: 140 − 100 = <strong>40 bowls</strong>.</li>
+<li>Surplus at ₹70: 140 − 100 = <strong>40 bowls</strong>.</li>
+<li>Healthy Eating Week (+20 demanded at every price) and higher fruit costs (−20 supplied at every price): both curves shift; price <strong>rises</strong>; the quantity change depends on the <strong>relative size of the shifts</strong>.</li>
+</ul>
+<h3>Consumer surplus and producer surplus</h3>
+<p><strong>Consumer surplus (CS):</strong> the difference between what consumers are <strong>willing to pay</strong> and what they <strong>actually pay</strong>. <strong>Producer surplus (PS):</strong> the difference between the price producers <strong>receive</strong> and the <strong>minimum</strong> they would have accepted. Both are triangular areas on the equilibrium diagram.</p>
+<figure class="diagram">
+<svg aria-label="Market equilibrium diagram with demand and supply, equilibrium price and quantity, consumer surplus triangle above price below demand, producer surplus triangle below price above supply" role="img" viewbox="0 0 760 360">
+<title>Market equilibrium with consumer and producer surplus</title>
+<line class="svg-line" x1="70" x2="710" y1="300" y2="300"></line>
+<line class="svg-line" x1="70" x2="70" y1="300" y2="40"></line>
+<text class="svg-dim" x="330" y="330">quantity</text>
+<text class="svg-dim" transform="rotate(-90 38 180)" x="38" y="180">price</text>
+<line class="svg-line" x1="90" x2="480" y1="60" y2="280"></line>
+<text class="svg-green" x="470" y="278">D</text>
+<line class="svg-line" x1="90" x2="480" y1="280" y2="60"></line>
+<text class="svg-text" x="470" y="70">S</text>
+<polygon class="svg-fill" points="90,60 285,170 72,170"></polygon>
+<polygon class="svg-fill" points="90,280 285,170 72,170"></polygon>
+<line class="svg-dash" x1="70" x2="285" y1="170" y2="170"></line>
+<line class="svg-dash" x1="285" x2="285" y1="170" y2="300"></line>
+<circle cx="285" cy="170" fill="var(--ink)" r="4"></circle>
+<text class="svg-text" x="150" y="100">CS</text>
+<text class="svg-text" x="150" y="240">PS</text>
+<text class="svg-dim" x="30" y="174">Pe</text>
+<text class="svg-dim" x="277" y="316">Qe</text>
+</svg>
+<figcaption>CS + PS = community (social) surplus, maximised at the competitive equilibrium — the benchmark every government intervention in 2.3 and every market failure in 2.4–2.5 is measured against.</figcaption>
+</figure>
+<h3>(HL) CS and PS from a diagram — worked example (workbook Q5)</h3>
+<p>Demand and supply schedule: at P = $0/10/20/30/40, Qd = 800/600/400/200/0 and Qs = 0/200/400/600/800. Equilibrium: <strong>P = $20, Q = 400</strong>. Demand hits the price axis at $40; supply at $0.</p>
+<ul>
+<li>CS = ½ × base × height = ½ × 400 × (40 − 20) = <strong>$4,000</strong>.</li>
+<li>PS = ½ × 400 × (20 − 0) = <strong>$4,000</strong>.</li>
+<li>Community surplus = <strong>$8,000</strong>. (Shortage at $10 = 600 − 200 = 400 units; excess supply at $30 = 600 − 200 = 400 units.)</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Paper 3 loves “calculate the shortage at price X” and “calculate consumer surplus at the equilibrium” — read the intercepts off the diagram, then ½ × base × height. State units. Two decimal places if the numbers are not clean.</p>
+</div>
+<p class="src">Sources: coursebook 2.4; LMS Marker equilibrium reading task; Hoang Quantitative Skills Workbook (Unit 2, Q5); IB guide 2.3 (HL calculation: CS/PS from a diagram).</p>
+</div>
+</details>
+<details class="topic" data-keywords="price mechanism signalling incentive rationing resource allocation community surplus social surplus allocative efficiency marginal benefit marginal cost MB MC market efficiency invisible hand" data-title="2.1.5 The role of the price mechanism and market efficiency" data-unit="Focus 2.1" id="topic-2-1-5">
+<summary><span class="tog"></span><span class="num">2.1.5</span><span class="name">The role of the price mechanism and market efficiency</span><span class="tag">AO2</span></summary>
+<div class="body">
+<p>Prices do three jobs at once — learn all three names, they are direct [4]-mark fodder:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Function</th><th>What it does</th><th>Example chain</th></tr>
+<tr><td><strong>Signalling</strong></td><td>A changing price carries information about scarcity and demand.</td><td>PPE prices spike in 2020 → producers and buyers learn demand has surged.</td></tr>
+<tr><td><strong>Incentive</strong></td><td>Higher prices encourage producers to supply more; lower prices encourage consumption.</td><td>Higher price → each unit more profitable → firms reallocate resources toward PPE.</td></tr>
+<tr><td><strong>Rationing</strong></td><td>A higher price allocates the scarce good to those most willing and able to pay.</td><td>Limited PPE goes to the highest-value uses first.</td></tr>
+</table>
+</div>
+<p>Together the three functions <strong>allocate resources</strong> without any central planner — Adam Smith's invisible hand (link back to 1.5). Follow one shock all the way through to see the mechanism working: a poor harvest creates a <strong>shortage</strong> at the old price → the rising price <strong>signals</strong> scarcity, <strong>incentivises</strong> farmers to plant more and buyers to switch, and <strong>rationing</strong> allocates the reduced supply to those who value it most → the quantity expansion removes the shortage and a new equilibrium forms. A surplus runs the same film backwards: price falls, producers exit, buyers return.</p>
+<h3>Market efficiency</h3>
+<p>At the competitive equilibrium, <strong>community (social) surplus</strong> — CS + PS — is <strong>maximised</strong>, and the last unit's marginal benefit equals its marginal cost (<strong>MB = MC</strong>). That is <strong>allocative efficiency</strong>: no rearrangement could make society better off. The HL calculations in this file all measure departures from that benchmark — every intervention in 2.3 shrinks or reshapes the two triangles, and every market failure in 2.4–2.5 is defined by the gap between the private outcome and it.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>“Explain how the price mechanism reallocates resources when demand increases”: demand shifts right → shortage at the old price → price rises → signal + incentive → quantity supplied expands → new equilibrium. That chain, with a diagram, is a full [4]-mark answer. Naming the three functions explicitly is what turns a description into an AO2 answer.</p>
+</div>
+<p class="src">Sources: coursebook 2.5; IB guide 2.3 (functions of the price mechanism, allocative efficiency).</p>
+</div>
+</details>
+<details class="topic" data-keywords="HL rational consumer choice utility maximisation perfect information self-interest behavioural economics biases rule of thumb anchoring framing availability bounded rationality bounded self-control bounded selfishness imperfect information choice architecture nudge default restricted mandated choices business objectives profit maximisation CSR market share satisficing growth" data-title="2.1.6 Critique of the maximising behaviour of consumers and producers (HL only)" data-unit="Focus 2.1" id="topic-2-1-6">
+<summary><span class="tog"></span><span class="num">2.1.6</span><span class="name">Critique of the maximising behaviour of consumers and producers</span><span class="tag">HL only</span></summary>
+<div class="body">
+<p><strong>Rational consumer choice</strong> assumes consumers maximise their <strong>utility</strong> (well-being) by weighing the costs and benefits of every option, with <strong>perfect information</strong> and pure <strong>self-interest</strong>. Demand curves and the price mechanism are built on this assumption.</p>
+<h3>Behavioural economics — the critique</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Limitation</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>Rule of thumb</td><td>Decide by simple habit or shortcut, not calculation.</td><td>Buying the same brand every week.</td></tr>
+<tr><td>Anchoring and framing</td><td>The starting point or presentation changes the choice.</td><td>“Was ₹999, now ₹499” frames 499 as cheap.</td></tr>
+<tr><td>Availability</td><td>Judge probability by what comes easily to mind.</td><td>Fearing rare events over common risks.</td></tr>
+<tr><td>Bounded rationality</td><td>Limited time, information and brainpower → “good enough”, not maximising.</td><td>Accepting the first reasonable phone plan.</td></tr>
+<tr><td>Bounded self-control</td><td>Present bias wins over long-run plans.</td><td>Over-borrowing; skipping the gym.</td></tr>
+<tr><td>Bounded selfishness</td><td>People also act fairly or altruistically.</td><td>Tipping; donating after a disaster.</td></tr>
+<tr><td>Imperfect information</td><td>Choices made on wrong or missing facts.</td><td>Buying a “lemon” used car (see 2.5.4).</td></tr>
+</table>
+</div>
+<h3>Behavioural economics in action — choice architecture and nudges</h3>
+<ul>
+<li><strong>Default choices:</strong> auto-enrolment in pensions or organ donation — inertia does the work.</li>
+<li><strong>Restricted choices:</strong> the menu is edited — canteens place fruit at eye level.</li>
+<li><strong>Mandated choices:</strong> you must actively choose (e.g. select a pension option to proceed).</li>
+<li><strong>Nudge theory:</strong> steering behaviour without banning anything or changing prices much — a cheap alternative to taxes and regulation (a consumer nudge is an official HL form of intervention in 2.3.1).</li>
+</ul>
+<h3>Producer side — business objectives</h3>
+<p>The theory of supply assumes <strong>profit maximisation</strong>. Real firms may also chase <strong>corporate social responsibility</strong>, <strong>market share</strong>, <strong>satisficing</strong> (“good enough” profit), or <strong>growth</strong> — each changes how the firm responds to prices, and each is a limit on the “maximising producer” assumption.</p>
+<div class="exam">
+<span class="label">Exam application — straight from the Paper 3 specimen</span>
+<p>“Define rational consumer choice” [2]: consumers weigh up the costs and benefits of each option to maximise their utility, given their preferences and constraints. Then: “Explain how one limitation of the assumptions of rational consumer choice might result in the overuse of cars in New Delhi” [4] — e.g. <em>imperfect information</em>: drivers do not experience the full congestion and pollution costs their trip imposes, so they drive “too much” relative to a fully informed calculus; or <em>bounded self-control</em>: habit beats the plan to carpool.</p>
+</div>
+<p class="src">Sources: IB guide 2.4 (HL); coursebook 2.6; Paper 3 HL specimen Q2(a)(vii)–(viii); LMS negative-externalities activity (nudges, HL).</p>
+</div>
+</details>
+</section>
+<!-- ================= FOCUS 2.2 ================= -->
+<section class="block" id="unit-2-2">
+<h2>Unit 2 · Focus 2.2 — Elasticities</h2>
+<p class="lead">Three formulas, three interpretations, and the calculator always allowed. This is where guaranteed marks live.</p>
+<details class="topic" data-keywords="PED price elasticity of demand formula percentage change quantity demanded elastic inelastic unitary determinants substitutes necessity proportion of income time total revenue primary commodities manufactured products HL straight line midpoint" data-title="2.2.1 Price elasticity of demand (PED)" data-unit="Focus 2.2" id="topic-2-2-1">
+<summary><span class="tog"></span><span class="num">2.2.1</span><span class="name">Price elasticity of demand (PED)</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>PED</strong> measures how strongly quantity demanded responds to a change in the good's own price.</p>
+<p><code>PED = % change in quantity demanded ÷ % change in price</code></p>
+<p>PED is normally <strong>negative</strong> (law of demand); classify by <strong>absolute value</strong>.</p>
+<div class="tablewrap">
+<table>
+<tr><th>|PED|</th><th>Label</th><th>Meaning</th><th>Price ↑ effect on total revenue (TR = P × Q)</th></tr>
+<tr><td>0</td><td>Perfectly inelastic</td><td>Quantity does not respond at all (vertical D).</td><td>TR rises</td></tr>
+<tr><td>0 &lt; |PED| &lt; 1</td><td>Inelastic</td><td>%ΔQd &lt; %ΔP (steep-ish D).</td><td>TR rises</td></tr>
+<tr><td>1</td><td>Unitary elastic</td><td>%ΔQd = %ΔP.</td><td>TR unchanged</td></tr>
+<tr><td>|PED| &gt; 1</td><td>Elastic</td><td>%ΔQd &gt; %ΔP (flat-ish D).</td><td>TR falls</td></tr>
+<tr><td>∞</td><td>Perfectly elastic</td><td>Any price rise loses all buyers (horizontal D).</td><td>TR falls to zero</td></tr>
+</table>
+</div>
+<h3>(HL) PED along a straight-line demand curve</h3>
+<p>PED is <strong>not constant</strong> along a linear demand curve: elastic on the upper half, unitary at the <strong>midpoint</strong> (where TR is maximised), inelastic on the lower half. A “constant PED” demand curve is a rectangular hyperbola — the shapes the guide lists separately.</p>
+<h3>Determinants of PED</h3>
+<ul>
+<li><strong>Number and closeness of substitutes</strong> — the strongest determinant.</li>
+<li><strong>Degree of necessity</strong> — necessities are inelastic; addictions extremely so.</li>
+<li><strong>Proportion of income spent</strong> — small-budget items are inelastic.</li>
+<li><strong>Time</strong> — demand becomes more elastic over time as consumers find alternatives.</li>
+</ul>
+<h3>Worked examples (all re-computed)</h3>
+<ul>
+<li><strong>Petrol (school reading):</strong> price $1.50 → $1.80 (+20%); quantity 10,000 → 9,400 litres (−6%). PED = −6% ÷ +20% = <strong>−0.3 → inelastic</strong>. TR: $15,000 → $16,920 per day — price rise <em>raised</em> revenue, as expected when |PED| &lt; 1. Over time, carpools and scooters make demand more elastic.</li>
+<li><strong>Chocolate:</strong> $2.00 → $2.50 (+25%); 5,000 → 3,000 bars (−40%). PED = <strong>−1.6 → elastic</strong>. TR: $10,000 → $7,500 — fell.</li>
+<li><strong>Workbook Q1:</strong> firm sells 200 units/day at $4, PED = −2.0. Price +20% → quantity −40% → 120 units at $4.80 → TR $576 vs $800. Raising price was a bad decision (elastic demand).</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Two panels: steep inelastic demand where a price rise causes a small quantity fall, and flat elastic demand where the same price rise causes a large quantity fall" role="img" viewbox="0 0 760 320">
+<title>Inelastic vs elastic demand</title>
+<line class="svg-line" x1="40" x2="360" y1="270" y2="270"></line>
+<line class="svg-line" x1="40" x2="40" y1="270" y2="40"></line>
+<text class="svg-dim" x="150" y="298">quantity</text>
+<text class="svg-dim" transform="rotate(-90 8 160)" x="8" y="160">price</text>
+<line class="svg-line" x1="70" x2="340" y1="70" y2="230"></line>
+<text class="svg-green" x="316" y="244">inelastic D</text>
+<line class="svg-dash" x1="40" x2="165" y1="130" y2="130"></line>
+<line class="svg-dash" x1="40" x2="240" y1="180" y2="180"></line>
+<circle cx="165" cy="130" fill="var(--ink)" r="3"></circle>
+<circle cx="240" cy="180" fill="var(--ink)" r="3"></circle>
+<text class="svg-dim" x="152" y="148">Q1</text>
+<text class="svg-dim" x="232" y="198">Q2</text>
+<text class="svg-dim" x="46" y="126">P1</text>
+<text class="svg-dim" x="46" y="176">P2</text>
+<text class="svg-dim" x="120" y="60">big ΔP → small ΔQ (PED &lt; 1)</text>
+<line class="svg-line" x1="420" x2="740" y1="270" y2="270"></line>
+<line class="svg-line" x1="420" x2="420" y1="270" y2="40"></line>
+<text class="svg-dim" x="530" y="298">quantity</text>
+<text class="svg-dim" transform="rotate(-90 388 160)" x="388" y="160">price</text>
+<line class="svg-line" x1="450" x2="710" y1="80" y2="220"></line>
+<text class="svg-green" x="656" y="238">elastic D</text>
+<line class="svg-dash" x1="420" x2="524" y1="120" y2="120"></line>
+<line class="svg-dash" x1="420" x2="599" y1="160" y2="160"></line>
+<circle cx="524" cy="120" fill="var(--ink)" r="3"></circle>
+<circle cx="599" cy="160" fill="var(--ink)" r="3"></circle>
+<text class="svg-dim" x="508" y="138">Q1</text>
+<text class="svg-dim" x="588" y="178">Q2</text>
+<text class="svg-dim" x="424" y="116">P1</text>
+<text class="svg-dim" x="424" y="156">P2</text>
+<text class="svg-dim" x="430" y="66">same ΔP → big ΔQ (PED &gt; 1)</text>
+</svg>
+<figcaption>Revenue logic: with inelastic demand a price rise increases TR; with elastic demand it cuts TR. (HL) along a straight-line D, PED falls from elastic (top) through unitary at the midpoint — where TR is maximised — to inelastic (bottom).</figcaption>
+</figure>
+<h3>Why PED matters — and the HL commodity point</h3>
+<ul>
+<li><strong>Firms:</strong> pricing strategy (elastic → do not raise price to raise revenue) and price-discrimination logic.</li>
+<li><strong>Government:</strong> taxing inelastic goods (cigarettes, petrol) raises reliable revenue and cuts quantity only a little — the practice paper's petrol-tax and cigarette cases.</li>
+<li><strong>(HL) Primary commodities vs manufactures:</strong> commodity PED is generally lower (food/fuel are necessities with few substitutes, and take a small share of income), while manufactured products face more substitutes — so commodity prices swing violently when supply shifts.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam traps</span>
+<p>1) Keep the negative sign, classify by absolute value. 2) % changes are computed on the <strong>original</strong> value. 3) “Comment on the value” always means: name the range (elastic/inelastic), then the revenue or tax implication.</p>
+</div>
+<p class="src">Sources: LMS PED reading + task (petrol/chocolate cases); coursebook 3.1; IB guide 2.5; Hoang Quantitative Skills Workbook ch. 5 (Q1 and midpoint-revenue question); Paper 3 specimen (gold PED calculation).</p>
+</div>
+</details>
+<details class="topic" data-keywords="YED income elasticity of demand formula normal goods inferior goods necessities luxuries services Engel curve sectoral structure HL firms recession boom" data-title="2.2.2 Income elasticity of demand (YED)" data-unit="Focus 2.2" id="topic-2-2-2">
+<summary><span class="tog"></span><span class="num">2.2.2</span><span class="name">Income elasticity of demand (YED)</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>YED</strong> measures how quantity demanded responds to a change in consumer <strong>income</strong>.</p>
+<p><code>YED = % change in quantity demanded ÷ % change in income</code></p>
+<div class="tablewrap">
+<table>
+<tr><th>YED value</th><th>Good type</th><th>Behaviour</th></tr>
+<tr><td>YED &gt; 1</td><td>Income elastic — luxuries, services</td><td>Demand rises more than proportionately with income.</td></tr>
+<tr><td>0 &lt; YED &lt; 1</td><td>Income inelastic — necessities</td><td>Demand rises, but less than income.</td></tr>
+<tr><td>YED &gt; 0</td><td>Normal good</td><td>Demand rises with income.</td></tr>
+<tr><td>YED &lt; 0</td><td>Inferior good</td><td>Demand falls as income rises (switch to better alternatives). “Inferior” ≠ bad quality.</td></tr>
+</table>
+</div>
+<h3>The Engel curve (shared resource)</h3>
+<p>An <strong>Engel curve</strong> plots <strong>income</strong> (x-axis) against quantity demanded/expenditure (y-axis), ceteris paribus — a picture of YED: upward-sloping for normal goods (steeper for luxuries, flatter for necessities), <strong>downward</strong> for inferior goods. Contrast: a demand curve varies <strong>price</strong> with income constant; the Engel curve varies <strong>income</strong> with price constant.</p>
+<h3>Worked examples (re-computed)</h3>
+<ul>
+<li><strong>Tea:</strong> income +3%, sales 100 → 101 million (+1%) → YED = 1/3 ≈ <strong>+0.33</strong> → normal necessity.</li>
+<li><strong>Potatoes:</strong> YED = −0.35; income +3.5% → demand change = −0.35 × 3.5% = <strong>−1.23%</strong> → inferior good.</li>
+<li><strong>Cigarettes:</strong> YED = +0.14; income +3.5% → demand +<strong>0.49%</strong>.</li>
+<li><strong>Domestic holidays:</strong> YED = +1.36; income +3.5% → demand +<strong>4.76%</strong> → luxury, biggest gainer in a boom.</li>
+<li><strong>Public transport:</strong> YED = −0.22 → at +3.5% income, demand −<strong>0.77%</strong> → inferior; gains in a downturn.</li>
+</ul>
+<h3>(HL) Why YED matters</h3>
+<ul>
+<li><strong>Firms:</strong> plan production and stocks around the business cycle — luxury suppliers boom in growth, inferior-goods suppliers (budget brands, public transport) hold up in recessions.</li>
+<li><strong>Sectoral structure:</strong> as an economy's incomes rise, spending shifts toward income-elastic services → the primary and secondary sectors shrink relative to services (the engine of structural change).</li>
+</ul>
+<div class="exam">
+<span class="label">Exam traps</span>
+<p>1) Sign first (normal/inferior), size second (elastic/inelastic). 2) “Inferior” is about income response, not quality. 3) Use real income if the question says so.</p>
+</div>
+<p class="src">Sources: LMS Income Elasticity of Demand reading + task; Outlook Engel Curve notes; Hoang Quantitative Skills Workbook ch. 6 (tea, cigarettes, potatoes, holiday/public-transport estimates); IB guide 2.5 (HL importance).</p>
+</div>
+</details>
+<details class="topic" data-keywords="PES price elasticity of supply formula determinants time mobility factors of production unused capacity ability to store costs increase primary commodities manufactured products HL PPE inelastic short run long run" data-title="2.2.3 Price elasticity of supply (PES)" data-unit="Focus 2.2" id="topic-2-2-3">
+<summary><span class="tog"></span><span class="num">2.2.3</span><span class="name">Price elasticity of supply (PES)</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>PES</strong> measures how strongly quantity supplied responds to a change in price.</p>
+<p><code>PES = % change in quantity supplied ÷ % change in price</code></p>
+<p>PES is normally positive. Ranges mirror PED's: perfectly inelastic (0, vertical S — a fixed number of seats), inelastic (0–1), unitary (1), elastic (1–∞), perfectly elastic (∞, horizontal S).</p>
+<h3>Determinants of PES</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Determinant</th><th>Effect</th></tr>
+<tr><td><strong>Time period</strong> — the key one</td><td>Short run: capacity and resources are fixed → inelastic. Long run: firms can rent land, hire labour, buy machines → more elastic.</td></tr>
+<tr><td>Mobility of factors of production</td><td>Easy to switch resources between uses → more elastic.</td></tr>
+<tr><td>Unused (spare) capacity</td><td>Idle machines/workers → supply can rise quickly → elastic.</td></tr>
+<tr><td>Ability to store</td><td>Stockpiled goods can be released when price rises → elastic (perishables inelastic).</td></tr>
+<tr><td>Rate at which costs increase</td><td>If extra output sharply raises unit costs, supply is inelastic.</td></tr>
+</table>
+</div>
+<h3>Worked example (school reading)</h3>
+<p><strong>Tomatoes:</strong> price $2.00 → $2.50 per kg (+25%); quantity 4,000 → 4,800 kg/day (+20%). PES = 20% ÷ 25% = <strong>0.8 → inelastic</strong>. Farmers could not respond immediately: growing time, fully-used farmland. In the long run they rent land, hire workers, install irrigation → supply becomes more elastic.</p>
+<h3>(HL) Primary commodities again</h3>
+<p>Commodity PES is generally <strong>lower</strong> than manufactured PES: long production cycles (crops, mining), perishability, high storage costs, and capacity limits. Combined with inelastic PED, this is why commodity prices are so volatile when either curve shifts.</p>
+<div class="exam">
+<span class="label">Exam application — practice Paper 2, part (b)</span>
+<p>“Define PES” [2] then “explain two reasons why the supply of PPE was initially inelastic” [4]: (1) producers were at or near capacity — little unused capacity to expand output; (2) time — retooling production lines takes months, and PPE is hard to stockpile ahead of an unforeseen pandemic; link each to the 1300% price rise in the text.</p>
+</div>
+<p class="src">Sources: LMS Price Elasticity of Supply reading + task (tomatoes); Paper 2 QP part (b) (PPE); IB guide 2.6 (HL commodity point); Hoang Quantitative Skills Workbook ch. 7.</p>
+</div>
+</details>
+</section>
+<!-- ================= FOCUS 2.3 ================= -->
+<section class="block" id="unit-2-3">
+<h2>Unit 2 · Focus 2.3 — Government intervention in microeconomics</h2>
+<p class="lead">Three tools, one pattern each: aims → diagram → market outcomes → stakeholders → evaluation. The HL calculations all live here.</p>
+<details class="topic" data-keywords="reasons for government intervention revenue support firms low income households influence production consumption correct market failure promote equity price controls indirect taxes subsidies direct provision command and control regulation nudges HL nationalisation NHS" data-title="2.3.1 Government intervention in markets" data-unit="Focus 2.3" id="topic-2-3-1">
+<summary><span class="tog"></span><span class="num">2.3.1</span><span class="name">Government intervention in markets</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<h3>Why governments intervene (guide 2.7)</h3>
+<ul>
+<li>Earn <strong>revenue</strong>; <strong>support firms</strong>; support <strong>households on low incomes</strong>.</li>
+<li>Influence the level of <strong>production</strong> and the level of <strong>consumption</strong>.</li>
+<li><strong>Correct market failure</strong> (2.4, 2.5); <strong>promote equity</strong>.</li>
+</ul>
+<h3>Main forms</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Form</th><th>What it is</th><th>Jump</th></tr>
+<tr><td>Price controls</td><td>Legal maximum or minimum price.</td><td>→ 2.3.2</td></tr>
+<tr><td>Indirect taxes / subsidies</td><td>Per-unit payments to/from government.</td><td>→ 2.3.3 / 2.3.4</td></tr>
+<tr><td>Direct provision</td><td>State supplies the service itself.</td><td>Below</td></tr>
+<tr><td>Command and control (CAC) regulation and legislation</td><td>Laws and rules: bans, age limits, standards, regulatory bodies.</td><td>Below</td></tr>
+<tr><td>(HL) Consumer nudges</td><td>Choice architecture instead of prices or bans.</td><td>→ 2.1.6</td></tr>
+</table>
+</div>
+<h3>Direct provision — the shared reading's bank of examples</h3>
+<ul>
+<li>Germany's 1883 health insurance; New Zealand's 1939–41 national health service; the UK's NHS — today among the world's largest employers. Also common in rail, energy, education.</li>
+<li>Case for: essential services should not be profit-driven; natural monopolies (one rail line, one water network) make competition pointless.</li>
+<li>Case against (privatisation view): the profit motive promotes efficiency and cost-effectiveness; the Netherlands' private-but-regulated insurance model caps premiums and bans rejection for health status.</li>
+</ul>
+<h3>Command and control — the anti-smoking toolkit (RWE bank)</h3>
+<p>Taxes alone struggled because cigarette demand is <strong>price inelastic</strong> (addictive). Governments layered CAC: <strong>age restrictions</strong>, <strong>advertising bans</strong> and plain packaging (Uruguay, Australia), display bans (UK), <strong>public smoking bans</strong> — shifting demand rather than just raising price. This is exactly the CAC essay in the school's sample-answer file.</p>
+<h3>How to judge any intervention (evaluation criteria)</h3>
+<ul>
+<li><strong>Effectiveness:</strong> did it actually move quantity toward Q* — or toward the government's stated aim?</li>
+<li><strong>Efficiency cost:</strong> every tax, subsidy and control creates or shifts a welfare-loss triangle (see 2.3.2–2.3.4) — is the aim worth it?</li>
+<li><strong>Equity:</strong> who gains and who loses among consumers, producers, workers and the government budget?</li>
+<li><strong>Information and enforceability:</strong> can the state measure the problem and police the policy?</li>
+<li><strong>Short vs long run:</strong> a policy can work on contact and fail later (black markets, sunk costs, political backlash).</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Any intervention evaluation follows this frame: <strong>aims → diagram → market outcomes → stakeholders (consumers, producers, government, workers, third parties) → short vs long run → limitations (cost, enforcement, PED/PES, information)</strong>. The 15-marker and the Paper 3 recommendation are both this frame with more judgement.</p>
+</div>
+<p class="src">Sources: IB guide 2.7 (reasons, forms, HL nudges); Outlook Direct provision of services (NHS, Netherlands, smoking CAC); school sample-answer file (CAC demerit-goods 15-marker).</p>
+</div>
+</details>
+<details class="topic" data-keywords="price ceiling maximum price floor minimum price shortage surplus rationing black market welfare loss stakeholder effects rent controls buffer stocks government purchases surplus disposal firm inefficiency" data-title="2.3.2 Price controls" data-unit="Focus 2.3" id="topic-2-3-2">
+<summary><span class="tog"></span><span class="num">2.3.2</span><span class="name">Price controls</span><span class="tag">AO2 · AO4 · AO3</span></summary>
+<div class="body">
+<p><strong>Price ceiling (maximum price):</strong> a legal <strong>maximum</strong>, set <strong>below</strong> the equilibrium price to make essentials affordable (rent controls — Berlin, Stockholm, New York; low-cost food). <strong>Price floor (minimum price):</strong> a legal <strong>minimum</strong>, set <strong>above</strong> equilibrium to protect producers' incomes (agricultural commodities) or workers (minimum wage).</p>
+<div class="warn">
+<span class="label">Be aware (from the shared reading)</span>
+<p>“Minimum” does not mean low: a minimum price sits <em>above</em> equilibrium. And a <strong>shortage is a distance</strong> (Qd − Qs at the controlled price), not an area on the diagram.</p>
+</div>
+<h3>Consequences of a price ceiling</h3>
+<ul>
+<li><strong>Shortage:</strong> Qs falls, Qd rises → excess demand (Qd − Qs).</li>
+<li><strong>Rationing problem:</strong> price no longer allocates, so non-price methods take over — queues, coupons, favouritism.</li>
+<li><strong>Parallel (black) markets:</strong> consumers willing to pay more than Pmax; the real price lands between Pmax and Pe — both original objectives fail.</li>
+<li><strong>Welfare loss:</strong> output falls below the socially optimal — community surplus shrinks (deadweight loss).</li>
+<li><strong>Stakeholders:</strong> consumers who buy are better off (lower price); consumers who get nothing are worse off; producers worse off (lower price, lower revenue); workers may lose jobs; government gains popularity but must police the black market.</li>
+</ul>
+<h3>Consequences of a price floor</h3>
+<ul>
+<li><strong>Surplus:</strong> Qs rises, Qd falls → excess supply (Qs − Qd).</li>
+<li><strong>Black markets:</strong> producers dump surplus below Pmin.</li>
+<li><strong>Disposal problem:</strong> if the government buys the surplus — store it (costly), export it (dumping accusations), send as aid (can damage local producers abroad), or destroy it (ethically fraught). Alternative: pay producers <em>not</em> to produce the excess.</li>
+<li><strong>Firm inefficiency:</strong> a guaranteed high price removes the incentive to keep costs down.</li>
+<li><strong>Stakeholders:</strong> consumers worse off (higher price, less consumed); producers better off if the government buys (higher price and revenue — though without purchase, revenue depends on PED); workers may gain; the government bears the cost with an opportunity cost.</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Two panels: a maximum price set below equilibrium creating a shortage and welfare loss; a minimum price set above equilibrium creating a surplus and welfare loss" role="img" viewbox="0 0 760 340">
+<title>Price ceiling and price floor</title>
+<line class="svg-line" x1="40" x2="360" y1="300" y2="300"></line>
+<line class="svg-line" x1="40" x2="40" y1="300" y2="60"></line>
+<text class="svg-dim" x="150" y="328">quantity</text>
+<text class="svg-dim" transform="rotate(-90 10 180)" x="10" y="180">price</text>
+<line class="svg-line" x1="60" x2="330" y1="80" y2="270"></line>
+<text class="svg-text" x="316" y="284">D</text>
+<line class="svg-line" x1="60" x2="330" y1="270" y2="80"></line>
+<text class="svg-text" x="316" y="86">S</text>
+<circle cx="195" cy="175" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="200" y="168">Pe</text>
+<line class="svg-accent" x1="40" x2="330" y1="225" y2="225"></line>
+<text class="svg-green" x="342" y="228">Pmax</text>
+<circle cx="124" cy="225" fill="var(--ink)" r="3"></circle>
+<circle cx="266" cy="225" fill="var(--ink)" r="3"></circle>
+<text class="svg-dim" x="106" y="242">Q1</text>
+<text class="svg-dim" x="262" y="242">Q2</text>
+<line class="svg-accent" x1="124" x2="266" y1="225" y2="225"></line>
+<text class="svg-dim" x="150" y="216">shortage</text>
+<polygon class="svg-fill" points="124,225 195,175 124,125"></polygon>
+<text class="svg-dim" x="60" y="118">welfare loss</text>
+<text class="svg-dim" x="90" y="44">ceiling: below Pe → shortage</text>
+<line class="svg-line" x1="420" x2="740" y1="300" y2="300"></line>
+<line class="svg-line" x1="420" x2="420" y1="300" y2="60"></line>
+<text class="svg-dim" x="530" y="328">quantity</text>
+<text class="svg-dim" transform="rotate(-90 390 180)" x="390" y="180">price</text>
+<line class="svg-line" x1="440" x2="710" y1="80" y2="270"></line>
+<text class="svg-text" x="696" y="284">D</text>
+<line class="svg-line" x1="440" x2="710" y1="270" y2="80"></line>
+<text class="svg-text" x="696" y="86">S</text>
+<circle cx="575" cy="175" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="580" y="168">Pe</text>
+<line class="svg-accent" x1="420" x2="710" y1="125" y2="125"></line>
+<text class="svg-green" x="716" y="128">Pmin</text>
+<circle cx="504" cy="125" fill="var(--ink)" r="3"></circle>
+<circle cx="646" cy="125" fill="var(--ink)" r="3"></circle>
+<text class="svg-dim" x="490" y="142">Q1</text>
+<text class="svg-dim" x="642" y="142">Q2</text>
+<line class="svg-accent" x1="504" x2="646" y1="125" y2="125"></line>
+<text class="svg-dim" x="540" y="116">surplus</text>
+<polygon class="svg-fill" points="646,125 575,175 646,225"></polygon>
+<text class="svg-dim" x="620" y="252">welfare loss</text>
+<text class="svg-dim" x="470" y="44">floor: above Pe → surplus</text>
+</svg>
+<figcaption>At Pmax (left panel), quantity traded falls to Q1 — the amount supplied — and the shaded triangle is the deadweight loss; at Pmin (right panel), quantity traded falls to Q1 — the amount demanded — and the triangle to its right is the loss. The shortage and surplus themselves are the distances Q1→Q2 along the quantity axis.</figcaption>
+</figure>
+<h3>Fixing a broken control — further intervention</h3>
+<p>Ceiling: subsidise producers, produce the shortfall directly, or release buffer stocks, shifting supply right until quantity demanded is met at Pmax. Floor: government purchases the surplus (adding demand), or pays producers not to produce. Every fix has an opportunity cost.</p>
+<h3>(HL) Calculations — worked</h3>
+<ul>
+<li><strong>Ceiling at ₹50</strong> in the fruit-bowl market (2.1.4 table): Qd = 140, Qs = 100 → <strong>shortage = 40 bowls</strong>; quantity traded falls to 100.</li>
+<li><strong>Floor at ₹70:</strong> Qd = 100, Qs = 140 → <strong>surplus = 40 bowls</strong>.</li>
+<li><strong>Floor at $30</strong> (workbook diagram, equilibrium $20 / 5,000): Qd = 3,000, Qs = 7,000 → surplus = <strong>4,000 units</strong>; consumer spending changes from 5,000 × $20 = $100,000 to 3,000 × $30 = <strong>$90,000</strong> (a $10,000 fall).</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Paper 3's HL list includes “the effects on markets and stakeholders of price ceilings and price floors” — be ready to compute the shortage/surplus distance, the new quantity traded, new spending/revenue, and to shade the welfare-loss triangle with its ½ × base × height value.</p>
+</div>
+<p class="src">Sources: Outlook Price controls (aims, consequences, stakeholder notes, worked examples); Hoang Quantitative Skills Workbook (floor diagram Q5); IB guide 2.7 (HL calculation).</p>
+</div>
+</details>
+<details class="topic" data-keywords="indirect tax specific ad valorem excise supply curve shift incidence consumers producers government revenue welfare loss deadweight consumer surplus producer surplus stakeholders cigarettes petrol VAT Pigouvian" data-title="2.3.3 Indirect taxes" data-unit="Focus 2.3" id="topic-2-3-3">
+<summary><span class="tog"></span><span class="num">2.3.3</span><span class="name">Indirect taxes</span><span class="tag">AO2 · AO4 · AO3</span></summary>
+<div class="body">
+<p><strong>Indirect tax (excise):</strong> a tax on <strong>expenditure</strong>, included in the price of the good and collected by the firm. Aims: raise revenue; discourage consumption of undesirable goods; redistribute income; correct negative externalities (a <strong>Pigouvian tax</strong> — see 2.4.3).</p>
+<div class="tablewrap">
+<table>
+<tr><th>Specific tax</th><th>Ad valorem (percentage) tax</th></tr>
+<tr><td>Fixed amount <strong>per unit</strong> (₹2 per can of beer).</td><td>Fixed <strong>percentage of price</strong> (20% VAT on cigarettes).</td></tr>
+<tr><td>Shifts S <strong>up parallel</strong> to S1 by the tax.</td><td>Shifts S up with a <strong>widening gap</strong> as price rises.</td></tr>
+</table>
+</div>
+<h3>Market outcomes and incidence</h3>
+<ul>
+<li>The supply curve shifts <strong>up (left) by the tax</strong>; consumer price rises Pc, quantity falls to Qt, and producers keep <strong>Pp = Pc − tax</strong>.</li>
+<li><strong>Incidence:</strong> the side that is less elastic bears more of the tax. Inelastic demand (cigarettes, petrol) → consumers pay most; elastic demand → producers absorb more.</li>
+<li><strong>Government revenue</strong> = (Pc − Pp) × Qt — the rectangle between the two supply curves up to the new quantity.</li>
+<li><strong>Welfare loss:</strong> CS and PS both shrink; the revenue rectangle comes back to society, but the two triangles beside it are lost — output is below the social optimum (assuming no externality), so the tax creates allocative inefficiency (MSB &gt; MSC at Qt).</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Indirect tax diagram: supply shifts up by the tax, consumer price rises, producer price falls, government revenue rectangle and welfare loss triangle" role="img" viewbox="0 0 760 370">
+<title>Indirect tax: incidence, revenue and welfare loss</title>
+<line class="svg-line" x1="80" x2="720" y1="320" y2="320"></line>
+<line class="svg-line" x1="80" x2="80" y1="320" y2="30"></line>
+<text class="svg-dim" x="360" y="350">quantity</text>
+<text class="svg-dim" transform="rotate(-90 48 190)" x="48" y="190">price</text>
+<line class="svg-line" x1="100" x2="600" y1="80" y2="240"></line>
+<text class="svg-green" x="590" y="258">D</text>
+<line class="svg-line" x1="100" x2="600" y1="240" y2="80"></line>
+<text class="svg-text" x="590" y="76">S1</text>
+<line class="svg-accent" x1="100" x2="600" y1="180" y2="20"></line>
+<text class="svg-green" x="590" y="36">S2 = S1 + tax</text>
+<circle cx="350" cy="160" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="356" y="152">P*</text>
+<circle cx="256" cy="130" fill="var(--ink)" r="4"></circle>
+<line class="svg-dash" x1="80" x2="256" y1="130" y2="130"></line>
+<text class="svg-dim" x="52" y="134">Pc</text>
+<line class="svg-dash" x1="80" x2="256" y1="190" y2="190"></line>
+<text class="svg-dim" x="48" y="194">Pp</text>
+<line class="svg-dash" x1="256" x2="256" y1="130" y2="320"></line>
+<text class="svg-dim" x="248" y="336">Qt</text>
+<line class="svg-dash" x1="350" x2="350" y1="160" y2="320"></line>
+<text class="svg-dim" x="344" y="336">Q*</text>
+<polygon class="svg-fill" points="80,130 256,130 256,190 80,190"></polygon>
+<text class="svg-dim" x="100" y="165">govt revenue (Pc − Pp) × Qt</text>
+<polygon class="svg-fillw" points="256,130 256,190 350,160"></polygon>
+<text class="svg-dim" x="300" y="210">welfare loss</text>
+</svg>
+<figcaption>The tax is the vertical gap between S1 and S2. Consumers pay Pc &gt; P*, producers keep Pp &lt; P*; the rectangle is government revenue; the dark triangle between Qt and Q* is the deadweight loss.</figcaption>
+</figure>
+<h3>Stakeholder summary (shared reading, Table 2)</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Stakeholder</th><th>Effect of the tax</th></tr>
+<tr><td>Consumers</td><td>Pay more, consume less → worse off (total expenditure may still rise if demand is inelastic).</td></tr>
+<tr><td>Producers</td><td>Sell less, keep a lower net price → revenue falls → worse off.</td></tr>
+<tr><td>Government</td><td>Gains revenue for public goods and services.</td></tr>
+<tr><td>Workers</td><td>Smaller market → possible layoffs → worse off.</td></tr>
+<tr><td>Society</td><td>Worse off (welfare loss) <em>if there was no market failure</em>; if the good has negative externalities, the tax can improve welfare — the Pigouvian case.</td></tr>
+</table>
+</div>
+<h3>(HL) Worked calculation — one market, fully consistent</h3>
+<p>Market for good X (per week): demand and supply are linear; equilibrium at <strong>P = ₹2, Q = 8,000</strong>; the demand curve reaches ₹6 at Q = 0, the supply curve starts at ₹0.</p>
+<ul>
+<li>Before tax: CS = ½ × 8,000 × (6 − 2) = <strong>₹16,000</strong>; PS = ½ × 8,000 × (2 − 0) = <strong>₹8,000</strong>; community surplus ₹24,000.</li>
+<li><strong>Specific tax ₹1.50 per unit</strong> → S shifts up by ₹1.50 → new equilibrium Pc = ₹3, Qt = 6,000; Pp = 3 − 1.5 = <strong>₹1.50</strong>.</li>
+<li>Government revenue = (3 − 1.5) × 6,000 = <strong>₹9,000</strong>.</li>
+<li>CS falls to ½ × 6,000 × (6 − 3) = ₹9,000 → <strong>ΔCS = −₹7,000</strong>; PS falls to ½ × 6,000 × 1.5 = ₹4,500 → <strong>ΔPS = −₹3,500</strong>.</li>
+<li>Welfare loss = ½ × (8,000 − 6,000) × 1.50 = <strong>₹1,500</strong>. Check: ΔCS + ΔPS = 10,500; revenue 9,000; missing 1,500 ✓.</li>
+</ul>
+<p>Same logic from the Paper 3 specimen: petrol at ₹70/litre contains ₹50 of indirect tax → government revenue per day = ₹50 × quantity traded after the tax; the consumer-surplus loss is the trapezoid between the old and new price under the demand curve.</p>
+<div class="exam">
+<span class="label">Exam traps</span>
+<p>1) Shift the <strong>supply</strong> curve. 2) Specific = parallel; ad valorem = fanning out — say which one you drew. 3) Revenue uses the <strong>after-tax quantity</strong>. 4) To evaluate a tax on an addictive good, use PED: quantity barely falls, so the health goal fails but revenue is reliable.</p>
+</div>
+<p class="src">Sources: Outlook Indirect taxes (types, outcomes, stakeholder tables, sugary-drinks example); Paper 3 HL specimen Q2 (petrol tax, revenue and consumer-surplus method); IB guide 2.7; school sample-answer file (cigarettes/Pigouvian notes).</p>
+</div>
+</details>
+<details class="topic" data-keywords="subsidy per unit payment supply shift right down government cost opportunity cost consumers producers workers welfare loss over-allocation inefficient producers agricultural US farm milk evaluation" data-title="2.3.4 Subsidies" data-unit="Focus 2.3" id="topic-2-3-4">
+<summary><span class="tog"></span><span class="num">2.3.4</span><span class="name">Subsidies</span><span class="tag">AO2 · AO4 · AO3</span></summary>
+<div class="body">
+<p><strong>Subsidy:</strong> a <strong>per-unit payment</strong> by the government to producers that lowers production costs and increases output. Aims: raise producers' revenue; make necessities and merit goods affordable; encourage goods with positive externalities; support/protect an industry (exports, food security).</p>
+<ul>
+<li>The supply curve shifts <strong>down (right) by the subsidy</strong>: producers will supply more at every price because each unit costs less.</li>
+<li>Outcomes: consumer price falls to Pc, quantity rises to Qsb, producers receive <strong>Pp = Pc + subsidy</strong>.</li>
+<li><strong>Government cost</strong> = (Pp − Pc) × Qsb — with an <strong>opportunity cost</strong>: funds not spent on public goods and services.</li>
+<li><strong>Stakeholders:</strong> consumers better off (lower price, more consumed); producers better off (higher net price, more sold, higher revenue); workers better off (bigger market → more jobs); government worse off; society can be worse off — over-allocation of resources, protection of relatively inefficient producers, welfare loss.</li>
+</ul>
+<figure class="diagram">
+<svg aria-label="Subsidy diagram: supply shifts down by the subsidy, consumer price falls, producer price received rises, government cost rectangle and welfare loss triangle" role="img" viewbox="0 0 760 370">
+<title>Subsidy: cost, gains and welfare loss</title>
+<line class="svg-line" x1="80" x2="720" y1="330" y2="330"></line>
+<line class="svg-line" x1="80" x2="80" y1="330" y2="30"></line>
+<text class="svg-dim" x="360" y="360">quantity</text>
+<text class="svg-dim" transform="rotate(-90 48 190)" x="48" y="190">price</text>
+<line class="svg-line" x1="100" x2="600" y1="80" y2="240"></line>
+<text class="svg-green" x="590" y="258">D</text>
+<line class="svg-line" x1="100" x2="600" y1="240" y2="80"></line>
+<text class="svg-text" x="590" y="76">S1</text>
+<line class="svg-accent" x1="100" x2="600" y1="300" y2="140"></line>
+<text class="svg-green" x="590" y="156">S2 = S1 + subsidy</text>
+<circle cx="350" cy="160" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="356" y="152">P*</text>
+<circle cx="444" cy="190" fill="var(--ink)" r="4"></circle>
+<line class="svg-dash" x1="80" x2="444" y1="190" y2="190"></line>
+<text class="svg-dim" x="52" y="194">Pc</text>
+<line class="svg-dash" x1="80" x2="444" y1="130" y2="130"></line>
+<text class="svg-dim" x="48" y="134">Pp</text>
+<line class="svg-dash" x1="444" x2="444" y1="130" y2="330"></line>
+<text class="svg-dim" x="436" y="346">Qsb</text>
+<line class="svg-dash" x1="350" x2="350" y1="160" y2="330"></line>
+<text class="svg-dim" x="344" y="346">Q*</text>
+<polygon class="svg-fill" points="80,130 444,130 444,190 80,190"></polygon>
+<text class="svg-dim" x="100" y="165">cost = (Pp − Pc) × Qsb</text>
+<polygon class="svg-fillw" points="444,130 444,190 350,160"></polygon>
+<text class="svg-dim" x="300" y="215">welfare loss</text>
+</svg>
+<figcaption>Mirror image of the tax: price paid by consumers falls to Pc, price received by producers rises to Pp, the rectangle is the cost to the government, and the triangle between Q* and Qsb is the welfare loss (assuming no externality).</figcaption>
+</figure>
+<h3>(HL) Worked calculation — same market as the tax example</h3>
+<p>Good X, equilibrium ₹2 / 8,000 units (D intercept ₹6, S from ₹0).</p>
+<ul>
+<li><strong>Subsidy ₹1.50 per unit</strong> → S shifts down → Pc = ₹1, Qsb = 10,000; Pp = 1 + 1.5 = <strong>₹2.50</strong>.</li>
+<li>Government cost = (2.5 − 1) × 10,000 = <strong>₹15,000</strong>.</li>
+<li>CS rises to ½ × 10,000 × (6 − 1) = ₹25,000 → <strong>ΔCS = +₹9,000</strong>; PS rises to ½ × 10,000 × 2.5 = ₹12,500 → <strong>ΔPS = +₹4,500</strong>.</li>
+<li>Welfare loss = ½ × (10,000 − 8,000) × 1.50 = <strong>₹1,500</strong>. Check: gains 13,500 vs cost 15,000 → missing 1,500 ✓.</li>
+</ul>
+<p><em>Interpretation:</em> consumers and producers gain more per rupee of subsidy than the government loses only if there is an externality to correct; otherwise the ₹1,500 is deadweight loss.</p>
+<h3>Evaluation bank (from the school's marked 15-marker)</h3>
+<ul>
+<li>RWE: US farm subsidies ≈ $20bn a year; the EU's 2017–19 apiculture budget €216m; milk-market example — farmers use subsidies to invest in machinery; consumers pay lower prices; inefficient farmers survive; hard to remove once granted (political constraints); funded by higher taxes elsewhere.</li>
+<li>Judgement: whether a subsidy is “beneficial to stakeholders” depends on the objective — protecting farmers' incomes and food security may justify the allocative cost.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam trap — from the shared reading</span>
+<p>A producer subsidy shifts <strong>supply</strong>. Family allowances and electric-car purchase grants boost <strong>income/demand</strong> — different tool, different curve. Read which side the payment lands on before drawing. The practice Paper 2 asks for exactly this: “Using a demand and supply diagram, explain the impact of a government subsidy on the market price and quantity of hospital care” [4].</p>
+</div>
+<p class="src">Sources: Outlook Subsidies (aims, outcomes, stakeholder tables, milk example); school sample-answer file (US farm-subsidy 15-marker with full marking notes); Paper 2 QP part (c); IB guide 2.7.</p>
+</div>
+</details>
+</section>
+<!-- ================= FOCUS 2.4 ================= -->
+<section class="block" id="unit-2-4">
+<h2>Unit 2 · Focus 2.4 — Market failure I: common pool resources and negative externalities</h2>
+<p class="lead">One diagram family with four costumes. Get the curve positions right and the welfare triangle does the rest.</p>
+<details class="topic" data-keywords="common pool resources common access resources rivalrous non-excludable tragedy of commons overfishing sustainability ITQs quotas collective self-governance international cooperation" data-title="2.4.1 The meaning of common pool resources" data-unit="Focus 2.4" id="topic-2-4-1">
+<summary><span class="tog"></span><span class="num">2.4.1</span><span class="name">The meaning of common pool resources</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<p><strong>Common pool (common access) resources:</strong> resources that are <strong>rivalrous</strong> (one user's consumption reduces what is left for others) but <strong>non-excludable</strong> (you cannot easily stop people using them): fisheries, groundwater, forests, grazing land, the atmosphere. Compare public goods (2.5.3), which are non-rivalrous <em>and</em> non-excludable — the rivalry is what makes CPRs depletable.</p>
+<p><strong>Tragedy of the commons:</strong> because no one owns the resource and no one pays the full cost of use, each user has an incentive to take more — the resource is over-exploited beyond its sustainable yield. The school's drill case: a fishery's catch falls 60% in twenty years while the number of boats rises — fishing effort exceeds the maximum sustainable yield. Each boat reasons "if I don't take it, someone else will", and the sum of rational private choices is collectively ruinous.</p>
+<p>Unsustainable exploitation acts like a <strong>negative production externality</strong> — private extraction decisions ignore the cost imposed on everyone else and on future users (sustainability link back to 1.1, and the guide's “resource overuse” conceptual understanding).</p>
+<h3>Approaches to managing CPRs</h3>
+<ul>
+<li><strong>Government:</strong> quotas and licences — e.g. individual transferable quotas (ITQs) giving each boat a tradeable right to a fixed annual catch; taxes on extraction; regulation of seasons and equipment.</li>
+<li><strong>Collective self-governance:</strong> user communities set and enforce their own rules — the cooperative alternative to privatisation or state control; works when the community can monitor its own members.</li>
+<li><strong>International cooperation:</strong> for global commons (oceans, atmosphere) — hard because of monitoring and enforcement across borders, and free-riding by non-signatories; sustainability issues are global by nature.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application — the school's drill (Paper 2 pattern)</span>
+<p>Define “common access resource” [2]; explain from an extract why a fishery is vulnerable to the tragedy of the commons [6]; model it as a negative externality with a diagram [4]; <strong>evaluate ITQs versus a total ban</strong> [8] — ITQs preserve livelihoods and give an incentive to trade toward efficient fishers, but need monitoring; a ban restores stocks fastest but destroys income and invites illegal fishing. Criteria: sustainability, livelihoods, enforceability.</p>
+</div>
+<p class="src">Sources: IB guide 2.8 (CPR characteristics, responses, international cooperation); LMS CAR Drill and Practice Q2 (fishery case).</p>
+</div>
+</details>
+<details class="topic" data-keywords="market failure allocative inefficiency socially optimal output MSB MSC MPB MPC external cost external benefit merit demerit goods welfare loss deadweight triangle" data-title="2.4.2 Market failure and externalities: diverging private and social benefits and costs" data-unit="Focus 2.4" id="topic-2-4-2">
+<summary><span class="tog"></span><span class="num">2.4.2</span><span class="name">Market failure and externalities</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Market failure:</strong> the market fails to achieve allocative efficiency — the outcome is <strong>socially undesirable</strong>, community surplus is not maximised, and there is a case for intervention.</p>
+<p><strong>The benchmark:</strong> the socially optimal output is where <strong>MSB = MSC</strong> — marginal social benefit equals marginal social cost — with community surplus maximised. Private decision-makers, though, respond only to private curves:</p>
+<div class="tablewrap">
+<table>
+<tr><th>Situation</th><th>Curves</th><th>Market result</th></tr>
+<tr><td>Negative <strong>production</strong> externality</td><td>MSC = MPC + external cost → <strong>MSC &gt; MPC</strong> (supply side)</td><td>Over-production: Qm &gt; Q*</td></tr>
+<tr><td>Negative <strong>consumption</strong> externality</td><td>MSB = MPB − external cost → <strong>MSB &lt; MPB</strong> (demand side)</td><td>Over-consumption: Qm &gt; Q*</td></tr>
+<tr><td>Positive <strong>production</strong> externality</td><td>MSC = MPC − external benefit → <strong>MSC &lt; MPC</strong></td><td>Under-production: Qm &lt; Q*</td></tr>
+<tr><td>Positive <strong>consumption</strong> externality</td><td>MSB = MPB + external benefit → <strong>MSB &gt; MPB</strong></td><td>Under-consumption: Qm &lt; Q*</td></tr>
+</table>
+</div>
+<ul>
+<li><strong>Merit good:</strong> a good whose consumption creates external benefits — under-consumed in a free market (vaccines, education) — often because of imperfect information too.</li>
+<li><strong>Demerit good:</strong> good considered harmful — over-consumed (tobacco, gambling, sugary drinks).</li>
+<li><strong>Welfare loss:</strong> the deadweight triangle between Q* and Qm — units whose social cost exceeded their social benefit (negative) or whose social benefit exceeded their social cost (positive, unrealised gain).</li>
+</ul>
+<h3>Method: how to attack any externality question</h3>
+<ol>
+<li><strong>Name the sides:</strong> is the external effect created by producing or by consuming the good?</li>
+<li><strong>Name the curves:</strong> production → costs diverge (draw MSC vs MPC); consumption → benefits diverge (draw MSB vs MPB). State which curve sits above and by how much (the vertical gap).</li>
+<li><strong>Compare Qm with Q*:</strong> over-production/consumption (Qm &gt; Q*) or under- (Qm &lt; Q*), with the price comparison.</li>
+<li><strong>Shade and, if HL, compute:</strong> the welfare triangle = ½ × (Qm − Q*) × vertical gap — see the worked example in 2.4.3.</li>
+</ol>
+<p>This four-step skeleton satisfies the diagram [3] and explanation [3] bands of the 15-mark rubric before you have written a single evaluation sentence.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Every externality answer needs the Q* versus Qm comparison in the first three lines: name the curves that diverge, the direction (above/below), and whether the market over- or under-produces. The 15-marker in the school's drill set — “evaluate whether government intervention is always necessary to correct market failure” — wants these four failures compared in one answer.</p>
+</div>
+<p class="src">Sources: IB guide 2.8; coursebook 5.2; LMS positive-externalities activity (MSB = MPB + MEB equation); LMS CAR Drill Q1.</p>
+</div>
+</details>
+<details class="topic" data-keywords="negative production externality MSC MPC pollution steel carbon tax Pigouvian tradable permits legislation regulation welfare loss overproduction measurement HL calculation" data-title="2.4.3 Negative production externalities" data-unit="Focus 2.4" id="topic-2-4-3">
+<summary><span class="tog"></span><span class="num">2.4.3</span><span class="name">Negative production externalities</span><span class="tag">AO2 · AO4 · AO3</span></summary>
+<div class="body">
+<p><strong>Negative production externality:</strong> the <strong>production</strong> process imposes costs on third parties that the producer does not pay — air and water pollution, noise. Since firms consider only their <strong>private costs</strong>, <strong>MSC &gt; MPC</strong> by the marginal external cost (MEC). The demand curve doubles as MPB = MSB.</p>
+<p>Result: the market produces <strong>more</strong> than the social optimum (Qm &gt; Q*) at too low a price — resources are <strong>over-allocated</strong> — and every unit between Q* and Qm costs society more than it benefits it: the <strong>welfare loss triangle</strong>.</p>
+<figure class="diagram">
+<svg aria-label="Negative production externality diagram: MSC above MPC, market equilibrium at higher quantity than the social optimum, welfare loss triangle between them" role="img" viewbox="0 0 760 370">
+<title>Negative production externality with welfare loss</title>
+<line class="svg-line" x1="80" x2="720" y1="330" y2="330"></line>
+<line class="svg-line" x1="80" x2="80" y1="330" y2="20"></line>
+<text class="svg-dim" x="360" y="360">quantity</text>
+<text class="svg-dim" transform="rotate(-90 46 190)" x="46" y="190">price, cost, benefit</text>
+<line class="svg-line" x1="100" x2="600" y1="110" y2="250"></line>
+<text class="svg-green" x="590" y="266">D = MPB = MSB</text>
+<line class="svg-line" x1="100" x2="600" y1="250" y2="110"></line>
+<text class="svg-text" x="606" y="120">MPC = S</text>
+<line class="svg-warn" x1="100" x2="600" y1="180" y2="40"></line>
+<text class="svg-warn" style="fill: var(--warn)" x="606" y="52">MSC</text>
+<circle cx="350" cy="180" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="330" y="198">Qm</text>
+<circle cx="225" cy="145" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="218" y="162">Q*</text>
+<line class="svg-dash" x1="225" x2="225" y1="145" y2="330"></line>
+<line class="svg-dash" x1="350" x2="350" y1="180" y2="330"></line>
+<polygon class="svg-fillw" points="225,145 350,180 350,110"></polygon>
+<text class="svg-dim" x="356" y="150">welfare loss</text>
+<text class="svg-dim" x="120" y="300">MSC &gt; MPC by the external cost</text>
+</svg>
+<figcaption>The market settles where D crosses MPC (Qm), ignoring the external cost; the social optimum is where D crosses MSC (Q*). The triangle between Q* and Qm — above demand, below MSC — is the welfare society loses to over-production.</figcaption>
+</figure>
+<h3>Government responses</h3>
+<ul>
+<li><strong>Indirect (Pigouvian) tax / carbon tax:</strong> shifts MPC up toward MSC; if the tax equals the MEC exactly, the externality is fully internalised. Easiest to administer; revenue can fund green innovation. Problems: measuring the external cost is hard, identifying polluters is hard, and paying does not stop the pollution — only shrinks it.</li>
+<li><strong>Legislation and regulation:</strong> emission limits, bans on methods. Certain and direct, but needs monitoring and enforcement, and ignores differences between firms.</li>
+<li><strong>Tradable permits:</strong> cap total emissions and let firms trade the right to pollute — the market finds the cheapest cuts; needs a credible cap and enforcement.</li>
+<li>Also in the guide's list: education/awareness, international agreements, collective self-governance, direct government provision.</li>
+</ul>
+<h3>(HL) Welfare loss from a diagram — worked (school drill, Paper 3 pattern)</h3>
+<p>Market with a negative production externality: Qd = 1000 − 50P, private Qs = 100P − 200, MEC constant at $3 per unit.</p>
+<ol>
+<li>Free-market equilibrium: 1000 − 50P = 100P − 200 → 150P = 1200 → <strong>P = $8, Q = 600</strong> ✓ (as given).</li>
+<li>MSC = MPC + 3 → supply becomes Qs′ = 100(P − 3) − 200 = 100P − 500 → 1000 − 50P = 100P − 500 → 150P = 1500 → <strong>P = $10, Q = 500</strong> — the socially optimal output.</li>
+<li>Welfare loss = ½ × (Qm − Q*) × MEC = ½ × (600 − 500) × $3 = <strong>$150</strong>.</li>
+</ol>
+<div class="exam">
+<span class="label">Exam traps</span>
+<p>1) MSC sits <strong>above</strong> MPC — a higher social cost means a <em>lower</em> optimal output, so MSC must be up-left of MPC. 2) On the demand side nothing changes: MPB = MSB for a production externality. 3) A Pigouvian tax drawn the same size as the MEC moves MPC exactly onto MSC — say that in the evaluation.</p>
+</div>
+<p class="src">Sources: LMS Negative externalities of production (steel example, responses, exam tips); LMS negative externalities + intervention activity; LMS CAR Drill Q3 (welfare-loss calculation); IB guide 2.8 (HL welfare-loss calculation).</p>
+</div>
+</details>
+<details class="topic" data-keywords="negative consumption externality MSB MPB demerit goods smoking second hand smoke sugary drinks congestion Pigouvian tax legislation regulation negative advertising nudges HL inelastic addictive" data-title="2.4.4 Negative consumption externalities" data-unit="Focus 2.4" id="topic-2-4-4">
+<summary><span class="tog"></span><span class="num">2.4.4</span><span class="name">Negative consumption externalities</span><span class="tag">AO2 · AO4 · AO3</span></summary>
+<div class="body">
+<p><strong>Negative consumption externality:</strong> the <strong>consumption</strong> of a good harms third parties not involved in the transaction — second-hand smoke, vehicle emissions, loud music. Consumers count only their <strong>private benefit</strong>, so <strong>MSB &lt; MPB</strong> by the external cost. Supply is unaffected: MPC = MSC.</p>
+<p>Result: <strong>over-consumption</strong> (Qm &gt; Q*) at too low a price, over-allocation of resources, and a welfare-loss triangle between Q* and Qm. Demerit goods (tobacco, alcohol, gambling, sugary drinks) are the classic cases — often <em>also</em> over-consumed because of imperfect information (a link forward to 2.5.4 and back to 2.1.6).</p>
+<h3>Government responses</h3>
+<ul>
+<li><strong>Indirect (Pigouvian) tax:</strong> raises price, shifts quantity toward Q*. Limits: if demand is inelastic (addiction — cigarettes), quantity barely falls; extreme taxes breed black markets; the harm continues at a lower level.</li>
+<li><strong>Bans and regulation:</strong> smoking bans in public places; uniform packaging; age limits; Paris car-free days and the Dutch 100 km/h motorway limit; sugar-drink portion rules. Costs: enforcement, lost government revenue, industry job losses, perceived loss of personal liberty (voters resist).</li>
+<li><strong>Education / negative advertising:</strong> shifts MPB toward MSB by changing preferences. Cheap, but slow and weak for some groups; funded by tax revenue if needed.</li>
+<li><strong>(HL) Nudges:</strong> choice architecture on the consumption side — display bans, plain packaging as framing, defaults.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>The school's marked 15-marker: “evaluate the effectiveness of command and control regulations in reducing consumption of demerit goods” — model answer drew MPB shifting left (MSB &lt; MPB), used UK gambling, Australian tobacco and Saudi alcohol as RWEs, and evaluated enforcement costs, job losses and personal-liberty objections. Traffic congestion as market failure is the Paper 3 specimen's opening question [4] — third-party time, fuel and pollution costs ignored by drivers.</p>
+</div>
+<div class="warn">
+<span class="label">Diagram trap — from the shared reading</span>
+<p>First decide which side the externality lives on: consumption → the <strong>benefit</strong> curves diverge (MSB below MPB); production → the <strong>cost</strong> curves diverge (MSC above MPC). Drawing the wrong pair is the most common externality error.</p>
+</div>
+<p class="src">Sources: LMS Negative externalities of consumption (cars, cigarettes, responses, congestion-charge note); LMS negative externalities + intervention activity (sugary drinks, HL nudges); school sample-answer file (CAC 15-marker); Paper 3 HL specimen Q2(a)(i).</p>
+</div>
+</details>
+</section>
+<!-- ================= FOCUS 2.5 ================= -->
+<section class="block" id="unit-2-5">
+<h2>Unit 2 · Focus 2.5 — Market failure II: positive externalities, public goods, asymmetric information, equity</h2>
+<p class="lead">Two HL-only topics close the course — asymmetric information and equity — plus the positive-externality mirror and public goods.</p>
+<details class="topic" data-keywords="positive production externality MSC below MPC beekeeping research development training flood defence underproduction potential welfare gain subsidies direct provision EU apiculture" data-title="2.5.1 Positive production externalities" data-unit="Focus 2.5" id="topic-2-5-1">
+<summary><span class="tog"></span><span class="num">2.5.1</span><span class="name">Positive production externalities</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Positive production externality:</strong> the act of <strong>production</strong> creates benefits for third parties that the producer cannot charge for — bee-keeping pollinating neighbouring farms, private R&amp;D spilling over through the economy, employee training that benefits other employers, flood defences protecting everyone downstream. Society's cost is <strong>lower</strong>: <strong>MSC &lt; MPC</strong> (demand side unaffected: MPB = MSB).</p>
+<p>Result: the market <strong>under-produces</strong> (Qm &lt; Q*) — resources are under-allocated — and the unexploited gains between Qm and Q* form the <strong>potential welfare gain</strong> triangle. Every unit not produced between Qm and Q* is worth more to society (MSB) than it would have cost (MSC), so leaving it unmade is a loss the market never notices.</p>
+<h3>Reading the diagram</h3>
+<ul>
+<li>Draw <strong>MPC</strong> as the market supply curve, and <strong>MSC below it</strong> — lower social cost means the social optimum sits to the <em>right</em>.</li>
+<li>The market equilibrium is where D (= MSB) crosses MPC: Qm, at too high a price relative to the social optimum.</li>
+<li>The social optimum Q* is where D crosses MSC; the triangle between the two curves from Qm to Q* is the <strong>potential welfare gain</strong> — the mirror image of the negative-externality welfare loss.</li>
+</ul>
+<h3>Responses</h3>
+<ul>
+<li><strong>Subsidies:</strong> shift MPC down toward MSC — the EU's 2017–19 apiculture budget of €216m paid per beehive is the shared reading's RWE. Limits: hard to estimate the right subsidy; opportunity cost of funds.</li>
+<li><strong>Direct government provision:</strong> the state funds R&amp;D, training or flood defences itself. Limits: cost, possible lack of specialised expertise, crowding out private investment.</li>
+<li>Evaluation line that scores: a subsidy equal to the external benefit moves MPC exactly onto MSC; anything smaller captures only part of the potential welfare gain — say which your diagram shows.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application — the bee puzzle</span>
+<p>The school's inquiry activity: bees are the classic case — the beekeeper sells honey, but crop farmers receive the pollination for free; a Punjab study values pollination at <strong>₹3,399 million</strong>, with about 61% of crops relying on pollinators to varying degrees. Chain for a [4]: production creates external benefit → MSC below MPC → market output below Q* → subsidy shifts supply right, capturing part of the potential welfare gain.</p>
+</div>
+<p class="src">Sources: LMS Positive externalities of production (bee-keeping, UNDP Aral Sea, EU budget); LMS positive externalities activity (Punjab pollination study).</p>
+</div>
+</details>
+<details class="topic" data-keywords="positive consumption externality MSB above MPB merit good vaccine immunisation education underconsumption potential welfare gain subsidy direct provision positive advertising compulsory consumption" data-title="2.5.2 Positive consumption externalities" data-unit="Focus 2.5" id="topic-2-5-2">
+<summary><span class="tog"></span><span class="num">2.5.2</span><span class="name">Positive consumption externalities</span><span class="tag">AO2 · AO4</span></summary>
+<div class="body">
+<p><strong>Positive consumption externality:</strong> <strong>consuming</strong> the good benefits third parties — a vaccinated person protects everyone around them; education raises everyone's productivity and civic life. Consumers count only private benefit, so <strong>MSB &gt; MPB</strong> by the marginal external benefit (supply side unaffected: MPC = MSC). These are the <strong>merit goods</strong>.</p>
+<p>Result: <strong>under-consumption</strong> (Qm &lt; Q*) and a potential welfare gain triangle between Qm and Q*.</p>
+<figure class="diagram">
+<svg aria-label="Positive consumption externality diagram: MSB above MPB, market quantity below the social optimum, potential welfare gain triangle between the curves" role="img" viewbox="0 0 760 370">
+<title>Positive consumption externality with potential welfare gain</title>
+<line class="svg-line" x1="80" x2="720" y1="330" y2="330"></line>
+<line class="svg-line" x1="80" x2="80" y1="330" y2="20"></line>
+<text class="svg-dim" x="360" y="360">quantity</text>
+<text class="svg-dim" transform="rotate(-90 46 190)" x="46" y="190">price, cost, benefit</text>
+<line class="svg-line" x1="100" x2="600" y1="110" y2="250"></line>
+<text class="svg-text" x="606" y="256">MPB = D</text>
+<line class="svg-accent" x1="100" x2="600" y1="40" y2="180"></line>
+<text class="svg-green" x="606" y="188">MSB</text>
+<line class="svg-line" x1="100" x2="600" y1="250" y2="110"></line>
+<text class="svg-text" x="606" y="110">MPC = MSC = S</text>
+<circle cx="350" cy="180" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="344" y="198">Qm</text>
+<circle cx="475" cy="145" fill="var(--ink)" r="4"></circle>
+<text class="svg-dim" x="468" y="162">Q*</text>
+<line class="svg-dash" x1="350" x2="350" y1="180" y2="330"></line>
+<line class="svg-dash" x1="475" x2="475" y1="145" y2="330"></line>
+<polygon class="svg-fill" points="350,180 350,110 475,145"></polygon>
+<text class="svg-dim" x="356" y="105">potential welfare gain</text>
+<text class="svg-dim" x="130" y="300">MSB &gt; MPB by the external benefit</text>
+</svg>
+<figcaption>The market settles at Qm (D × S). Society's optimum is Q* (MSB × S). The triangle between Qm and Q* — below MSB, above MSC — is the welfare society could gain by consuming more (vaccines, education).</figcaption>
+</figure>
+<div class="warn">
+<span class="label">Triangle trap — from the shared reading</span>
+<p>The correct potential-welfare-gain triangle is the one <strong>below the MSB curve and above the MSC curve</strong> between Qm and Q*. Students often shade the mirror triangle above MPB and below MSC — numerically equal with straight lines, but conceptually the wrong story.</p>
+</div>
+<h3>Responses</h3>
+<ul>
+<li><strong>Subsidies</strong> to producers (or consumers): lower price, raise quantity toward Q*. The practice paper's hospital-care subsidy question is exactly this diagram.</li>
+<li><strong>Direct provision</strong> free at the point of use: state schools, public hospitals — pushes consumption further toward Q*; raises questions of fairness, quality and cost.</li>
+<li><strong>Positive advertising</strong> (demand shifts toward MSB) and <strong>legislation</strong> making consumption compulsory (schooling to a set age; some vaccinations).</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application — practice Paper 2 part (a)</span>
+<p>“Define merit good” [2] then “using a cost/benefit diagram, explain the positive externalities of individuals wearing masks” [4]: MSB above MPB (masks protect the wearer <em>and</em> contacts — the text's argument), market at Qm below Q*, with early-pandemic scarcity and uncertainty keeping mask use low. The India immunisation article is your RWE for a vaccination answer.</p>
+</div>
+<p class="src">Sources: LMS Positive externalities of consumption (health-care example, triangle trap); LMS vaccines article (India immunisation); LMS positive externalities activity; Paper 2 QP part (a).</p>
+</div>
+</details>
+<details class="topic" data-keywords="public goods non-rivalrous non-excludable free rider problem under-provision direct provision contracting out street lighting defence lighthouse" data-title="2.5.3 Market failure and public goods" data-unit="Focus 2.5" id="topic-2-5-3">
+<summary><span class="tog"></span><span class="num">2.5.3</span><span class="name">Market failure and public goods</span><span class="tag">AO2 · AO3</span></summary>
+<div class="body">
+<p><strong>Public good:</strong> a good that is both <strong>non-rivalrous</strong> (one person's consumption does not reduce availability for others) and <strong>non-excludable</strong> (people cannot be prevented from consuming it): street lighting, national defence, lighthouses, flood barriers, clean air policy. Neither property alone is enough — the definition needs both, and a [2]-mark define should state both.</p>
+<h3>The free rider problem → market failure</h3>
+<p>Because you cannot exclude non-payers, no firm can collect enough revenue — everyone hopes someone else pays, so <strong>no one pays</strong>. The private market <strong>under-provides</strong> (or provides nothing at all) even though total benefit exceeds total cost: quantity sits far below Q*, price cannot form, and allocative efficiency fails. This is the purest market failure in the syllabus — the market does not just misprice the good, it barely supplies it.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Good</th><th>Rivalrous?</th><th>Excludable?</th><th>Category</th></tr>
+<tr><td>Ice cream</td><td>Yes</td><td>Yes</td><td>Private good — markets fine</td></tr>
+<tr><td>Fishery</td><td>Yes</td><td>No</td><td>Common pool resource (2.4.1)</td></tr>
+<tr><td>Cinema seat</td><td>No (while empty)</td><td>Yes</td><td>Club-like — markets can work</td></tr>
+<tr><td>National defence</td><td>No</td><td>No</td><td><strong>Public good</strong></td></tr>
+</table>
+</div>
+<p>The table is also your evaluation guard-rail: few real goods are <em>purely</em> public — roads congest (become rivalrous) and can be tolled (become excludable). Saying “approximately a public good” with a reason shows the judgement AO3 rewards.</p>
+<h3>Responses</h3>
+<ul>
+<li><strong>Direct provision</strong> by government, funded from taxation (the NHS/state-school link from 2.3.1) — taxation solves the free-rider problem by making payment compulsory.</li>
+<li><strong>Contracting out</strong> to private firms: the state pays, the firm delivers — efficiency gains possible, but quality monitoring is needed and the state still funds it.</li>
+</ul>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>A [2] define needs both properties with one example. In essays, pair public goods with the free rider logic — “no revenue → no supply → state provision” — and evaluate: which goods are <em>purely</em> public is contested, and direct provision raises questions of efficiency and crowding out.</p>
+</div>
+<p class="src">Sources: IB guide 2.9; coursebook 6.3; Outlook Direct provision of services (state provision examples).</p>
+</div>
+</details>
+<details class="topic" data-keywords="HL asymmetric information imperfect information adverse selection lemons used cars insurance moral hazard signalling screening disclosure warranties regulation information provision" data-title="2.5.4 Asymmetric information (HL only)" data-unit="Focus 2.5" id="topic-2-5-4">
+<summary><span class="tog"></span><span class="num">2.5.4</span><span class="name">Asymmetric information</span><span class="tag">HL only</span></summary>
+<div class="body">
+<p><strong>Asymmetric information (imperfect information):</strong> one party to a transaction — buyer or seller — has <strong>less information</strong> than the other about the product's quality or the risks involved. The market cannot then reach the allocatively efficient price and output.</p>
+<h3>Adverse selection — the hidden-characteristics problem (before the contract)</h3>
+<ul>
+<li><strong>Used cars (the “lemons” case):</strong> the seller knows the car's quality; the buyer does not, and will only pay an average-quality price. Owners of good cars withdraw → mainly lemons remain → price falls further → too few good cars are traded: both price and output below the social optimum. Explains why dealerships exist — they sell guarantees with the car.</li>
+<li><strong>Private health insurance (the shared reading's mirror case):</strong> now the <em>buyer</em> knows more — the applicant knows their health; the insurer does not. Fearing the worst, insurers price above the socially optimal premium: healthy customers drop out, risky ones are refused → coverage below the optimum.</li>
+</ul>
+<h3>Moral hazard — the hidden-action problem (after the contract)</h3>
+<p>Once insured, people change behaviour: the school's drill case — after buying cover, policyholders visit hospitals more and choose expensive treatments because insurance pays, pushing premiums up for everyone. Same logic in lending (borrowers take bigger risks once funded).</p>
+<h3>Responses</h3>
+<div class="tablewrap">
+<table>
+<tr><th>Government responses</th><th>Private (market) responses</th></tr>
+<tr><td>Legislation and regulation: compulsory disclosure of pre-existing conditions; clear policy information; penalties for fraudulent claims; monitoring of claims.</td><td><strong>Signalling</strong> (the informed side proves itself): warranties, branding, certification.</td></tr>
+<tr><td>Provision of information: public health data, credit registries.</td><td><strong>Screening</strong> (the uninformed side filters): deductibles, no-claims bonuses, credit checks.</td></tr>
+</table>
+</div>
+<div class="exam">
+<span class="label">Exam application — the teacher's own questions</span>
+<p>the teacher's 6 Nov 2026 class mail and the drill set the question style: “Why might insurers charge higher premiums when they cannot distinguish high-risk from low-risk customers?” (adverse selection); “Why might banks be reluctant to lend without creditworthiness information?”; “How do Amazon-style ratings reduce information asymmetry — and what do fake reviews do to that fix?” For the evaluation: can signalling and screening solve this <em>without</em> government — and can regulation ever make things worse (compliance costs, small firms)?</p>
+</div>
+<p class="src">Sources: LMS Adverse selection (used cars, medical insurance diagrams); LMS asymmetric information drill (health-insurance case); Outlook Humanoid class questions (the teacher, 6 Nov 2026); IB guide 2.10.</p>
+</div>
+</details>
+<details class="topic" data-keywords="HL equity equality income wealth distribution free market inequality circular flow intervention progressive taxation transfers market failure value judgment" data-title="2.5.5 Equity in the distribution of income and wealth (HL only)" data-unit="Focus 2.5" id="topic-2-5-5">
+<summary><span class="tog"></span><span class="num">2.5.5</span><span class="name">Equity in the distribution of income and wealth</span><span class="tag">HL only</span></summary>
+<div class="body">
+<p><strong>Why free markets produce inequality:</strong> in the circular flow (1.3), households earn income by selling their factors of production. Factor rewards — rent, wages, interest, profit — depend on <strong>what you own and how scarce your skills are</strong>. Those owning little land, capital or scarce labour earn little; the price mechanism answers “for whom?” by <strong>ability to pay</strong>, not by need. Compounding this, wealth (owned assets) generates further income and passes between generations, so gaps can widen over time — the circular flow diagram in the guide marks exactly where this shows up: the factor-income loop from firms back to households.</p>
+<h3>Equity vs equality</h3>
+<p><strong>Equality</strong> = identical shares. <strong>Equity</strong> = a distribution considered <strong>fair</strong> — a normative, value-laden judgement (link back to 1.4). Markets may be perfectly <em>efficient</em> and deeply <em>inequitable</em>: efficiency and equity are separate judgements, and societies trade them off. Note also that inequality in <strong>income</strong> (a flow, per period) and inequality in <strong>wealth</strong> (a stock of assets) reinforce each other.</p>
+<h3>Inability to achieve equity as market failure</h3>
+<p>The guide frames this as the fourth HL market failure: alongside externalities, public goods and asymmetric information, the market's distributional outcome can violate society's fairness norms — a <strong>rationale for intervention</strong> such as progressive taxation and transfer payments (which also appear in 2.3.1's “promote equity” aim). The evaluation is the efficiency–equity trade-off: redistribution may dull incentives to work and invest, so any policy recommendation must weigh fairness gains against output costs. Note the boundary: measurement tools such as the Lorenz curve and Gini coefficient belong to the later development-economics units and are <em>not</em> required for this section.</p>
+<div class="exam">
+<span class="label">Exam application</span>
+<p>Paper 3's specimen used Gini data in its inequality recommendation question — the format (data → recommend a policy → evaluate) transfers, but the theory you need is here: circular-flow explanation of inequality, equity vs equality, and intervention trade-offs (redistribution may dull incentives — the efficiency–equity trade-off).</p>
+</div>
+<p class="src">Sources: IB guide 2.12 (free-market inequality, circular flow diagram, HL only); coursebook 6.5; Paper 3 HL specimen (inequality policy question).</p>
+</div>
+</details>
+</section>
+<!-- ================= TOOLKIT ================= -->
+<section class="block" id="formulae">
+<h2>Formula / calculation sheet</h2>
+<p class="lead">Every calculation in scope. (HL) rows are HL-only requirements — but you sit HL, so learn them all. Show formula, substitution, working, units, 2 dp.</p>
+<div class="tablewrap">
+<table>
+<tr><th>Measure</th><th>Formula</th><th>Watch out</th></tr>
+<tr><td>Percentage change</td><td>(new − original) ÷ original × 100</td><td>Always divide by the ORIGINAL value.</td></tr>
+<tr><td>PED</td><td>%ΔQd ÷ %ΔP</td><td>Negative; classify by absolute value. |PED|&lt;1 inelastic, =1 unitary, &gt;1 elastic.</td></tr>
+<tr><td>YED</td><td>%ΔQd ÷ %Δincome</td><td>Sign first (normal/inferior), then size (&gt;1 luxury, 0–1 necessity).</td></tr>
+<tr><td>PES</td><td>%ΔQs ÷ %ΔP</td><td>Normally positive.</td></tr>
+<tr><td>Total revenue</td><td>P × Q</td><td>PED &lt; 1: price ↑ → TR ↑. PED &gt; 1: price ↑ → TR ↓.</td></tr>
+<tr><td>(HL) Consumer surplus</td><td>½ × Qe × (demand-axis intercept − Pe)</td><td>Triangle below demand, above price. State units.</td></tr>
+<tr><td>(HL) Producer surplus</td><td>½ × Qe × (Pe − supply-axis intercept)</td><td>Triangle above supply, below price.</td></tr>
+<tr><td>(HL) Tax revenue to government</td><td>(Pc − Pp) × Qt</td><td>Quantity AFTER the tax.</td></tr>
+<tr><td>(HL) Cost of a subsidy</td><td>(Pp − Pc) × Qsb</td><td>Pp = Pc + subsidy per unit.</td></tr>
+<tr><td>(HL) Shortage at a ceiling</td><td>Qd − Qs at Pmax</td><td>A distance, not an area. Quantity traded = Qs.</td></tr>
+<tr><td>(HL) Surplus at a floor</td><td>Qs − Qd at Pmin</td><td>Quantity traded = Qd (unless the government buys the surplus).</td></tr>
+<tr><td>(HL) Welfare (deadweight) loss</td><td>½ × (Qm − Q*) × vertical gap between the curves</td><td>Gap = MEC for a constant external cost; sign matters only for the story, not the area.</td></tr>
+<tr><td>Externality identities</td><td>MSB = MPB ± external benefit/cost; MSC = MPC ± external cost/benefit</td><td>Negative production: MSC &gt; MPC. Positive consumption: MSB &gt; MPB.</td></tr>
+<tr><td>(HL) Equilibrium from equations</td><td>Set Qd = Qs and solve; with a tax: set Qd = Qs(with tax); with an externality: set Qd = MSC</td><td>Show the algebra — “show that” questions give full method marks.</td></tr>
+</table>
+</div>
+<p class="src">Sources: IB guide syllabus calculations column; Hoang Quantitative Skills Workbook; school CAR drill Q3; school readings' worked cases.</p>
+</section>
+<section class="block" id="diagrams">
+<h2>Diagram bank — what each sketch must show</h2>
+<div class="tablewrap">
+<table>
+<tr><th>Diagram</th><th>Non-negotiable labels</th></tr>
+<tr><td>Market equilibrium</td><td>Title; P on y-axis, Q on x-axis; D and S; Pe and Qe; arrows for excess demand/supply when shifted.</td></tr>
+<tr><td>Surpluses (HL)</td><td>CS triangle under D above Pe; PS triangle above S below Pe; “community surplus” = CS + PS.</td></tr>
+<tr><td>PED shapes</td><td>Steep = inelastic, flat = elastic; (HL) unitary at the midpoint of a straight-line D; revenue rectangles if asked about TR.</td></tr>
+<tr><td>Price ceiling</td><td>Pmax below Pe; Q1 (supplied) and Q2 (demanded); shortage arrow; welfare-loss triangle.</td></tr>
+<tr><td>Price floor</td><td>Pmin above Pe; Q1 (demanded) and Q2 (supplied); surplus arrow; welfare-loss triangle.</td></tr>
+<tr><td>Indirect tax</td><td>S1 and S2 = S1 + tax (parallel for specific); Pc and Pp; Qt; revenue rectangle; welfare-loss triangle.</td></tr>
+<tr><td>Subsidy</td><td>S1 and S2 = S1 + subsidy; Pc and Pp; Qsb; cost rectangle; welfare-loss triangle.</td></tr>
+<tr><td>Negative externality (production)</td><td>MPC and MSC above it; D = MPB = MSB; Qm &gt; Q*; welfare-loss triangle between.</td></tr>
+<tr><td>Negative externality (consumption)</td><td>MPB and MSB below it; S = MPC = MSC; Qm &gt; Q*; welfare-loss triangle.</td></tr>
+<tr><td>Positive externality (production)</td><td>MPC and MSC below it; MPB = MSB; Qm &lt; Q*; potential welfare gain.</td></tr>
+<tr><td>Positive externality (consumption)</td><td>MPB and MSB above it; MPC = MSC; Qm &lt; Q*; potential welfare gain below MSB, above MSC.</td></tr>
+<tr><td>PPC</td><td>Two goods on the axes; points on/inside/outside; bowed shape for rising opportunity cost; arrow for the shift.</td></tr>
+<tr><td>Circular flow</td><td>Households ↔ firms; real and money flows; leakages (S, T, M) and injections (I, G, X).</td></tr>
+</table>
+</div>
+<div class="callout">
+<span class="label">Diagram craft (marks are lost here)</span>
+<p>Ruler-straight lines; label every axis and curve; give equilibrium/controlled points letters (Pe, Qe, Pmax…) and <strong>refer to those letters in your writing</strong> — “the tax shifts supply from S1 to S2, price rises to Pc…” The shared readings insist: colours are not available in exams, so letters carry your explanation.</p>
+</div>
+</section>
+<section class="block" id="sources">
+<h2>Sources &amp; how this was built</h2>
+<ul>
+<li><strong>Official scope:</strong> <em>Grade 11 HYE Syllabus Focus (Final) 2026–27</em> (Economics rows: P2 “25m except the 15-marker, 1 hour”; P3 “HL 30m, one question, 55 minutes”; Unit 1 bullets; Unit 2 focus topics 2.1–2.5 with HL-only tags) and the <em>HYE Timetable</em> (Fri 11 Dec 2026, Economics HL P2+P3, 08:30–10:25).</li>
+<li><strong>Guides:</strong> IB <em>Economics guide</em> — <code>LMS_economics-guide-2024.pdf</code> (published Feb 2020, updated Oct 2022; micro numbered 2.1–2.12, HL-only markers, AOs and command terms, Paper 3 format) — the same text as <code>Core_Eco Guide.pdf</code>. An older copy (<code>02 Economics Guide (Feb 2020)</code>, first assessment 2022) also sits in the folder; the HYE focus wording matches the 2024 guide.</li>
+<li><strong>Textbook:</strong> <em>Economics for the IB Diploma Coursebook</em> (<code>LMS_Economics Textbook (OCR).pdf</code>) — sections 1.1–1.5, 2.1–2.6, 3.1–3.4, 4.1–4.4, 5.1–5.4, 6.1–6.5. Its section titles are the school sheet's bullets.</li>
+<li><strong>LMS teaching materials:</strong> PED / YED / PES readings and tasks (<code>Micro - Elasticity</code> folder); negative externalities of production and consumption; positive externalities of production and consumption; <code>negative externalities and intervention</code> activity (12–16 Oct); <code>positive externalities</code> activity (26–30 Oct); <code>Adverse selection</code>; <code>asymmetric information drill</code>; <code>CAR Drill and Practice</code> (market-failure question patterns); <code>Marker equilibrium reading task</code> (fruit-bowl market); <code>ppc material to read</code>; <code>Economic_Thought_Short_Notes</code>; vaccines (DD News) and bee-renting (Times of India) articles.</li>
+<li><strong>Outlook-shared files:</strong> <code>Price controls</code>; <code>Indirect taxes</code>; <code>Subsidies</code>; <code>Direct provision of services</code>; <code>Engel Curve</code>; <code>Paper 2 QP</code> (US healthcare, format model); <code>Sample answer grade 11</code> (marked 10- and 15-mark rubrics, DEEDE tip, RWE bank); <code>Economics_paper_3__HL</code> (May 2022 IB specimen — format model); <em>Economics: Quantitative Skills Workbook</em> (Paul Hoang, Hodder 2021 — worked CS/PS, PED/YED, floor/ceiling and tax calculations).</li>
+<li><strong>Mail:</strong> the teacher &lt;madhuri.mishra@indusschool.com&gt;, <strong>6 Nov 2026</strong> — “Humanoid class (asymmetric information discussion questions)”. School-mail search beyond the repo was unavailable during this build; the LMS/Outlook files above were already mirrored locally (see <code>Direct_Resources/INDEX.md</code>).</li>
+</ul>
+<div class="warn">
+<span class="label">Confirm with your teacher</span>
+<p>1) <strong>Paper 3 timing</strong> — the school sheet says 55 minutes for one 30-mark question; the official IB format (2024 guide) is two 30-mark questions in 1 hr 45, and the shared May 2022 specimen is one question in 1 hour. Practise to the school's 55 minutes. 2) <strong>Market power</strong> (monopoly etc.) is HL in the guide and in your textbook, but is <em>not</em> on the HYE focus sheet — it is excluded here; worth one confirmation. 3) The workbook contains extra HL chapters (trade, monopoly) that are out of scope for this exam.</p>
+</div>
+</section>
+
+</main>
+  </div>
+</section>
+
+<section class="view" id="v-formulas" aria-labelledby="t-formulas">
+  <h2 style="margin-bottom:10px">Formula booklet</h2>
+  <div class="blinks" id="fblinks"></div>
+  <div class="fsheet"><h2 style="margin-bottom:4px">Typed sheet</h2><p class="soft" style="margin:0 0 6px">The formulas that matter for DP1, typeset. Check them against the booklet.</p><div class="notes" id="fsheet"><section class="block"><h2>Microeconomics</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th><th>Reading it</th></tr>
+<tr><td>Price elasticity of demand</td><td>\(PED=\dfrac{\%\Delta Q_d}{\%\Delta P}\)</td><td>\(|PED|&gt;1\) elastic, \(&lt;1\) inelastic; always negative, usually quoted as a positive number</td></tr>
+<tr><td>Income elasticity of demand</td><td>\(YED=\dfrac{\%\Delta Q_d}{\%\Delta Y}\)</td><td>\(&lt;0\) inferior; \(0\)–\(1\) normal necessity; \(&gt;1\) normal luxury</td></tr>
+<tr><td>Price elasticity of supply</td><td>\(PES=\dfrac{\%\Delta Q_s}{\%\Delta P}\)</td><td>\(&gt;1\) elastic, \(&lt;1\) inelastic</td></tr>
+<tr><td>Percentage change</td><td>\(\dfrac{\text{new}-\text{old}}{\text{old}}\times100\)</td><td></td></tr>
+<tr><td>Total revenue</td><td>\(TR=P\times Q\)</td><td>with elastic demand, a price cut raises TR</td></tr>
+<tr><td>Linear demand / supply (HL)</td><td>\(Q_d=a-bP\), \(Q_s=c+dP\)</td><td>equilibrium where \(Q_d=Q_s\)</td></tr>
+<tr><td>Tax revenue</td><td>\(\text{tax per unit}\times Q_{\text{after tax}}\)</td><td>split into consumer and producer incidence</td></tr>
+<tr><td>Subsidy cost</td><td>\(\text{subsidy per unit}\times Q_{\text{after subsidy}}\)</td><td></td></tr>
+<tr><td>Consumer / producer surplus</td><td>area of the triangle \(=\tfrac12\times\text{base}\times\text{height}\)</td><td>read off the diagram</td></tr>
+</table></div></section>
+<section class="block"><h2>Later units (not in a typical half-year)</h2><div class="tablewrap"><table>
+<tr><th>Item</th><th>Formula</th></tr>
+<tr><td>Multiplier</td><td>\(\dfrac{1}{1-MPC}=\dfrac{1}{MPS+MPT+MPM}\)</td></tr>
+<tr><td>Real GDP</td><td>\(\dfrac{\text{nominal GDP}}{\text{price deflator}}\times100\)</td></tr>
+<tr><td>Inflation rate</td><td>\(\dfrac{CPI_{\text{new}}-CPI_{\text{old}}}{CPI_{\text{old}}}\times100\)</td></tr>
+<tr><td>Unemployment rate</td><td>\(\dfrac{\text{unemployed}}{\text{labour force}}\times100\)</td></tr>
+</table></div><p class="src">IB Economics has no official formula booklet: learn these.</p></section>
+</div></div>
+</section>
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "econ", "units": [{"name": "Unit 01 //Introduction to Economics", "topics": [{"num": "1.1", "name": "Understanding the nature of economics", "tag": "", "items": [["1.1.1", "Economics as a social science — microeconomics and macroeconomics as its two levels"], ["1.1.2", "The nine central concepts — scarcity, choice, efficiency, equity, economic well-being, sustainability, change, interdependence, intervention"], ["1.1.3", "The economic problem — unlimited wants and needs met by limited resources; scarcity and sustainability"], ["1.1.4", "Factors of production — land, labour, capital and entrepreneurship"], ["1.1.5", "Opportunity cost — the value of the next best alternative given up; free goods"]]}, {"num": "1.2", "name": "The three basic economic questions", "tag": "", "items": [["1.2.1", "What and how much to produce — resource allocation"], ["1.2.2", "How to produce — the choice of production method"], ["1.2.3", "For whom to produce — output and income distribution"], ["1.2.4", "Economic systems — free market, planned and mixed economies; market versus government intervention"]]}, {"num": "1.3", "name": "Understanding the world by use of models", "tag": "", "items": [["1.3.1", "Economic models — simplified representations of complex reality built on assumptions; ceteris paribus"], ["1.3.2", "The production possibilities curve — assumptions; scarcity, choice, opportunity cost, productive efficiency"], ["1.3.3", "The PPC — constant versus increasing opportunity cost"], ["1.3.4", "The PPC — points inside (unemployment of resources), on (efficiency) and outside (unattainable)"], ["1.3.5", "The PPC — actual growth versus growth in production possibilities"], ["1.3.6", "The circular flow of income — decision-makers, real and money flows; leakages and injections"]]}, {"num": "1.4", "name": "The method of economics", "tag": "", "items": [["1.4.1", "Positive economics — the use of logic, hypotheses, models and empirical evidence; refutation"], ["1.4.2", "Normative economics — value judgments in policy-making"], ["1.4.3", "Equity versus equality — the meaning of each and why the distinction matters"]]}, {"num": "1.5", "name": "A brief history of economic thought", "tag": "", "items": [["1.5.1", "Adam Smith and laissez-faire — the invisible hand (18th century)"], ["1.5.2", "Classical and neoclassical economics — utility, the concept of the margin, Say's law, the marginal revolution"], ["1.5.3", "Marx's critique of classical economic thought — socialism"], ["1.5.4", "The Keynesian revolution — the rise of macroeconomic policy (20th century)"], ["1.5.5", "The monetarist / new-classical counter-revolution — Hayek and Friedman"], ["1.5.6", "21st-century economics — behavioural economics, sustainability and the circular economy"]]}]}, {"name": "Unit 02 //Microeconomics", "topics": [{"num": "2.1.1", "name": "Introduction to competitive markets", "tag": "", "items": [["2.1.1.1", "Markets — buyers and sellers of goods, services and factors of production"], ["2.1.1.2", "Competitive markets — many buyers and sellers; price determined by demand and supply"]]}, {"num": "2.1.2", "name": "Demand", "tag": "", "items": [["2.1.2.1", "The law of demand — inverse relationship between price and quantity demanded; the demand curve; individual versus market demand"], ["2.1.2.2", "Non-price determinants of demand — income, tastes and preferences, future price expectations, prices of substitutes and complements, number of consumers"], ["2.1.2.3", "Movements along the demand curve versus shifts of the demand curve"], ["2.1.2.4", "(HL) Assumptions behind the law of demand — the income and substitution effects; the law of diminishing marginal utility"]]}, {"num": "2.1.3", "name": "Supply", "tag": "", "items": [["2.1.3.1", "The law of supply — price and quantity supplied; the supply curve; individual versus market supply"], ["2.1.3.2", "Non-price determinants of supply — costs of factors of production, joint and competitive supply, indirect taxes and subsidies, technology, future price expectations, number of firms"], ["2.1.3.3", "Movements along the supply curve versus shifts of the supply curve"], ["2.1.3.4", "(HL) Assumptions behind the law of supply — the law of diminishing marginal returns; increasing marginal costs"]]}, {"num": "2.1.4", "name": "Competitive market equilibrium: demand and supply", "tag": "", "items": [["2.1.4.1", "Market equilibrium — equilibrium price and quantity where demand equals supply"], ["2.1.4.2", "Excess demand (shortage) and excess supply (surplus) — how price adjusts to restore equilibrium"], ["2.1.4.3", "Shifting demand and/or supply to a new equilibrium — including simultaneous shifts"], ["2.1.4.4", "Consumer surplus — the gap between what consumers are willing to pay and what they actually pay"], ["2.1.4.5", "Producer surplus — the gap between the price received and the minimum acceptable price"]]}, {"num": "2.1.5", "name": "The role of the price mechanism and market efficiency", "tag": "", "items": [["2.1.5.1", "The price mechanism — the signalling and incentive functions"], ["2.1.5.2", "The rationing function of prices"], ["2.1.5.3", "Resource allocation through the price mechanism"], ["2.1.5.4", "Market efficiency — social (community) surplus maximised at equilibrium; allocative efficiency where MB = MC"]]}, {"num": "2.1.6", "name": "Critique of the maximising behaviour of consumers and producers", "tag": "HL only", "items": [["2.1.6.1", "Rational consumer choice — assumptions of utility maximisation, perfect information and self-interest"], ["2.1.6.2", "Limitations of the assumptions — biases: rule of thumb, anchoring and framing, availability"], ["2.1.6.3", "Bounded rationality, bounded self-control and bounded selfishness; imperfect information"], ["2.1.6.4", "Behavioural economics in action — choice architecture: default, restricted and mandated choices; nudge theory"], ["2.1.6.5", "Business objectives — profit maximisation as the traditional assumption"], ["2.1.6.6", "Alternative business objectives — corporate social responsibility, market share, satisficing, growth"]]}, {"num": "2.2.1", "name": "Price elasticity of demand (PED)", "tag": "", "items": [["2.2.1.1", "PED — definition and formula; interpretation of the value (absolute value)"], ["2.2.1.2", "Degrees of PED — the theoretical range of values; (HL) PED along a straight-line demand curve"], ["2.2.1.3", "Determinants of PED — number and closeness of substitutes, degree of necessity, proportion of income spent, time"], ["2.2.1.4", "PED and total revenue — the effect of a price change when demand is elastic versus inelastic"], ["2.2.1.5", "Importance of PED for firms and government decision-making; (HL) why PED for primary commodities is lower than for manufactured products"]]}, {"num": "2.2.2", "name": "Income elasticity of demand (YED)", "tag": "", "items": [["2.2.2.1", "YED — definition and formula; significance of the sign"], ["2.2.2.2", "Normal goods (YED > 0) versus inferior goods (YED < 0)"], ["2.2.2.3", "Income elastic versus income inelastic demand — services and luxuries versus necessities; the Engel curve"], ["2.2.2.4", "(HL) Importance of YED — for firms and for the sectoral structure of the economy"]]}, {"num": "2.2.3", "name": "Price elasticity of supply (PES)", "tag": "", "items": [["2.2.3.1", "PES — definition and formula; interpretation of the value"], ["2.2.3.2", "Degrees of PES — the theoretical range of values"], ["2.2.3.3", "Determinants of PES — time, mobility of factors of production, unused capacity, ability to store, rate at which costs increase"], ["2.2.3.4", "(HL) Why PES for primary commodities is lower than for manufactured products"]]}, {"num": "2.3.1", "name": "Government intervention in markets", "tag": "", "items": [["2.3.1.1", "Reasons for government intervention — earn revenue, support firms, support low-income households, influence production and consumption, correct market failure, promote equity"], ["2.3.1.2", "Main forms of intervention — price controls, indirect taxes, subsidies, direct provision, legislation and regulation; (HL) consumer nudges"], ["2.3.1.3", "Consequences of intervention for markets and stakeholders"]]}, {"num": "2.3.2", "name": "Price controls", "tag": "", "items": [["2.3.2.1", "Price ceilings (maximum prices) — aims; set below the equilibrium price"], ["2.3.2.2", "Consequences of price ceilings — shortages, non-price rationing, parallel (black) markets, welfare loss"], ["2.3.2.3", "Price floors (minimum prices) — aims; set above the equilibrium price"], ["2.3.2.4", "Consequences of price floors — surpluses, disposal of the surplus, firm inefficiency, welfare loss"], ["2.3.2.5", "Stakeholder effects of price controls — consumers, producers, workers, government"], ["2.3.2.6", "Further intervention to make controls work — subsidies, direct government provision, government purchase of the surplus"]]}, {"num": "2.3.3", "name": "Indirect taxes", "tag": "", "items": [["2.3.3.1", "Indirect taxes — specific and ad valorem (percentage); aims of imposing them"], ["2.3.3.2", "Effect on the supply curve — upward shift by the amount of the tax"], ["2.3.3.3", "Market outcomes — higher consumer price, lower quantity; tax incidence shared between consumers and producers"], ["2.3.3.4", "Stakeholder effects — consumers, producers, government revenue, workers"], ["2.3.3.5", "Effects on consumer and producer surplus — welfare (deadweight) loss"]]}, {"num": "2.3.4", "name": "Subsidies", "tag": "", "items": [["2.3.4.1", "Subsidies — per-unit payments to producers; aims of granting them"], ["2.3.4.2", "Market outcomes — supply shifts right/down; lower consumer price, higher quantity"], ["2.3.4.3", "Stakeholder effects — consumers and producers gain; government cost and opportunity cost; employment"], ["2.3.4.4", "Welfare effects — over-allocation of resources and welfare loss; evaluation of subsidies"]]}, {"num": "2.4.1", "name": "The meaning of common pool resources", "tag": "", "items": [["2.4.1.1", "Common pool (common access) resources — rivalrous but non-excludable; examples"], ["2.4.1.2", "The tragedy of the commons — overuse and unsustainable exploitation"], ["2.4.1.3", "Managing common pool resources — government intervention, collective self-governance, international cooperation"]]}, {"num": "2.4.2", "name": "Market failure and externalities: diverging private and social benefits and costs", "tag": "", "items": [["2.4.2.1", "Market failure — markets fail to achieve allocative efficiency; socially undesirable outcomes"], ["2.4.2.2", "The socially optimal output — MSB = MSC; community surplus maximised"], ["2.4.2.3", "Diverging private and social benefits and costs — external benefits and external costs"], ["2.4.2.4", "Merit goods and demerit goods"], ["2.4.2.5", "Welfare loss — the deadweight-loss triangle from over- or under-allocation"]]}, {"num": "2.4.3", "name": "Negative production externalities", "tag": "", "items": [["2.4.3.1", "Negative production externalities — MSC > MPC; examples such as air and water pollution"], ["2.4.3.2", "Diagram — over-production and welfare loss between the market output and the social optimum; (HL) welfare loss from a diagram"], ["2.4.3.3", "Government responses — indirect (Pigouvian) and carbon taxes, legislation and regulation, tradable permits"], ["2.4.3.4", "Strengths and limitations of the responses — measurement of external costs, effectiveness, stakeholder consequences"]]}, {"num": "2.4.4", "name": "Negative consumption externalities", "tag": "", "items": [["2.4.4.1", "Negative consumption externalities — MSB < MPB; demerit goods such as tobacco and sugary drinks"], ["2.4.4.2", "Diagram — over-consumption and welfare loss between the market output and the social optimum"], ["2.4.4.3", "Government responses — indirect (Pigouvian) taxes, legislation and regulation, education and negative advertising; (HL) nudges"], ["2.4.4.4", "Strengths and limitations — inelastic demand for addictive goods, enforcement costs, black markets"]]}, {"num": "2.5.1", "name": "Positive production externalities", "tag": "", "items": [["2.5.1.1", "Positive production externalities — MSC < MPC; examples such as bee-keeping, R&D and training"], ["2.5.1.2", "Diagram — under-production and potential welfare gain"], ["2.5.1.3", "Government responses — subsidies and direct provision; their limitations"]]}, {"num": "2.5.2", "name": "Positive consumption externalities", "tag": "", "items": [["2.5.2.1", "Positive consumption externalities — MSB > MPB; merit goods such as vaccines and education"], ["2.5.2.2", "Diagram — under-consumption and potential welfare gain"], ["2.5.2.3", "Government responses — subsidies, direct provision, positive advertising, compulsory consumption"]]}, {"num": "2.5.3", "name": "Market failure and public goods", "tag": "", "items": [["2.5.3.1", "Public goods — non-rivalrous and non-excludable; examples"], ["2.5.3.2", "The free rider problem"], ["2.5.3.3", "Why the market under-provides public goods"], ["2.5.3.4", "Government responses — direct provision; contracting out to the private sector"]]}, {"num": "2.5.4", "name": "Asymmetric information", "tag": "HL only", "items": [["2.5.4.1", "Asymmetric information — one party knows more than the other; imperfect information"], ["2.5.4.2", "Adverse selection — the lemons problem; hidden characteristics before a contract"], ["2.5.4.3", "Moral hazard — behaviour changes after a contract; insurance and lending"], ["2.5.4.4", "Responses — government legislation, regulation and information provision; private signalling and screening"]]}, {"num": "2.5.5", "name": "Equity in the distribution of income and wealth", "tag": "HL only", "items": [["2.5.5.1", "Why free-market outcomes may produce unequal income and wealth — the circular flow illustration"], ["2.5.5.2", "Equity versus equality — distribution as a value judgment"], ["2.5.5.3", "The market's inability to achieve equity as market failure — the rationale for intervention"]]}]}, {"name": "Toolkit //Calculations · Diagrams · Answer Frames", "topics": [{"num": "★", "name": "Calculations · Diagrams · Answer Frames", "tag": "", "items": [["tool.ped", "PED — %ΔQd ÷ %ΔP; run it forwards from data and backwards to find price, quantity or total revenue"], ["tool.yed", "YED — %ΔQd ÷ %Δincome; the sign names the good (normal/inferior), the size names the response"], ["tool.pes", "PES — %Δs ÷ %ΔP"], ["tool.surplus", "(HL) Consumer and producer surplus from a diagram — CS: triangle below demand, above price; PS: triangle above supply, below price"], ["tool.tax-calc", "(HL) Indirect tax calculations — government revenue (Pc − Pp) × Qt; incidence; consumer and producer losses"], ["tool.subsidy-calc", "(HL) Subsidy calculations — government cost (Pp − Pc) × Qsb; gains to consumers and producers"], ["tool.controls-calc", "(HL) Price ceiling/floor calculations — shortage or surplus distance at the controlled price; new surplus areas; welfare loss"], ["tool.welfare-calc", "(HL) Welfare loss from a diagram — deadweight-loss triangle: ½ × (Qm − Q*) × the vertical gap between the curves"], ["tool.calc-protocol", "Calculation protocol — formula → substitution → working → answer, exact or to 2 decimal places, with units"], ["tool.d-equilibrium", "Market equilibrium diagram — D and S, Pe and Qe, excess demand and excess supply, shifts to a new equilibrium"], ["tool.d-ped", "PED diagrams — elastic vs inelastic demand slopes and the total-revenue rectangles; (HL) changing PED along a straight-line demand curve"], ["tool.d-controls", "Price ceiling and price floor diagrams — Pmax below Pe with shortage; Pmin above Pe with surplus; welfare-loss triangles"], ["tool.d-tax", "Indirect tax diagram — S → S + tax (parallel for specific, widening for ad valorem); Pc and Pp; revenue rectangle; welfare loss"], ["tool.d-subsidy", "Subsidy diagram — S → S + subsidy; Pc and Pp; cost rectangle; welfare loss"], ["tool.d-externalities", "Externality diagrams — negative production (MSC > MPC), negative consumption (MSB < MPB), positive production (MSC < MPC), positive consumption (MSB > MPB), each with the welfare triangle"], ["tool.d-ppc", "PPC diagram — scarcity, choice, opportunity cost, unemployment of resources, actual and potential growth"], ["tool.frame-2", "[2]-mark define frame — one precise, textbook-accurate sentence; no diagram needed"], ["tool.frame-4", "[4]-mark explain frame — definition → fully labelled diagram → cause-and-effect chain applied to the text"], ["tool.frame-10", "[10]-mark explain/analyse frame — terminology [2] + diagrams [2] + explanation chains [6]"], ["tool.frame-15", "[15]-mark Paper 2 essay frame — DEEDE: define, explain, example, diagram, evaluate; rubric T[2] D[3] EX[3] evaluation[4] RWE[3]"], ["tool.frame-p3", "Paper 3 [10]-mark policy recommendation — problem → policy → diagram/calculation → stakeholders, short vs long run → limitations → justified recommendation"]]}]}], "papers": {"hl": [{"sess": "May 2026", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_3_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Economics HL Paper 1.pdf", "ms": ""}, {"sess": "November 2025", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-HL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-HL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-HL-TZ3-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-HL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-HL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-HL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-HL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-HL-TZ3-P2-MS-x1.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/DONATED PAPERS N24/N24 Economics HL Paper 2.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Economics-HL-P2-MS-x1.pdf"}, {"sess": "November 2024", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_3__HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_3__HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-HL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-HL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-HL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-HL-TZ2-P2-MS-x1.pdf"}, {"sess": "November 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_2__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_2__HL_markscheme.pdf"}, {"sess": "November 2023", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/DONATED PAPERS N23/Economics_paper_3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_3__HL_markscheme.pdf"}, {"sess": "November 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL_markscheme.pdf"}, {"sess": "November 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_2__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_2__HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "", "p": "P3", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_3__HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_3__HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_HL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_HL_markscheme.pdf"}], "sl": [{"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Individuals and societies/Economics_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-SL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2026/03/N25-Economics-SL-TZ3-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ1_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-SL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-SL-TZ2-P2-MS-x1.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Individuals and societies/Economics_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-SL-TZ3-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/09/M25-Economics-SL-TZ3-P2-MS-x1.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Economics-SL-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/N24-Economics-SL-P2-MS-x1.pdf"}, {"sess": "November 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "November 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-SL-TZ1-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-SL-TZ1-P2-MS-x1.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2", "paper": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-SL-TZ2-P2-x1.pdf", "ms": "https://brilliantlearning.in/wp-content/uploads/2025/05/M24-Economics-SL-TZ2-P2-MS-x1.pdf"}, {"sess": "November 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_2__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_2__SL_markscheme.pdf"}, {"sess": "November 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "November 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_2__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_2__SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Individuals and societies/Economics_paper_1__TZ2_SL_markscheme.pdf"}]}, "notes": {"1.1": "topic-1-1", "1.2": "topic-1-2", "1.3": "topic-1-3", "1.4": "topic-1-4", "1.5": "topic-1-5", "2.1.1": "topic-2-1-1", "2.1.2": "topic-2-1-2", "2.1.3": "topic-2-1-3", "2.1.4": "topic-2-1-4", "2.1.5": "topic-2-1-5", "2.1.6": "topic-2-1-6", "2.2.1": "topic-2-2-1", "2.2.2": "topic-2-2-2", "2.2.3": "topic-2-2-3", "2.3.1": "topic-2-3-1", "2.3.2": "topic-2-3-2", "2.3.3": "topic-2-3-3", "2.3.4": "topic-2-3-4", "2.4.1": "topic-2-4-1", "2.4.2": "topic-2-4-2", "2.4.3": "topic-2-4-3", "2.4.4": "topic-2-4-4", "2.5.1": "topic-2-5-1", "2.5.2": "topic-2-5-2", "2.5.3": "topic-2-5-3", "2.5.4": "topic-2-5-4", "2.5.5": "topic-2-5-5"}, "tips": {}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 3 - Individuals and Societies/Economics/index.html"}, {"l": "Specimen papers (new-syllabus PDF)", "u": "https://brilliantlearning.in/wp-content/uploads/2026/11/Economics-Specimen-Papers.pdf"}, {"l": "Subject reports (examiner feedback)", "u": "https://repo.pirateib.sh/IB SUBJECT REPORTS/Group 3 - Individuals and Societies/Economics/index.html"}], "links": [{"l": "ibmastery.com", "u": "https://www.ibmastery.com/blog/how-to-structure-your-economics-essay"}, {"l": "ibmadeasy.wixsite.com", "u": "https://ibmadeasy.wixsite.com/ibmadeasy/economics-sl-hl"}, {"l": "ibyourwayout.wordpress.com", "u": "https://ibyourwayout.wordpress.com/more-notes/economics/"}, {"l": "ibenigma.com", "u": "https://www.ibenigma.com/ib-economics"}, {"l": "ibwisdom.wordpress.com", "u": "https://ibwisdom.wordpress.com/2019/04/22/complete-guide-to-evaluations-in-ib-economics-hl-and-sl/"}]}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

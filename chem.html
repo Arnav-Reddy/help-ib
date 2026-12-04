@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>Chemistry · help-ib</title>
+<meta name="description" content="Chemistry for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band chem" style="--c:var(--chem)">
+  <div class="wrap row">
+    <div>
+      <h1>Chemistry<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Scope not confirmed by the school: Structure 1, Structure 2 and Reactivity 1, the usual DP1 half-year.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  <a href="#formulas" id="t-formulas" role="tab">Formulas</a>
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<nav class="index" id="index" aria-label="Index">
+  <h2>Index</h2>
+  <div class="indexgrid">
+    <div class="indexgroup"><h3>Exam playbook</h3><a href="#exam-format">Format and scope</a></div>
+    <div class="indexgroup"><h3>Structure 1</h3><a href="#topic-s1-1">S1.1 Particulate nature</a><a href="#topic-s1-2">S1.2 The nuclear atom</a><a href="#topic-s1-3">S1.3 Electron configurations</a><a href="#topic-s1-4">S1.4 The mole</a><a href="#topic-s1-5">S1.5 Ideal gases</a></div>
+    <div class="indexgroup"><h3>Structure 2</h3><a href="#topic-s2-1">S2.1 Ionic model</a><a href="#topic-s2-2">S2.2 Covalent model</a><a href="#topic-s2-3">S2.3 Metallic model</a><a href="#topic-s2-4">S2.4 Models to materials</a></div>
+    <div class="indexgroup"><h3>Reactivity 1 and tools</h3><a href="#topic-r1-1">R1.1 Measuring enthalpy</a><a href="#topic-r1-2">R1.2 Energy cycles</a><a href="#topic-r1-3">R1.3 Energy from fuels</a><a href="#topic-r1-4">R1.4 Entropy (HL)</a><a href="#topic-t-1">Uncertainties</a></div>
+  </div>
+</nav>
+
+<section class="block" id="exam-format">
+  <h2>Format and scope</h2>
+  <p class="lead">The school's HYE scope for Chemistry was not available when this was built. This page covers the usual first-half DP1 content (Structure 1, Structure 2, Reactivity 1). Check it against your teacher's list and untick what is not in yours.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Paper (IB, first exams 2025)</th><th>SL</th><th>HL</th><th>What it is</th></tr>
+    <tr><td><strong>Paper 1A</strong></td><td>30 MCQ</td><td>40 MCQ</td><td>Multiple choice, no penalty for wrong answers.</td></tr>
+    <tr><td><strong>Paper 1B</strong></td><td colspan="2">sat straight after 1A</td><td>Data-based questions on experimental work.</td></tr>
+    <tr><td><strong>Paper 2</strong></td><td>50 marks</td><td>90 marks</td><td>Short and extended response.</td></tr>
+  </table></div>
+  <p>You get the <strong>Chemistry data booklet</strong> (periodic table, constants, bond enthalpies, electronegativities) in every paper. Open it from the Formulas tab while you revise so you know where everything is.</p>
+</section>
+
+<section class="block" id="structure-1">
+  <h2>Structure 1: models of the particulate nature of matter</h2>
+
+  <details class="topic" id="topic-s1-1" data-title="S1.1 Particulate nature of matter" data-keywords="element compound mixture separation filtration distillation chromatography rf kinetic theory state change kelvin">
+    <summary><span class="tog"></span><span class="num">S1.1</span><span class="name">Introduction to the particulate nature of matter</span><span class="tag">SL</span></summary>
+    <div class="body">
+      <p>An <strong>element</strong> has one type of atom; a <strong>compound</strong> has two or more elements chemically bonded in a fixed ratio; a <strong>mixture</strong> has substances physically combined, so its parts keep their own properties. Homogeneous mixtures have uniform composition (salt water); heterogeneous ones do not (sand in water).</p>
+      <div class="tablewrap"><table>
+        <tr><th>Technique</th><th>Separates</th><th>Based on</th></tr>
+        <tr><td>Filtration</td><td>insoluble solid from liquid</td><td>particle size</td></tr>
+        <tr><td>Crystallisation / evaporation</td><td>dissolved solid from solution</td><td>volatility of the solvent</td></tr>
+        <tr><td>Distillation</td><td>liquids with different boiling points</td><td>boiling point</td></tr>
+        <tr><td>Paper chromatography</td><td>dissolved substances</td><td>affinity for stationary vs mobile phase</td></tr>
+      </table></div>
+      <p>\[ R_f = \frac{\text{distance moved by the spot}}{\text{distance moved by the solvent front}} \]</p>
+      <p><strong>Kinetic molecular theory:</strong> particles are in constant random motion. Absolute temperature (K) is proportional to the average kinetic energy of the particles. \(T(\text{K}) = T(^\circ\text{C}) + 273.15\). During a state change the temperature stays constant because energy goes into breaking or forming intermolecular forces, not into kinetic energy.</p>
+      <p>State changes: melting, freezing, vaporisation (boiling/evaporation), condensation, sublimation (solid to gas), deposition (gas to solid).</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s1-2" data-title="S1.2 The nuclear atom" data-keywords="proton neutron electron isotope relative atomic mass abundance mass spectrum nuclear symbol">
+    <summary><span class="tog"></span><span class="num">S1.2</span><span class="name">The nuclear atom</span><span class="tag">SL + HL</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>Particle</th><th>Relative mass</th><th>Relative charge</th><th>Where</th></tr>
+        <tr><td>proton</td><td>1</td><td>+1</td><td>nucleus</td></tr>
+        <tr><td>neutron</td><td>1</td><td>0</td><td>nucleus</td></tr>
+        <tr><td>electron</td><td>\(5\times10^{-4}\)</td><td>−1</td><td>shells around the nucleus</td></tr>
+      </table></div>
+      <p>Nuclear symbol \({}^{A}_{Z}\text{X}\): \(A\) is the mass number (protons + neutrons), \(Z\) the atomic number (protons). Neutrons \(= A - Z\).</p>
+      <p><strong>Isotopes</strong> have the same \(Z\) but different numbers of neutrons. Same electron configuration, so same chemical properties; different mass, so different physical properties (density, rate of diffusion).</p>
+      <h3>Relative atomic mass</h3>
+      <p>\[ A_r = \frac{\sum (\text{isotope mass} \times \text{abundance})}{100} \]</p>
+      <p>Example: chlorine is 75.8 % \({}^{35}\text{Cl}\) and 24.2 % \({}^{37}\text{Cl}\). \(A_r = (35\times75.8 + 37\times24.2)/100 = 35.5\).</p>
+      <p><strong>HL, mass spectra:</strong> each peak's \(m/z\) is an isotope's mass (for a 1+ ion); the peak height is its relative abundance. Use the formula above with the heights.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s1-3" data-title="S1.3 Electron configurations" data-keywords="emission spectrum line spectrum hydrogen energy level orbital s p d f aufbau pauli hund configuration ionisation energy convergence">
+    <summary><span class="tog"></span><span class="num">S1.3</span><span class="name">Electron configurations</span><span class="tag">SL + HL</span></summary>
+    <div class="body">
+      <p>A <strong>line emission spectrum</strong> forms when excited electrons fall to lower energy levels and emit photons of specific energies. Lines get closer together at higher energy because energy levels converge. In hydrogen, transitions to \(n=1\) give UV lines and to \(n=2\) give visible lines.</p>
+      <p>\[ E = h f \qquad c = f\lambda \]</p>
+      <div class="vars"><span>\(E\)</span><span>photon energy</span><span>J</span><span>\(h\)</span><span>Planck's constant, \(6.63\times10^{-34}\)</span><span>J s</span><span>\(f\)</span><span>frequency</span><span>Hz</span><span>\(\lambda\)</span><span>wavelength</span><span>m</span></div>
+      <h3>Filling orbitals</h3>
+      <ul>
+        <li><strong>Aufbau:</strong> fill lowest energy first: 1s 2s 2p 3s 3p 4s 3d 4p.</li>
+        <li><strong>Pauli:</strong> an orbital holds at most two electrons, with opposite spins.</li>
+        <li><strong>Hund:</strong> in a sub-level, electrons occupy orbitals singly before pairing.</li>
+      </ul>
+      <p>Iron: \(1s^2\,2s^2\,2p^6\,3s^2\,3p^6\,4s^2\,3d^6\), condensed \([\text{Ar}]\,4s^2\,3d^6\). Exceptions: Cr is \([\text{Ar}]\,4s^1\,3d^5\) and Cu is \([\text{Ar}]\,4s^1\,3d^{10}\) (half-full and full d sub-levels are more stable). Transition metals lose 4s electrons before 3d when forming ions.</p>
+      <h3>Ionisation energy (HL)</h3>
+      <p>First ionisation energy rises across a period (more protons, similar shielding) and falls down a group (outer electron further away, more shielding). Dips at groups 13 and 16 are evidence for sub-levels: the 13 electron is in a higher-energy p orbital; the 16 electron is paired and repelled.</p>
+      <p>A big jump in successive ionisation energies shows a new, inner shell is being reached, so it gives the group number. From a spectrum's convergence limit, \(E = hf\) per atom, multiplied by \(N_A\) for kJ mol⁻¹.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s1-4" data-title="S1.4 The mole" data-keywords="mole avogadro molar mass empirical formula molecular formula concentration titration dilution percentage composition">
+    <summary><span class="tog"></span><span class="num">S1.4</span><span class="name">Counting particles by mass: the mole</span><span class="tag">SL</span></summary>
+    <div class="body">
+      <p>\[ n = \frac{m}{M} \qquad N = nN_A \qquad c = \frac{n}{V} \qquad c_1V_1 = c_2V_2 \]</p>
+      <div class="vars"><span>\(n\)</span><span>amount</span><span>mol</span><span>\(m\)</span><span>mass</span><span>g</span><span>\(M\)</span><span>molar mass</span><span>g mol⁻¹</span><span>\(N_A\)</span><span>Avogadro's constant, \(6.02\times10^{23}\)</span><span>mol⁻¹</span><span>\(c\)</span><span>concentration</span><span>mol dm⁻³</span><span>\(V\)</span><span>volume (divide cm³ by 1000)</span><span>dm³</span></div>
+      <h3>Empirical formula method</h3>
+      <ol><li>Write the mass (or %) of each element.</li><li>Divide each by its \(A_r\).</li><li>Divide by the smallest answer.</li><li>Multiply to whole numbers if needed (×2 for .5, ×3 for .33).</li></ol>
+      <p>Molecular formula \(=\) empirical formula \(\times\, \dfrac{M_r}{\text{empirical formula mass}}\).</p>
+      <h3>Worked example: titration</h3>
+      <p>25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.100 mol dm⁻³ HCl. Find [NaOH].</p>
+      <ul>
+        <li>\(n(\text{HCl}) = 0.100 \times 0.0200 = 2.00\times10^{-3}\) mol.</li>
+        <li>1 : 1 ratio, so \(n(\text{NaOH}) = 2.00\times10^{-3}\) mol.</li>
+        <li>\(c = 2.00\times10^{-3} / 0.0250 = 0.0800\ \text{mol dm}^{-3}\).</li>
+      </ul>
+      <div class="warn"><span class="label">Mark leaks</span><p>Forgetting to convert cm³ to dm³. Skipping the mole ratio from the balanced equation. Rounding mid-calculation.</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s1-5" data-title="S1.5 Ideal gases" data-keywords="ideal gas pv nrt boyle charles gay-lussac molar volume stp real gas deviation">
+    <summary><span class="tog"></span><span class="num">S1.5</span><span class="name">Ideal gases</span><span class="tag">SL</span></summary>
+    <div class="body">
+      <p>An ideal gas has particles of negligible volume, no intermolecular forces and perfectly elastic collisions. Real gases deviate most at <strong>high pressure</strong> (particle volume matters) and <strong>low temperature</strong> (attractions matter).</p>
+      <p>\[ pV = nRT \qquad \frac{p_1V_1}{T_1} = \frac{p_2V_2}{T_2} \qquad V_m = 22.7\ \text{dm}^3\,\text{mol}^{-1}\ \text{at STP} \]</p>
+      <div class="vars"><span>\(p\)</span><span>pressure</span><span>Pa</span><span>\(V\)</span><span>volume</span><span>m³</span><span>\(R\)</span><span>gas constant, 8.31</span><span>J K⁻¹ mol⁻¹</span><span>\(T\)</span><span>temperature</span><span>K</span></div>
+      <h3>Worked example</h3>
+      <p>Find the molar mass of a gas if 0.500 g occupies 250 cm³ at 100 kPa and 298 K.</p>
+      <p>\[ n = \frac{pV}{RT} = \frac{100\,000 \times 2.50\times10^{-4}}{8.31 \times 298} = 0.0101\ \text{mol} \qquad M = \frac{0.500}{0.0101} = 49.5\ \text{g mol}^{-1} \]</p>
+      <div class="warn"><span class="label">Mark leaks</span><p>In \(pV = nRT\), volume must be in m³ (cm³ × 10⁻⁶) and pressure in Pa (kPa × 1000).</p></div>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="structure-2">
+  <h2>Structure 2: models of bonding and structure</h2>
+
+  <details class="topic" id="topic-s2-1" data-title="S2.1 The ionic model" data-keywords="ion cation anion polyatomic lattice ionic bond properties lattice enthalpy">
+    <summary><span class="tog"></span><span class="num">S2.1</span><span class="name">The ionic model</span><span class="tag">SL</span></summary>
+    <div class="body">
+      <p>Metals lose electrons to form cations; non-metals gain electrons to form anions. An <strong>ionic bond</strong> is the electrostatic attraction between oppositely charged ions, arranged in a 3D lattice.</p>
+      <p>Polyatomic ions to know: ammonium \(\text{NH}_4^+\), hydroxide \(\text{OH}^-\), nitrate \(\text{NO}_3^-\), hydrogencarbonate \(\text{HCO}_3^-\), carbonate \(\text{CO}_3^{2-}\), sulfate \(\text{SO}_4^{2-}\), phosphate \(\text{PO}_4^{3-}\).</p>
+      <div class="tablewrap"><table>
+        <tr><th>Property</th><th>Reason</th></tr>
+        <tr><td>High melting point</td><td>many strong attractions throughout the lattice</td></tr>
+        <tr><td>Conduct when molten or aqueous, not solid</td><td>ions must be free to move</td></tr>
+        <tr><td>Brittle</td><td>a shift lines up like charges, which repel</td></tr>
+      </table></div>
+      <p>Lattice enthalpy is larger for smaller ions with higher charges (stronger attraction).</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s2-2" data-title="S2.2 The covalent model" data-keywords="covalent lewis vsepr shape bond angle electronegativity polarity dipole giant covalent diamond graphite intermolecular london hydrogen bonding resonance formal charge sigma pi hybridisation">
+    <summary><span class="tog"></span><span class="num">S2.2</span><span class="name">The covalent model</span><span class="tag">SL + HL</span></summary>
+    <div class="body">
+      <p>A <strong>covalent bond</strong> is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei. In a <strong>coordination bond</strong> both electrons come from one atom (as in \(\text{NH}_4^+\)). More shared pairs means shorter, stronger bonds.</p>
+      <h3>VSEPR shapes</h3>
+      <div class="tablewrap"><table>
+        <tr><th>Electron domains</th><th>Lone pairs</th><th>Shape</th><th>Angle</th><th>Example</th></tr>
+        <tr><td>2</td><td>0</td><td>linear</td><td>180°</td><td>CO₂</td></tr>
+        <tr><td>3</td><td>0</td><td>trigonal planar</td><td>120°</td><td>BF₃</td></tr>
+        <tr><td>3</td><td>1</td><td>bent</td><td>≈117°</td><td>SO₂</td></tr>
+        <tr><td>4</td><td>0</td><td>tetrahedral</td><td>109.5°</td><td>CH₄</td></tr>
+        <tr><td>4</td><td>1</td><td>trigonal pyramidal</td><td>107°</td><td>NH₃</td></tr>
+        <tr><td>4</td><td>2</td><td>bent</td><td>104.5°</td><td>H₂O</td></tr>
+      </table></div>
+      <p>Lone pairs repel more than bonding pairs, so each lone pair closes the angle by about 2.5°.</p>
+      <h3>Polarity</h3>
+      <p>A bond is polar when the atoms differ in electronegativity. A molecule is polar only if its bond dipoles do not cancel: CO₂ has polar bonds but is non-polar (symmetrical); H₂O is polar (bent).</p>
+      <h3>Intermolecular forces (weakest to strongest)</h3>
+      <ol><li><strong>London (dispersion):</strong> temporary dipoles; in all molecules; stronger with more electrons.</li><li><strong>Dipole–dipole:</strong> between permanent dipoles.</li><li><strong>Hydrogen bonding:</strong> H bonded to N, O or F, attracted to a lone pair on N, O or F of another molecule.</li></ol>
+      <p>Stronger IMFs mean higher boiling point and lower volatility. "Like dissolves like": polar dissolves in polar.</p>
+      <h3>Covalent network structures</h3>
+      <p><strong>Diamond:</strong> each C bonded to 4 others, tetrahedral; very hard, does not conduct. <strong>Graphite:</strong> layers of hexagons, each C bonded to 3, one delocalised electron per C; conducts, layers slide. <strong>Graphene:</strong> one layer of graphite. <strong>SiO₂:</strong> each Si bonded to 4 O. <strong>C₆₀ fullerene:</strong> molecular, so low melting point.</p>
+      <h3>HL extensions</h3>
+      <ul>
+        <li><strong>Formal charge</strong> \(= V - N - \tfrac12 B\) (valence electrons, non-bonding electrons, bonding electrons). The best structure has formal charges closest to zero.</li>
+        <li><strong>Resonance:</strong> when more than one Lewis structure is valid, electrons are delocalised; bonds are intermediate in length (benzene, carbonate).</li>
+        <li><strong>Expanded octets:</strong> 5 domains trigonal bipyramidal (PCl₅, 90° and 120°); 6 domains octahedral (SF₆, 90°); also seesaw, T-shaped, square planar, square pyramidal.</li>
+        <li><strong>Sigma</strong> bonds form by head-on overlap; <strong>pi</strong> bonds by sideways overlap of p orbitals. A double bond is σ + π; a triple bond σ + 2π.</li>
+        <li><strong>Hybridisation:</strong> 4 domains sp³, 3 domains sp², 2 domains sp.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s2-3" data-title="S2.3 The metallic model" data-keywords="metallic bonding delocalised electrons conductivity malleable melting point transition">
+    <summary><span class="tog"></span><span class="num">S2.3</span><span class="name">The metallic model</span><span class="tag">SL + HL</span></summary>
+    <div class="body">
+      <p>A <strong>metallic bond</strong> is the electrostatic attraction between a lattice of cations and delocalised electrons. Delocalised electrons carry charge (conductivity); layers of cations slide without breaking the bond (malleable, ductile).</p>
+      <p>Melting point rises with greater cation charge, smaller cation radius and more delocalised electrons: Na &lt; Mg &lt; Al. Down a group it falls (bigger ions).</p>
+      <p><strong>HL:</strong> transition elements have high melting points and conductivity because both 4s and 3d electrons delocalise.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-s2-4" data-title="S2.4 From models to materials" data-keywords="bonding triangle van arkel electronegativity alloy polymer addition condensation">
+    <summary><span class="tog"></span><span class="num">S2.4</span><span class="name">From models to materials</span><span class="tag">SL + HL</span></summary>
+    <div class="body">
+      <p>The <strong>bonding triangle</strong> places a compound by its electronegativity difference (y-axis) and average electronegativity (x-axis): ionic at the top, metallic bottom-left, covalent bottom-right. Most bonds are in between. The triangle is in the data booklet.</p>
+      <p><strong>Alloys</strong> are mixtures of a metal with other elements. Different-sized atoms disrupt the regular layers, so they slide less easily: alloys are harder and stronger than the pure metal.</p>
+      <p><strong>Addition polymers</strong> form when monomers with C=C open their double bonds and join; draw the repeating unit with the bonds extending through brackets. <strong>HL:</strong> condensation polymers form with loss of a small molecule (water) at each link: polyesters and polyamides.</p>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="reactivity-1">
+  <h2>Reactivity 1: what drives chemical reactions?</h2>
+
+  <details class="topic" id="topic-r1-1" data-title="R1.1 Measuring enthalpy changes" data-keywords="exothermic endothermic enthalpy calorimetry q mc delta t heat loss standard conditions energy profile">
+    <summary><span class="tog"></span><span class="num">R1.1</span><span class="name">Measuring enthalpy changes</span><span class="tag">SL</span></summary>
+    <div class="body">
+      <p><strong>Exothermic:</strong> energy released to the surroundings, temperature rises, \(\Delta H &lt; 0\), products lower than reactants on an energy profile. <strong>Endothermic:</strong> energy absorbed, temperature falls, \(\Delta H &gt; 0\).</p>
+      <p>\[ q = mc\Delta T \qquad \Delta H = -\frac{q}{n} \]</p>
+      <div class="vars"><span>\(q\)</span><span>heat energy transferred</span><span>J</span><span>\(m\)</span><span>mass of the water or solution heated (not the reactant)</span><span>g</span><span>\(c\)</span><span>specific heat capacity of water, 4.18</span><span>J g⁻¹ K⁻¹</span><span>\(\Delta T\)</span><span>temperature change</span><span>K or °C</span><span>\(n\)</span><span>moles of the limiting reactant</span><span>mol</span></div>
+      <h3>Worked example</h3>
+      <p>50.0 cm³ of 1.00 mol dm⁻³ HCl and 50.0 cm³ of 1.00 mol dm⁻³ NaOH rise from 21.0 °C to 27.6 °C.</p>
+      <ul>
+        <li>\(q = 100 \times 4.18 \times 6.6 = 2759\ \text{J}\).</li>
+        <li>\(n = 1.00 \times 0.0500 = 0.0500\) mol.</li>
+        <li>\(\Delta H = -2759 / 0.0500 = -55.2\ \text{kJ mol}^{-1}\).</li>
+      </ul>
+      <div class="warn"><span class="label">Mark leaks</span><p>The negative sign for an exothermic reaction. Converting J to kJ. The main error in calorimetry is heat loss to the surroundings, which makes the measured \(\Delta H\) less negative than the true value.</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-r1-2" data-title="R1.2 Energy cycles" data-keywords="bond enthalpy hess law cycle formation combustion born haber">
+    <summary><span class="tog"></span><span class="num">R1.2</span><span class="name">Energy cycles in reactions</span><span class="tag">SL + HL</span></summary>
+    <div class="body">
+      <p>Breaking bonds absorbs energy; making bonds releases it.</p>
+      <p>\[ \Delta H = \sum(\text{bond enthalpies of bonds broken}) - \sum(\text{bond enthalpies of bonds formed}) \]</p>
+      <p>Bond enthalpies in the data booklet are averages for gaseous molecules, so this method only gives an estimate.</p>
+      <p><strong>Hess's law:</strong> the enthalpy change for a reaction is the same whichever route is taken. Rearrange given equations (reverse means change the sign; multiply means multiply \(\Delta H\)) until they add up to the target.</p>
+      <h3>HL</h3>
+      <p>\[ \Delta H^\ominus = \sum\Delta H_f^\ominus(\text{products}) - \sum\Delta H_f^\ominus(\text{reactants}) \qquad \Delta H^\ominus = \sum\Delta H_c^\ominus(\text{reactants}) - \sum\Delta H_c^\ominus(\text{products}) \]</p>
+      <p>\(\Delta H_f^\ominus\) of an element in its standard state is zero. A <strong>Born–Haber cycle</strong> builds the lattice enthalpy from atomisation, ionisation energy, electron affinity and enthalpy of formation.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-r1-3" data-title="R1.3 Energy from fuels" data-keywords="combustion complete incomplete fossil fuel biofuel fuel cell carbon monoxide specific energy">
+    <summary><span class="tog"></span><span class="num">R1.3</span><span class="name">Energy from fuels</span><span class="tag">SL</span></summary>
+    <div class="body">
+      <p><strong>Complete combustion</strong> (excess oxygen): CO₂ and H₂O. <strong>Incomplete combustion</strong> (limited oxygen): CO (toxic) and/or C (soot) as well.</p>
+      <p>Fossil fuels (coal, oil, natural gas) are energy-dense and easy to use, but non-renewable and release CO₂, a greenhouse gas. <strong>Biofuels</strong> come from recent plant matter and are renewable, but compete with food crops for land. A <strong>fuel cell</strong> turns the chemical energy of a fuel (hydrogen or methanol) and oxygen directly into electricity; a hydrogen cell's only product is water.</p>
+      <p>Specific energy is energy per mass (kJ kg⁻¹); energy density is energy per volume (kJ dm⁻³).</p>
+    </div>
+  </details>
+
+  <details class="topic" id="topic-r1-4" data-title="R1.4 Entropy and spontaneity" data-keywords="entropy gibbs free energy spontaneous delta g delta s temperature">
+    <summary><span class="tog"></span><span class="num">R1.4</span><span class="name">Entropy and spontaneity</span><span class="tag">HL</span></summary>
+    <div class="body">
+      <p>Entropy \(S\) measures the dispersal of energy and matter. It increases from solid to liquid to gas, when more moles of gas form, and when substances dissolve or mix.</p>
+      <p>\[ \Delta S^\ominus = \sum S^\ominus(\text{products}) - \sum S^\ominus(\text{reactants}) \qquad \Delta G^\ominus = \Delta H^\ominus - T\Delta S^\ominus \]</p>
+      <div class="vars"><span>\(\Delta S\)</span><span>entropy change (convert to kJ by ÷1000 before using in \(\Delta G\))</span><span>J K⁻¹ mol⁻¹</span><span>\(\Delta G\)</span><span>Gibbs energy change</span><span>kJ mol⁻¹</span><span>\(T\)</span><span>temperature</span><span>K</span></div>
+      <div class="tablewrap"><table>
+        <tr><th>\(\Delta H\)</th><th>\(\Delta S\)</th><th>Spontaneous?</th></tr>
+        <tr><td>−</td><td>+</td><td>always</td></tr>
+        <tr><td>+</td><td>−</td><td>never</td></tr>
+        <tr><td>−</td><td>−</td><td>at low temperature</td></tr>
+        <tr><td>+</td><td>+</td><td>at high temperature</td></tr>
+      </table></div>
+      <p>The temperature where it switches is \(T = \Delta H / \Delta S\).</p>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="tools">
+  <h2>Tools: experimental skills</h2>
+  <details class="topic" id="topic-t-1" data-title="Uncertainties" data-keywords="uncertainty error random systematic precision accuracy percentage error significant figures">
+    <summary><span class="tog"></span><span class="num">T.1</span><span class="name">Uncertainties and data</span><span class="tag">Paper 1B</span></summary>
+    <div class="body">
+      <p><strong>Random errors</strong> make readings scatter (reduce by repeating). <strong>Systematic errors</strong> shift all readings one way (heat loss, a miscalibrated balance); repeats do not help. <strong>Precise</strong> means readings agree with each other; <strong>accurate</strong> means close to the true value.</p>
+      <p>Adding or subtracting values: add absolute uncertainties. Multiplying or dividing: add percentage uncertainties. A burette reading is ±0.05 cm³, so a titre (two readings) is ±0.10 cm³.</p>
+      <p>\[ \text{percentage error} = \frac{|\text{experimental} - \text{accepted}|}{\text{accepted}} \times 100 \]</p>
+      <p>If the percentage error is larger than the percentage uncertainty, systematic errors must be present.</p>
+      <p class="src">Sources: IB Chemistry guide (first assessment 2025) and data booklet. Scope is a best guess for a DP1 half-year; confirm with your teacher.</p>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+
+<section class="view" id="v-formulas" aria-labelledby="t-formulas">
+  <h2 style="margin-bottom:10px">Formula booklet</h2>
+  <div class="blinks" id="fblinks"></div>
+  <div class="fsheet"><h2 style="margin-bottom:4px">Typed sheet</h2><p class="soft" style="margin:0 0 6px">The formulas that matter for DP1, typeset. Check them against the booklet.</p><div class="notes" id="fsheet"><section class="block"><h2>Key equations</h2><div class="tablewrap"><table>
+<tr><th>Topic</th><th>Equation</th><th>Units</th></tr>
+<tr><td>Amount</td><td>\(n=\frac mM\), \(N=nN_A\)</td><td>mol, g, g mol⁻¹</td></tr>
+<tr><td>Concentration</td><td>\(c=\frac nV\), \(c_1V_1=c_2V_2\)</td><td>mol dm⁻³, dm³</td></tr>
+<tr><td>Ideal gas</td><td>\(pV=nRT\), \(\frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2}\)</td><td>Pa, m³, K</td></tr>
+<tr><td>Molar volume at STP</td><td>\(V=n\times22.7\)</td><td>dm³</td></tr>
+<tr><td>Relative atomic mass</td><td>\(A_r=\frac{\sum(\text{mass}\times\text{abundance})}{100}\)</td><td>–</td></tr>
+<tr><td>Photon energy</td><td>\(E=hf\), \(c=f\lambda\)</td><td>J, Hz, m</td></tr>
+<tr><td>Calorimetry</td><td>\(q=mc\Delta T\), \(\Delta H=-\frac qn\)</td><td>J, g, J g⁻¹ K⁻¹</td></tr>
+<tr><td>Bond enthalpy</td><td>\(\Delta H=\sum\text{broken}-\sum\text{formed}\)</td><td>kJ mol⁻¹</td></tr>
+<tr><td>Formation (HL)</td><td>\(\Delta H^\ominus=\sum\Delta H_f^\ominus(\text{products})-\sum\Delta H_f^\ominus(\text{reactants})\)</td><td>kJ mol⁻¹</td></tr>
+<tr><td>Gibbs energy (HL)</td><td>\(\Delta G^\ominus=\Delta H^\ominus-T\Delta S^\ominus\)</td><td>kJ mol⁻¹</td></tr>
+<tr><td>Formal charge (HL)</td><td>\(FC=V-N-\tfrac12B\)</td><td>–</td></tr>
+<tr><td>Chromatography</td><td>\(R_f=\frac{\text{spot distance}}{\text{solvent distance}}\)</td><td>–</td></tr>
+<tr><td>Percentage error</td><td>\(\frac{|\text{exp}-\text{accepted}|}{\text{accepted}}\times100\)</td><td>%</td></tr>
+</table></div></section>
+<section class="block"><h2>Constants</h2><div class="tablewrap"><table>
+<tr><th>Constant</th><th>Value</th></tr><tr><td>\(N_A\)</td><td>\(6.02\times10^{23}\ \text{mol}^{-1}\)</td></tr><tr><td>\(R\)</td><td>\(8.31\ \text{J K}^{-1}\,\text{mol}^{-1}\)</td></tr>
+<tr><td>\(c\) (water)</td><td>\(4.18\ \text{J g}^{-1}\,\text{K}^{-1}\)</td></tr><tr><td>\(h\)</td><td>\(6.63\times10^{-34}\ \text{J s}\)</td></tr><tr><td>STP</td><td>273 K, 100 kPa</td></tr>
+</table></div><p class="src">The data booklet also has the periodic table, electronegativities, bond enthalpies and ionisation energies. Check values against the official 2025 booklet.</p></section>
+</div></div>
+</section>
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "chem", "units": [{"name": "Structure 1 // Models of the particulate nature of matter", "topics": [{"num": "S1.1", "name": "Introduction to the particulate nature of matter", "tag": "", "items": [["s11.1", "Elements, compounds and mixtures; homogeneous vs heterogeneous mixtures"], ["s11.2", "Separation techniques: filtration, crystallisation, evaporation, distillation, paper chromatography (Rf = distance by spot ÷ distance by solvent)"], ["s11.3", "Kinetic molecular theory; state changes and their names; temperature in kelvin is proportional to average kinetic energy"]]}, {"num": "S1.2", "name": "The nuclear atom", "tag": "", "items": [["s12.1", "Protons, neutrons, electrons: relative mass and charge; nuclear symbol notation"], ["s12.2", "Isotopes: same proton number, different neutron number; same chemical, different physical properties"], ["s12.3", "Relative atomic mass from isotope abundances"], ["s12.4", "Mass spectra: read isotope abundances and calculate Ar (HL)"]]}, {"num": "S1.3", "name": "Electron configurations", "tag": "", "items": [["s13.1", "Emission spectra: continuous vs line; hydrogen spectrum and energy levels converging at higher energy"], ["s13.2", "Sub-levels s, p, d, f; orbital shapes; Aufbau, Pauli and Hund's rules; full and condensed configurations (Cr and Cu exceptions)"], ["s13.3", "Orbital diagrams (arrows in boxes)"], ["s13.4", "First ionisation energy trends across a period and down a group; evidence for sub-levels (HL)"], ["s13.5", "Successive ionisation energies identify the group; ionisation energy from the convergence limit (HL)"]]}, {"num": "S1.4", "name": "Counting particles by mass: the mole", "tag": "", "items": [["s14.1", "The mole and Avogadro's constant; n = m/M; N = nNA"], ["s14.2", "Relative formula mass; molar mass in g mol⁻¹"], ["s14.3", "Empirical and molecular formulas from percentage composition or combustion data"], ["s14.4", "Concentration c = n/V in mol dm⁻³ and g dm⁻³; dilution c₁V₁ = c₂V₂; titration calculations"], ["s14.5", "Avogadro's law: equal volumes of gases at the same T and p contain equal numbers of particles"]]}, {"num": "S1.5", "name": "Ideal gases", "tag": "", "items": [["s15.1", "Ideal gas assumptions; real gases deviate at high pressure and low temperature"], ["s15.2", "Boyle, Charles and Gay-Lussac relationships; combined gas law p₁V₁/T₁ = p₂V₂/T₂"], ["s15.3", "Ideal gas equation pV = nRT with SI units (Pa, m³, K)"], ["s15.4", "Molar volume of a gas at STP: 22.7 dm³ mol⁻¹ (273 K, 100 kPa)"]]}]}, {"name": "Structure 2 // Models of bonding and structure", "topics": [{"num": "S2.1", "name": "The ionic model", "tag": "", "items": [["s21.1", "Ions form by electron transfer; predict charges from group number; polyatomic ions"], ["s21.2", "Ionic bonding is electrostatic attraction between oppositely charged ions; lattice structure"], ["s21.3", "Properties of ionic compounds: high melting point, conduct when molten or aqueous, brittle, often soluble"], ["s21.4", "Lattice enthalpy depends on ion charge and radius"]]}, {"num": "S2.2", "name": "The covalent model", "tag": "", "items": [["s22.1", "Covalent bond: shared pair of electrons; octet rule and exceptions; coordination bonds"], ["s22.2", "Lewis formulas; bond length and strength for single, double, triple bonds"], ["s22.3", "VSEPR shapes and bond angles for 2–4 electron domains"], ["s22.4", "Electronegativity, bond polarity and molecular polarity (dipole moment)"], ["s22.5", "Covalent network structures: diamond, graphite, graphene, silicon dioxide, fullerene"], ["s22.6", "Intermolecular forces: London (dispersion), dipole–dipole, hydrogen bonding; effect on boiling point, solubility, volatility"], ["s22.7", "Chromatography explained by polarity and IMFs"], ["s22.8", "Resonance and delocalisation; formal charge; expanded octets and 5–6 domain shapes (HL)"], ["s22.9", "Sigma and pi bonds; sp, sp², sp³ hybridisation (HL)"]]}, {"num": "S2.3", "name": "The metallic model", "tag": "", "items": [["s23.1", "Metallic bonding: lattice of cations in a sea of delocalised electrons"], ["s23.2", "Conductivity, malleability; melting point depends on charge, radius and number of delocalised electrons"], ["s23.3", "Transition elements: delocalised d-electrons (HL)"]]}, {"num": "S2.4", "name": "From models to materials", "tag": "", "items": [["s24.1", "Bonding triangle (van Arkel–Ketelaar): position from electronegativity difference and average"], ["s24.2", "Alloys: why they are harder than pure metals"], ["s24.3", "Polymers: addition polymerisation, repeating units; condensation polymers (HL)"]]}]}, {"name": "Reactivity 1 // What drives chemical reactions?", "topics": [{"num": "R1.1", "name": "Measuring enthalpy changes", "tag": "", "items": [["r11.1", "System and surroundings; exothermic (ΔH negative) vs endothermic (ΔH positive); energy profiles"], ["r11.2", "Standard enthalpy change ΔH⦵ (100 kPa, 298 K)"], ["r11.3", "Calorimetry: q = mcΔT, then ΔH = −q/n; sources of error (heat loss)"]]}, {"num": "R1.2", "name": "Energy cycles in reactions", "tag": "", "items": [["r12.1", "Bond breaking absorbs energy, bond making releases it; ΔH = Σ(bonds broken) − Σ(bonds formed)"], ["r12.2", "Hess's law; enthalpy cycles"], ["r12.3", "Standard enthalpies of formation and combustion; ΔH = ΣΔHf(products) − ΣΔHf(reactants) (HL)"], ["r12.4", "Born–Haber cycles for ionic compounds (HL)"]]}, {"num": "R1.3", "name": "Energy from fuels", "tag": "", "items": [["r13.1", "Complete and incomplete combustion; products of each"], ["r13.2", "Fossil fuels: advantages, disadvantages, carbon dioxide and climate"], ["r13.3", "Biofuels and fuel cells (hydrogen and methanol)"], ["r13.4", "Specific energy and energy density of fuels"]]}, {"num": "R1.4", "name": "Entropy and spontaneity", "tag": "HL", "items": [["r14.1", "Entropy S as a measure of dispersal; predicting the sign of ΔS"], ["r14.2", "ΔS = ΣS(products) − ΣS(reactants)"], ["r14.3", "Gibbs energy ΔG = ΔH − TΔS; spontaneous when ΔG is negative; effect of temperature"]]}]}, {"name": "Tools // Experimental skills", "topics": [{"num": "T.1", "name": "Uncertainties and data", "tag": "", "items": [["t1.1", "Random vs systematic error; precision vs accuracy"], ["t1.2", "Absolute and percentage uncertainty; propagation through + − × ÷"], ["t1.3", "Percentage error = |experimental − accepted| ÷ accepted × 100"], ["t1.4", "Significant figures in calculated answers"]]}]}], "papers": {"hl": [{"sess": "May 2026", "tz": "TZ1", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_HL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_HL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZA", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Chemistry Paper 1A HL TZA.pdf", "ms": ""}, {"sess": "November 2025", "tz": "TZA", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Chemistry Paper 1B HL TZA.pdf", "ms": ""}, {"sess": "November 2025", "tz": "TZA", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Chemistry Paper 2 HL TZA.pdf", "ms": ""}, {"sess": "May 2025", "tz": "TZ1", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_HL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_HL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_HL_markscheme.pdf"}], "sl": [{"sess": "May 2026", "tz": "TZ1", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_SL_markscheme.pdf"}, {"sess": "November 2025", "tz": "TZA", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Chemistry Paper 1A SL TZA.pdf", "ms": ""}, {"sess": "November 2025", "tz": "TZA", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Chemistry Paper 1B SL TZA.pdf", "ms": ""}, {"sess": "November 2025", "tz": "TZA", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS N25/Chemistry Paper 2 SL TZA.pdf", "ms": ""}, {"sess": "May 2025", "tz": "", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/DONATED PAPERS M25/Chemistry SL Paper 2 M25.pdf", "ms": ""}, {"sess": "May 2025", "tz": "TZ1", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ1_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ1_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ1_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1A", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1A_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1B", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_1B_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Experimental sciences/Chemistry_paper_2_TZ3_SL_markscheme.pdf"}]}, "notes": {"S1.1": "topic-s1-1", "S1.2": "topic-s1-2", "S1.3": "topic-s1-3", "S1.4": "topic-s1-4", "S1.5": "topic-s1-5", "S2.1": "topic-s2-1", "S2.2": "topic-s2-2", "S2.3": "topic-s2-3", "S2.4": "topic-s2-4", "R1.1": "topic-r1-1", "R1.2": "topic-r1-2", "R1.3": "topic-r1-3", "R1.4": "topic-r1-4", "T.1": "topic-t-1"}, "tips": {}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 4 - Sciences/Chemistry/index.html"}, {"l": "Specimen papers (new-syllabus PDF)", "u": "https://brilliantlearning.in/wp-content/uploads/2025/02/Chemistry-Specimen-Papers-2025.pdf"}, {"l": "Subject reports (examiner feedback)", "u": "https://repo.pirateib.sh/IB SUBJECT REPORTS/Group 4 - Sciences/Chemistry/index.html"}], "links": [{"l": "masterorganicchemistry.com", "u": "https://www.masterorganicchemistry.com/"}, {"l": "ib-dead.weebly.com", "u": "https://ib-dead.weebly.com/ib-chemistry.html"}, {"l": "samthecamvet.wordpress.com", "u": "https://samthecamvet.wordpress.com/2020/07/30/free-ib-hl-sl-chemistry-notes/"}, {"l": "ibyourwayout.wordpress.com", "u": "https://ibyourwayout.wordpress.com/chemistry-hl/"}, {"l": "ibenigma.com", "u": "https://www.ibenigma.com/ib-chemistry"}]}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

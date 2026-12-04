@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>German ab initio · help-ib</title>
+<meta name="description" content="German ab initio for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band de" style="--c:var(--de)">
+  <div class="wrap row">
+    <div>
+      <h1>German ab initio<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Paper 1 Writing (30), Paper 2 Reading (40) and Listening (25). Topics: personal attributes, relationships, eating and drinking, physical well-being, neighbourhood.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<nav class="index" id="index" aria-label="Index">
+  <h2>Index</h2>
+  <div class="indexgrid">
+    <div class="indexgroup"><h3>Exam playbook</h3><a href="#exam-format">Format and scope</a><a href="#criteria">How Paper 1 is marked</a></div>
+    <div class="indexgroup"><h3>Writing</h3><a href="#tt-diary">Diary</a><a href="#tt-blog">Blog</a><a href="#tt-email">Formal email</a><a href="#tt-letter">Informal letter</a><a href="#tt-check">Before you hand in</a></div>
+    <div class="indexgroup"><h3>Vocabulary</h3><a href="#v-person">Personal attributes</a><a href="#v-rel">Relationships</a><a href="#v-food">Eating and drinking</a><a href="#v-health">Physical well-being</a><a href="#v-town">Neighbourhood</a></div>
+    <div class="indexgroup"><h3>Grammar and Paper 2</h3><a href="#g-verbs">Verbs</a><a href="#g-order">Word order and connectors</a><a href="#g-cases">Articles and cases</a><a href="#g-time">Time expressions</a><a href="#p2">Reading and listening</a></div>
+  </div>
+</nav>
+
+<section class="block" id="exam-format">
+  <h2>Format and scope</h2>
+  <p class="lead">School HYE scope: five topics (personal attributes, relationships, eating and drinking, physical well-being, neighbourhood) and four writing formats (diary, blog, formal email, informal letter).</p>
+  <div class="tablewrap"><table>
+    <tr><th>Paper</th><th>Marks</th><th>Time (IB)</th><th>What you do</th></tr>
+    <tr><td><strong>Paper 1 Writing</strong></td><td>30</td><td>1 h</td><td>Two tasks, 70–150 words each, each from a choice of three. Pick the text type from the box given.</td></tr>
+    <tr><td><strong>Paper 2 Reading</strong></td><td>40</td><td>1 h</td><td>Questions on three written texts.</td></tr>
+    <tr><td><strong>Paper 2 Listening</strong></td><td>25</td><td>45 min</td><td>Questions on three audio passages, each played twice.</td></tr>
+  </table></div>
+  <p>No dictionaries in any paper. The site assumes the German papers sit in the Grade 11 language block on Tue 15 Dec (listening 08:15, reading 10:00, writing 11:45). Check this against your timetable.</p>
+</section>
+
+<section class="block" id="criteria">
+  <h2>How Paper 1 is marked</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Criterion</th><th>Marks per task</th><th>How to get top band</th></tr>
+    <tr><td><strong>A Language</strong></td><td>6</td><td>Varied vocabulary; simple sentences done right plus a few complex ones (weil, Perfekt, modal verbs). Errors must not block meaning.</td></tr>
+    <tr><td><strong>B Message</strong></td><td>6</td><td>Answer every bullet point with detail and a reason. Ideas in a clear order.</td></tr>
+    <tr><td><strong>C Conceptual understanding</strong></td><td>3</td><td>The right format, register (du or Sie) and greeting for the audience.</td></tr>
+  </table></div>
+  <div class="exam"><span class="label">The easiest marks</span><p>Criterion C is three marks per task for format alone. Learn the four templates below until you can write the opening and closing without thinking.</p></div>
+</section>
+
+<section class="block" id="writing">
+  <h2>Writing: the four formats</h2>
+
+  <details class="topic" id="tt-diary" data-title="Diary" data-keywords="tagebuch diary liebes past tense">
+    <summary><span class="tog"></span><span class="num">W.1</span><span class="name">Diary (Tagebuch)</span><span class="tag">personal</span></summary>
+    <div class="body">
+      <ul><li>Top: <strong>Bangalore, Montag, den 14. Dezember</strong></li><li>Greeting: <strong>Liebes Tagebuch,</strong></li><li>Tell what happened today in the Perfekt, then how you feel.</li><li>End: <strong>Bis morgen!</strong> + first name</li></ul>
+      <blockquote><p>Bangalore, Samstag, den 12. Dezember</p><p>Liebes Tagebuch,</p><p>heute war ein toller Tag! Am Morgen bin ich mit meiner Schwester in den Park gegangen. Wir haben mit Bruno, unserem Hund, gespielt. Danach haben wir Pizza gegessen. Das war lecker! Am Nachmittag habe ich Hausaufgaben gemacht, aber das war langweilig. Ich bin jetzt müde, weil ich viel gelaufen bin.</p><p>Bis morgen!<br>Ravi</p></blockquote>
+      <p class="src">Today was a great day! In the morning I went to the park with my sister. We played with Bruno, our dog. Then we ate pizza. That was delicious! In the afternoon I did homework, but that was boring. I'm tired now because I walked a lot.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-blog" data-title="Blog" data-keywords="blog hallo leute ihr title readers">
+    <summary><span class="tog"></span><span class="num">W.2</span><span class="name">Blog</span><span class="tag">personal / mass media</span></summary>
+    <div class="body">
+      <ul><li>A <strong>title</strong> and a date.</li><li>Greeting: <strong>Hallo Leute!</strong> or <strong>Hallo zusammen!</strong></li><li>Speak to readers: <strong>ihr</strong> (Was esst ihr gern?).</li><li>End with a question and <strong>Bis bald!</strong> + name</li></ul>
+      <blockquote><p><strong>Mein gesunder Tag</strong> · 10. Dezember</p><p>Hallo Leute!</p><p>Heute schreibe ich über meine Gesundheit. Zum Frühstück esse ich immer Obst und trinke Milch. Ich spiele dreimal pro Woche Badminton, denn Sport macht mir Spaß. Manchmal esse ich Schokolade, aber nicht oft. Ich schlafe acht Stunden, weil Schlaf wichtig ist. Gestern habe ich einen Salat gemacht. Er war sehr lecker!</p><p>Und ihr? Was macht ihr für eure Gesundheit? Schreibt mir!</p><p>Bis bald!<br>Ravi</p></blockquote>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-email" data-title="Formal email" data-keywords="formal email betreff sehr geehrte sie mit freundlichen grüßen">
+    <summary><span class="tog"></span><span class="num">W.3</span><span class="name">Formal email</span><span class="tag">professional</span></summary>
+    <div class="body">
+      <ul><li><strong>Betreff:</strong> one short line saying what it is about.</li><li>Greeting: <strong>Sehr geehrte Frau Müller,</strong> / <strong>Sehr geehrter Herr Schmidt,</strong> / <strong>Sehr geehrte Damen und Herren,</strong></li><li>Use <strong>Sie</strong>, <strong>Ihnen</strong>, <strong>Ihr</strong> (capital S and I) the whole way.</li><li>End: <strong>Mit freundlichen Grüßen</strong> + full name (Ravi Kumar)</li></ul>
+      <blockquote><p>Betreff: Frage zum Sportverein</p><p>Sehr geehrte Damen und Herren,</p><p>ich heiße Ravi und ich bin sechzehn Jahre alt. Ich wohne in Bangalore und ich möchte Mitglied in Ihrem Sportverein werden. Ich spiele gern Badminton und ich trainiere jeden Tag. Können Sie mir bitte sagen, wann das Training beginnt? Was kostet ein Monat?</p><p>Vielen Dank für Ihre Hilfe.</p><p>Mit freundlichen Grüßen<br>Ravi Kumar</p></blockquote>
+      <div class="warn"><span class="label">Format traps</span><p>Never <em>Hallo</em> or <em>du</em> in a formal email. After the comma in the greeting, the next word is lowercase (ich heiße …).</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-letter" data-title="Informal letter" data-keywords="informal letter liebe lieber wie geht es dir liebe grüße du">
+    <summary><span class="tog"></span><span class="num">W.4</span><span class="name">Informal letter</span><span class="tag">personal</span></summary>
+    <div class="body">
+      <ol><li>Place and date top right: <strong>Bangalore, den 8. Dezember 2026</strong></li><li><strong>Liebe</strong> (girl) / <strong>Lieber</strong> (boy) + name + comma</li><li>First word after the greeting is lowercase: <strong>wie geht es dir? Mir geht es gut.</strong></li><li>Cover every bullet point.</li><li>A question back: <strong>Und du? …</strong></li><li><strong>Schreib mir bald!</strong></li><li><strong>Liebe Grüße</strong> + first name on the next line</li></ol>
+      <blockquote><p style="text-align:right">Bangalore, den 8. Dezember 2026</p><p>Lieber Rohan,</p><p>wie geht es dir? Mir geht es gut. Ich wohne jetzt in einer neuen Wohnung. In meiner Nähe gibt es einen Park, einen Supermarkt und ein Kino. Das finde ich toll! Aber es ist ein bisschen laut, denn die Straße ist groß. Am Wochenende bin ich mit meinem Vater ins Kino gegangen.</p><p>Und du? Wie ist dein Wohnort? Schreib mir bald!</p><p>Liebe Grüße<br>Ravi</p></blockquote>
+      <div class="warn"><span class="label">Format traps</span><p><em>Ich bin gut</em> means "I am good at something". Always <strong>Mir geht es gut</strong>. Dates use a full stop: <strong>den 8. Dezember</strong>.</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-check" data-title="Before you hand in" data-keywords="checklist connectors opinion past tense frequency">
+    <summary><span class="tog"></span><span class="num">W.5</span><span class="name">Before you hand in</span><span class="tag">checklist</span></summary>
+    <div class="body">
+      <ul class="checklist">
+        <li>Right format, greeting and closing; right "you" (du / ihr / Sie)</li>
+        <li>Every bullet point answered, with a reason</li>
+        <li>70–150 words</li>
+        <li>3 or more connectors (und, aber, denn, weil)</li>
+        <li>1 opinion (Ich finde … toll / Ich mag …)</li>
+        <li>1 Perfekt sentence (Gestern habe ich … gemacht)</li>
+        <li>2 frequency words (immer, oft, manchmal, jeden Tag, nie)</li>
+        <li>Verb second; weil sends the verb to the end</li>
+        <li>Masculine accusative: einen / den / meinen</li>
+        <li>Every noun has a capital letter</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="vocab">
+  <h2>Vocabulary by topic</h2>
+
+  <details class="topic" id="v-person" data-title="Personal attributes" data-keywords="aussehen charakter groß klein haare augen nett lustig">
+    <summary><span class="tog"></span><span class="num">T.1</span><span class="name">Personal attributes</span><span class="tag">Identitäten</span></summary>
+    <div class="body">
+      <div class="twocol"><div><h3>Aussehen (appearance)</h3><div class="tablewrap"><table>
+        <tr><td>groß / klein</td><td>tall / short</td></tr><tr><td>schlank</td><td>slim</td></tr><tr><td>kurze / lange Haare</td><td>short / long hair</td></tr><tr><td>schwarze / braune Haare</td><td>black / brown hair</td></tr><tr><td>blaue / braune Augen</td><td>blue / brown eyes</td></tr><tr><td>Er trägt eine Brille.</td><td>He wears glasses.</td></tr></table></div></div>
+      <div><h3>Charakter (personality)</h3><div class="tablewrap"><table>
+        <tr><td>nett / freundlich</td><td>nice / friendly</td></tr><tr><td>lustig</td><td>funny</td></tr><tr><td>ruhig</td><td>quiet, calm</td></tr><tr><td>fleißig / faul</td><td>hard-working / lazy</td></tr><tr><td>schüchtern</td><td>shy</td></tr><tr><td>sportlich</td><td>sporty</td></tr><tr><td>hilfsbereit</td><td>helpful</td></tr></table></div></div></div>
+      <p><strong>Model:</strong> Ich heiße Ravi. Ich bin sechzehn Jahre alt und ich wohne in Bangalore. Ich habe kurze, schwarze Haare und braune Augen. Ich bin sportlich und ziemlich lustig, aber manchmal bin ich faul.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="v-rel" data-title="Relationships" data-keywords="familie bruder schwester eltern freund freundin haustier hund">
+    <summary><span class="tog"></span><span class="num">T.2</span><span class="name">Relationships</span><span class="tag">Identitäten</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>German</th><th>English</th><th>Plural</th></tr>
+        <tr><td>der Vater / die Mutter</td><td>father / mother</td><td>die Eltern (parents)</td></tr>
+        <tr><td>der Bruder</td><td>brother</td><td>die Brüder</td></tr>
+        <tr><td>die Schwester</td><td>sister</td><td>die Schwestern</td></tr>
+        <tr><td>der Großvater / die Großmutter</td><td>grandfather / grandmother</td><td>die Großeltern</td></tr>
+        <tr><td>der Freund / die Freundin</td><td>(male / female) friend</td><td>die Freunde</td></tr>
+        <tr><td>das Haustier</td><td>pet</td><td>die Haustiere</td></tr>
+      </table></div>
+      <p>Useful: <strong>Ich verstehe mich gut mit meiner Schwester.</strong> (I get on well with my sister.) <strong>Mein bester Freund heißt Rohan.</strong> <strong>Wir spielen oft zusammen.</strong></p>
+      <div class="warn"><span class="label">Accusative after haben</span><p>Ich habe <strong>einen</strong> Bruder, <strong>eine</strong> Schwester, <strong>ein</strong> Haustier. Only the masculine changes.</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="v-food" data-title="Eating and drinking" data-keywords="essen trinken frühstück mittagessen abendessen obst gemüse brot gern lieber am liebsten restaurant">
+    <summary><span class="tog"></span><span class="num">T.3</span><span class="name">Eating and drinking</span><span class="tag">Erfahrungen</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>der (masculine)</th><th>die (feminine)</th><th>das (neuter)</th></tr>
+        <tr><td>der Apfel (apple)</td><td>die Banane (banana)</td><td>das Brot (bread)</td></tr>
+        <tr><td>der Reis (rice)</td><td>die Milch (milk)</td><td>das Obst (fruit)</td></tr>
+        <tr><td>der Käse (cheese)</td><td>die Suppe (soup)</td><td>das Gemüse (vegetables)</td></tr>
+        <tr><td>der Saft (juice)</td><td>die Schokolade (chocolate)</td><td>das Wasser (water)</td></tr>
+        <tr><td>der Kaffee (coffee)</td><td>die Kartoffel (potato)</td><td>das Ei (egg)</td></tr>
+        <tr><td>der Tee (tea)</td><td>die Pizza (pizza)</td><td>das Fleisch (meat)</td></tr>
+        <tr><td>der Salat (salad)</td><td>die Nudeln, pl. (pasta)</td><td>das Hähnchen (chicken)</td></tr>
+      </table></div>
+      <p><strong>Meals:</strong> das Frühstück (breakfast), das Mittagessen (lunch), das Abendessen (dinner). <strong>Zum Frühstück esse ich Brot mit Käse.</strong></p>
+      <p><strong>Likes:</strong> Ich esse <strong>gern</strong> Pizza. Ich trinke <strong>lieber</strong> Saft. <strong>Am liebsten</strong> esse ich Reis mit Hähnchen. Das schmeckt lecker / nicht gut.</p>
+      <p><strong>Ordering:</strong> Ich möchte eine Suppe, bitte. Ich hätte gern ein Wasser. Was kostet das? Die Rechnung, bitte.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="v-health" data-title="Physical well-being" data-keywords="gesundheit körper kopf bauch schmerzen sport schlafen gesund ungesund solltest">
+    <summary><span class="tog"></span><span class="num">T.4</span><span class="name">Physical well-being</span><span class="tag">Identitäten</span></summary>
+    <div class="body">
+      <div class="twocol"><div><h3>Der Körper</h3><div class="tablewrap"><table>
+        <tr><td>der Kopf</td><td>head</td></tr><tr><td>der Bauch</td><td>stomach</td></tr><tr><td>der Rücken</td><td>back</td></tr><tr><td>das Bein</td><td>leg</td></tr><tr><td>der Arm</td><td>arm</td></tr><tr><td>der Hals</td><td>throat</td></tr></table></div></div>
+      <div><h3>Saying what hurts</h3><p>Ich habe <strong>Kopfschmerzen</strong> / <strong>Bauchschmerzen</strong>.</p><p>Mein Bein <strong>tut weh</strong>. Mir <strong>tut</strong> der Rücken <strong>weh</strong>.</p><p>Ich bin krank. Ich bin müde.</p></div></div>
+      <h3>Healthy habits</h3>
+      <p>gesund essen · Sport treiben · genug schlafen · viel Wasser trinken · nicht rauchen · ungesund (unhealthy)</p>
+      <p><strong>Advice:</strong> Du <strong>solltest</strong> mehr Wasser <strong>trinken</strong>. Man <strong>soll</strong> jeden Tag Obst <strong>essen</strong>. (Modal verb in position 2, infinitive at the end.)</p>
+    </div>
+  </details>
+
+  <details class="topic" id="v-town" data-title="Neighbourhood" data-keywords="wohnort stadt park kino supermarkt bank es gibt neben gegenüber laut ruhig">
+    <summary><span class="tog"></span><span class="num">T.5</span><span class="name">Neighbourhood</span><span class="tag">Soziale Organisation</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>der</th><th>die</th><th>das</th></tr>
+        <tr><td>der Park</td><td>die Bank (bank)</td><td>das Kino (cinema)</td></tr>
+        <tr><td>der Supermarkt</td><td>die Schule</td><td>das Krankenhaus (hospital)</td></tr>
+        <tr><td>der Bahnhof (station)</td><td>die Bibliothek (library)</td><td>das Restaurant</td></tr>
+        <tr><td>der Markt</td><td>die Post (post office)</td><td>das Schwimmbad (pool)</td></tr>
+      </table></div>
+      <p><strong>Es gibt + accusative:</strong> In meiner Stadt gibt es <strong>einen</strong> Park, <strong>eine</strong> Bibliothek und <strong>ein</strong> Kino. Es gibt <strong>keinen</strong> Bahnhof.</p>
+      <p><strong>Where:</strong> in der Nähe von (near), neben (next to), gegenüber (opposite), im Zentrum (in the centre).</p>
+      <p><strong>Opinion:</strong> Mein Wohnort ist ruhig / laut / schön / sauber / schmutzig. Ich wohne gern hier, <strong>weil</strong> es viele Parks <strong>gibt</strong>.</p>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="grammar">
+  <h2>Grammar for accuracy</h2>
+
+  <details class="topic" id="g-verbs" data-title="Verbs" data-keywords="present tense endings sein haben stem change separable modal perfekt participle">
+    <summary><span class="tog"></span><span class="num">G.1</span><span class="name">Verbs</span><span class="tag">Criterion A</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th></th><th>spielen</th><th>sein</th><th>haben</th><th>essen</th><th>fahren</th></tr>
+        <tr><td>ich</td><td>spiele</td><td>bin</td><td>habe</td><td>esse</td><td>fahre</td></tr>
+        <tr><td>du</td><td>spielst</td><td>bist</td><td>hast</td><td>isst</td><td>fährst</td></tr>
+        <tr><td>er/sie/es</td><td>spielt</td><td>ist</td><td>hat</td><td>isst</td><td>fährt</td></tr>
+        <tr><td>wir</td><td>spielen</td><td>sind</td><td>haben</td><td>essen</td><td>fahren</td></tr>
+        <tr><td>ihr</td><td>spielt</td><td>seid</td><td>habt</td><td>esst</td><td>fahrt</td></tr>
+        <tr><td>sie/Sie</td><td>spielen</td><td>sind</td><td>haben</td><td>essen</td><td>fahren</td></tr>
+      </table></div>
+      <p><strong>Separable verbs:</strong> the prefix goes to the end. aufstehen → Ich <strong>stehe</strong> um 7 Uhr <strong>auf</strong>. fernsehen → Ich <strong>sehe</strong> am Abend <strong>fern</strong>. einkaufen → Wir <strong>kaufen</strong> im Supermarkt <strong>ein</strong>.</p>
+      <p><strong>Modal verbs:</strong> können (can), müssen (must), wollen (want), möchten (would like). The infinitive goes to the end: Ich <strong>kann</strong> gut <strong>schwimmen</strong>.</p>
+      <h3>Perfekt (past tense for writing)</h3>
+      <p>haben or sein in position 2, past participle at the end. Use <strong>sein</strong> for movement and change (gehen, fahren, kommen, bleiben).</p>
+      <div class="tablewrap"><table>
+        <tr><th>Infinitive</th><th>Perfekt</th></tr>
+        <tr><td>spielen</td><td>ich habe gespielt</td></tr><tr><td>machen</td><td>ich habe gemacht</td></tr><tr><td>essen</td><td>ich habe gegessen</td></tr><tr><td>trinken</td><td>ich habe getrunken</td></tr><tr><td>sehen</td><td>ich habe gesehen</td></tr><tr><td>gehen</td><td>ich bin gegangen</td></tr><tr><td>fahren</td><td>ich bin gefahren</td></tr><tr><td>aufstehen</td><td>ich bin aufgestanden</td></tr>
+      </table></div>
+      <p>Also learn two simple past forms: <strong>war</strong> (was) and <strong>hatte</strong> (had). Das <strong>war</strong> super!</p>
+    </div>
+  </details>
+
+  <details class="topic" id="g-order" data-title="Word order and connectors" data-keywords="verb second word order weil denn und aber oder inversion">
+    <summary><span class="tog"></span><span class="num">G.2</span><span class="name">Word order and connectors</span><span class="tag">Criterion A</span></summary>
+    <div class="body">
+      <p><strong>Verb second:</strong> the conjugated verb is always the second idea. If you start with a time, the subject moves behind the verb: <strong>Am Wochenende spiele ich</strong> Badminton.</p>
+      <div class="tablewrap"><table>
+        <tr><th>Connector</th><th>Meaning</th><th>Word order</th><th>Example</th></tr>
+        <tr><td>und, aber, oder</td><td>and, but, or</td><td>normal</td><td>Ich esse Obst, aber ich mag kein Gemüse.</td></tr>
+        <tr><td>denn</td><td>because</td><td>normal</td><td>Ich trinke Wasser, denn es ist gesund.</td></tr>
+        <tr><td>weil</td><td>because</td><td>verb to the end</td><td>Ich trinke Wasser, weil es gesund <strong>ist</strong>.</td></tr>
+        <tr><td>dann, danach</td><td>then, after that</td><td>verb next</td><td>Danach <strong>gehe</strong> ich nach Hause.</td></tr>
+      </table></div>
+      <p>Comma before aber, denn and weil.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="g-cases" data-title="Articles and cases" data-keywords="nominative accusative der den ein einen kein nicht possessive mein dein">
+    <summary><span class="tog"></span><span class="num">G.3</span><span class="name">Articles, kein and possessives</span><span class="tag">Criterion A</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th></th><th>masculine</th><th>feminine</th><th>neuter</th><th>plural</th></tr>
+        <tr><td>Nominative (subject)</td><td>der / ein / mein</td><td>die / eine / meine</td><td>das / ein / mein</td><td>die / – / meine</td></tr>
+        <tr><td>Accusative (object)</td><td><strong>den / einen / meinen</strong></td><td>die / eine / meine</td><td>das / ein / mein</td><td>die / – / meine</td></tr>
+      </table></div>
+      <p>The accusative comes after most verbs (haben, essen, sehen, mögen) and after <strong>es gibt</strong>.</p>
+      <p><strong>kein</strong> negates a noun with ein or no article: Ich habe <strong>keinen</strong> Hund. <strong>nicht</strong> negates everything else: Das ist <strong>nicht</strong> gesund.</p>
+      <p>Possessives take the same endings as ein: mein, dein, sein (his), ihr (her), unser, euer, Ihr (your, formal). Ich besuche <strong>meinen</strong> Großvater.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="g-time" data-title="Time expressions" data-keywords="uhrzeit halb viertel nach vor am im um tage monate jahreszeiten">
+    <summary><span class="tog"></span><span class="num">G.4</span><span class="name">Time expressions</span><span class="tag">Reading + listening</span></summary>
+    <div class="body">
+      <p><strong>um</strong> + clock time (um 8 Uhr) · <strong>am</strong> + day or part of day (am Montag, am Abend, am Wochenende) · <strong>im</strong> + month or season (im Dezember, im Winter).</p>
+      <div class="tablewrap"><table>
+        <tr><th>Time</th><th>Offiziell</th><th>Inoffiziell</th></tr>
+        <tr><td>7:15</td><td>sieben Uhr fünfzehn</td><td>Viertel nach sieben</td></tr>
+        <tr><td>8:30</td><td>acht Uhr dreißig</td><td><strong>halb neun</strong></td></tr>
+        <tr><td>9:45</td><td>neun Uhr fünfundvierzig</td><td>Viertel vor zehn</td></tr>
+        <tr><td>16:30</td><td>sechzehn Uhr dreißig</td><td>halb fünf</td></tr>
+      </table></div>
+      <div class="warn"><span class="label">The big trap</span><p><strong>halb drei</strong> is 2:30 (half way to three), not 3:30.</p></div>
+      <p>Frequency: immer (always), oft (often), manchmal (sometimes), selten (rarely), nie (never), jeden Tag (every day), zweimal pro Woche (twice a week).</p>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="p2">
+  <h2>Reading and listening</h2>
+  <details class="topic" id="p2-read" data-title="Reading strategy" data-keywords="reading true false justification order nicht nie nur">
+    <summary><span class="tog"></span><span class="num">R.1</span><span class="name">Reading (40 marks)</span><span class="tag">Paper 2</span></summary>
+    <div class="body">
+      <ol><li>Read the questions first, then the text.</li><li>Answers come in the same order as the text.</li><li>True/false justification: copy the exact words from the text, nothing more.</li><li>Watch the small words that flip meaning: nicht, kein, nie, nur, immer, manchmal, allein, zusammen.</li><li>The answer often comes after <strong>aber</strong>.</li><li>Close numbers are traps: 300 vs 3.200 (German uses a full stop for thousands).</li></ol>
+    </div>
+  </details>
+  <details class="topic" id="p2-listen" data-title="Listening strategy" data-keywords="listening audio twice numbers times correction">
+    <summary><span class="tog"></span><span class="num">L.1</span><span class="name">Listening (25 marks)</span><span class="tag">Paper 2</span></summary>
+    <div class="body">
+      <ol><li>Read every question before the audio starts and predict the type of answer.</li><li>Listen for numbers, times, days, prices and places.</li><li>First listen: notes. Second listen: check.</li><li>Missed a word? Move on; the audio will not wait.</li><li>If the speaker corrects themselves ("am Montag … nein, am Dienstag"), the second one is the answer.</li></ol>
+      <p class="src">Sources: IB Language ab initio guide (first assessment 2020); your German HYE notes chat (scope, formats and models).</p>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+
+
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "de", "units": [{"name": "Paper 1 // Writing (30 marks)", "topics": [{"num": "W.1", "name": "Text types and their conventions", "tag": "", "items": [["w1.1", "Diary (Tagebuch): place + date, Liebes Tagebuch, past tense for what happened, feelings, Bis morgen!"], ["w1.2", "Blog: title, date, Hallo Leute!, du/ihr register, questions to readers, Bis bald!"], ["w1.3", "Formal email: Betreff, Sehr geehrte Frau / Sehr geehrter Herr …, Sie throughout, Mit freundlichen Grüßen + full name"], ["w1.4", "Informal letter: Ort, den … (top right), Liebe/Lieber …, first word lowercase, Wie geht es dir?, Liebe Grüße"], ["w1.5", "Two tasks, 70–150 words each (IB guide); cover every bullet point"]]}, {"num": "W.2", "name": "Criteria and how to score", "tag": "", "items": [["w2.1", "Criterion A Language (6 per task): accurate verbs, articles, word order; some variety"], ["w2.2", "Criterion B Message (6 per task): every bullet answered with detail and reasons"], ["w2.3", "Criterion C Conceptual understanding (3 per task): right format, register and audience"], ["w2.4", "Use the checklist: 3+ connectors, 1 opinion, 1 past-tense sentence, 2 frequency words"]]}]}, {"name": "Topics // Vocabulary", "topics": [{"num": "T.1", "name": "Personal attributes", "tag": "", "items": [["t1.1", "Appearance: groß, klein, schlank, lange/kurze Haare, blaue Augen, eine Brille tragen"], ["t1.2", "Personality: nett, freundlich, lustig, ruhig, faul, fleißig, schüchtern, sportlich"], ["t1.3", "Introducing yourself: Name, Alter, Wohnort, Geburtstag, Hobbys"]]}, {"num": "T.2", "name": "Relationships", "tag": "", "items": [["t2.1", "Family members with articles and plurals (der Bruder, die Schwester, die Eltern …)"], ["t2.2", "Friends: der beste Freund / die beste Freundin; sich gut verstehen mit"], ["t2.3", "Pets: das Haustier, der Hund, die Katze; Ich habe einen Hund"]]}, {"num": "T.3", "name": "Eating and drinking", "tag": "", "items": [["t3.1", "Meals: das Frühstück, das Mittagessen, das Abendessen; zum Frühstück esse ich …"], ["t3.2", "Food and drink vocabulary with genders"], ["t3.3", "Likes and dislikes: gern, lieber, am liebsten; Ich mag …, … schmeckt gut"], ["t3.4", "Ordering and shopping: Ich möchte …, Was kostet …?, Ich hätte gern …"]]}, {"num": "T.4", "name": "Physical well-being", "tag": "", "items": [["t4.1", "Body parts and Mir tut … weh / Ich habe Kopfschmerzen"], ["t4.2", "Healthy habits: gesund essen, Sport treiben, genug schlafen, viel Wasser trinken"], ["t4.3", "Giving advice with du solltest … / man soll …"]]}, {"num": "T.5", "name": "Neighbourhood", "tag": "", "items": [["t5.1", "Places in town with articles: der Park, die Bank, das Kino, der Supermarkt …"], ["t5.2", "Es gibt + accusative (Es gibt einen Park); prepositions in der Nähe von, neben, gegenüber"], ["t5.3", "Describing your area and opinion: ruhig, laut, schön, Ich wohne gern hier, weil …"]]}]}, {"name": "Grammar // Accuracy", "topics": [{"num": "G.1", "name": "Verbs and word order", "tag": "", "items": [["g1.1", "Present tense: regular endings (-e, -st, -t, -en, -t, -en) and sein, haben"], ["g1.2", "Stem-changing verbs: essen (isst), fahren (fährt), lesen (liest), sprechen (spricht)"], ["g1.3", "Verb second: Am Wochenende spiele ich Fußball"], ["g1.4", "Separable verbs: aufstehen → Ich stehe um 7 Uhr auf"], ["g1.5", "Modal verbs: können, müssen, wollen, möchten + infinitive at the end"], ["g1.6", "Perfekt: haben/sein + past participle (Ich habe Pizza gegessen. Ich bin ins Kino gegangen.)"]]}, {"num": "G.2", "name": "Nouns, articles and connectors", "tag": "", "items": [["g2.1", "Nominative vs accusative articles: der → den, ein → einen (only masculine changes)"], ["g2.2", "kein/keine for no; nicht for not"], ["g2.3", "Possessives: mein, dein, sein, ihr + accusative endings (meinen Bruder)"], ["g2.4", "Connectors: und, aber, oder, denn (normal order); weil (verb to the end)"], ["g2.5", "Time: um 8 Uhr, am Montag, im Dezember; clock times offiziell and inoffiziell (halb drei = 2:30)"]]}]}, {"name": "Paper 2 // Reading and listening", "topics": [{"num": "R.1", "name": "Reading (40 marks)", "tag": "", "items": [["r1.1", "Read the questions first; answers follow the order of the text"], ["r1.2", "True/false justification: copy the exact words from the text"], ["r1.3", "Watch meaning-flippers: nicht, kein, nie, nur, immer, manchmal, aber"]]}, {"num": "L.1", "name": "Listening (25 marks)", "tag": "", "items": [["l1.1", "Read every question before the audio; predict the answer type (number, place, time)"], ["l1.2", "First listen: notes. Second listen: check"], ["l1.3", "If the speaker corrects themselves, the second answer counts"]]}]}], "papers": {"sl": [{"sess": "May 2026", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_listening_comprehension_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_listening_comprehension_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension_TZ1_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension_TZ2_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_listening_comprehension_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_listening_comprehension_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension_TZ2_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ3_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_paper_1_TZ3_SL_markscheme.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_listening_comprehension__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_listening_comprehension__SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension__SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ2_SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_listening_comprehension__SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_listening_comprehension__SL_markscheme.4.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2 Reading", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_paper_2_reading_comprehension__SL_marksc.pdf", "ms": ""}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ1_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ1_SL_markscheme.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ2_SL.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/German_ab_initio_paper_1__TZ2_SL_markscheme.pdf"}]}, "notes": {"W.1": "tt-diary", "W.2": "criteria", "T.1": "v-person", "T.2": "v-rel", "T.3": "v-food", "T.4": "v-health", "T.5": "v-town", "G.1": "g-verbs", "R.1": "p2-read", "L.1": "p2-listen", "G.2": "g-order"}, "tips": {}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 2 - Language Acquisition/German ab initio/index.html"}], "links": []}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

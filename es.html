@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<title>Spanish ab initio · help-ib</title>
+<meta name="description" content="Spanish ab initio for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band es" style="--c:var(--es)">
+  <div class="wrap row">
+    <div>
+      <h1>Spanish ab initio<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Paper 1 Writing (30), Paper 2 Reading (40) and Listening (25). Topics assumed to match German ab initio at the same school.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<nav class="index" id="index" aria-label="Index">
+  <h2>Index</h2>
+  <div class="indexgrid">
+    <div class="indexgroup"><h3>Exam playbook</h3><a href="#exam-format">Format and scope</a><a href="#criteria">How Paper 1 is marked</a></div>
+    <div class="indexgroup"><h3>Writing</h3><a href="#tt-diary">Diary</a><a href="#tt-blog">Blog</a><a href="#tt-email">Formal email</a><a href="#tt-letter">Informal letter</a><a href="#tt-check">Before you hand in</a></div>
+    <div class="indexgroup"><h3>Vocabulary</h3><a href="#v-person">Personal attributes</a><a href="#v-rel">Relationships</a><a href="#v-food">Eating and drinking</a><a href="#v-health">Physical well-being</a><a href="#v-town">Neighbourhood</a></div>
+    <div class="indexgroup"><h3>Grammar and Paper 2</h3><a href="#g-verbs">Verbs</a><a href="#g-past">Past and future</a><a href="#g-nouns">Nouns and adjectives</a><a href="#g-time">Time expressions</a><a href="#p2-read">Reading</a><a href="#p2-listen">Listening</a></div>
+  </div>
+</nav>
+
+<section class="block" id="exam-format">
+  <h2>Format and scope</h2>
+  <p class="lead">The school's Spanish HYE scope was not available, so this page uses the same five topics and four formats as German ab initio at the same school. Check them with your teacher.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Paper</th><th>Marks</th><th>Time (IB)</th><th>What you do</th></tr>
+    <tr><td><strong>Paper 1 Writing</strong></td><td>30</td><td>1 h</td><td>Two tasks, 70–150 words each, each from a choice of three. Pick the text type from the box.</td></tr>
+    <tr><td><strong>Paper 2 Reading</strong></td><td>40</td><td>1 h</td><td>Questions on three written texts.</td></tr>
+    <tr><td><strong>Paper 2 Listening</strong></td><td>25</td><td>45 min</td><td>Questions on three audio passages, each played twice.</td></tr>
+  </table></div>
+  <p>No dictionaries in any paper.</p>
+</section>
+
+<section class="block" id="criteria">
+  <h2>How Paper 1 is marked</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Criterion</th><th>Marks per task</th><th>How to get top band</th></tr>
+    <tr><td><strong>A Language</strong></td><td>6</td><td>Varied vocabulary; simple sentences done right plus some complex ones (porque, pretérito, ir a, tener que). Errors must not block meaning.</td></tr>
+    <tr><td><strong>B Message</strong></td><td>6</td><td>Every bullet point answered with detail and a reason.</td></tr>
+    <tr><td><strong>C Conceptual understanding</strong></td><td>3</td><td>Right format, register (tú or usted) and greeting.</td></tr>
+  </table></div>
+</section>
+
+<section class="block" id="writing">
+  <h2>Writing: the four formats</h2>
+
+  <details class="topic" id="tt-diary" data-title="Diary" data-keywords="diario querido diario past">
+    <summary><span class="tog"></span><span class="num">W.1</span><span class="name">Diary (diario)</span><span class="tag">personal</span></summary>
+    <div class="body">
+      <ul><li>Top: <strong>Sábado, 12 de diciembre</strong></li><li>Greeting: <strong>Querido diario:</strong> (Spanish uses a colon)</li><li>What happened today in the pretérito, then feelings.</li><li>End: <strong>¡Hasta mañana!</strong></li></ul>
+      <blockquote><p>Sábado, 12 de diciembre</p><p>Querido diario:</p><p>Hoy fue un día genial. Por la mañana fui al parque con mi hermana y jugamos con nuestro perro. Después comimos una pizza en un restaurante. ¡Estaba muy rica! Por la tarde hice los deberes, pero fueron aburridos. Ahora estoy cansado porque caminé mucho. Mañana voy a visitar a mis abuelos.</p><p>¡Hasta mañana!</p></blockquote>
+      <p class="src">Today was a great day. In the morning I went to the park with my sister and we played with our dog. Then we ate pizza in a restaurant. It was delicious! In the afternoon I did my homework, but it was boring. Now I'm tired because I walked a lot. Tomorrow I'm going to visit my grandparents.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-blog" data-title="Blog" data-keywords="blog hola a todos vosotros">
+    <summary><span class="tog"></span><span class="num">W.2</span><span class="name">Blog</span><span class="tag">personal / mass media</span></summary>
+    <div class="body">
+      <ul><li>A <strong>title</strong> and a date.</li><li>Greeting: <strong>¡Hola a todos!</strong></li><li>Speak to readers with <strong>vosotros</strong> (¿Qué coméis vosotros?).</li><li>End with a question and <strong>¡Hasta pronto!</strong></li></ul>
+      <blockquote><p><strong>Mi vida sana</strong> · 10 de diciembre</p><p>¡Hola a todos!</p><p>Hoy quiero hablar de mi salud. Siempre desayuno fruta y bebo leche. Juego al bádminton tres veces a la semana porque me encanta el deporte. A veces como chocolate, pero no mucho. Duermo ocho horas porque es importante. Ayer preparé una ensalada y estaba muy buena.</p><p>¿Y vosotros? ¿Qué hacéis para estar sanos? ¡Escribidme!</p><p>¡Hasta pronto!</p></blockquote>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-email" data-title="Formal email" data-keywords="correo formal asunto estimado usted atentamente">
+    <summary><span class="tog"></span><span class="num">W.3</span><span class="name">Formal email</span><span class="tag">professional</span></summary>
+    <div class="body">
+      <ul><li><strong>Asunto:</strong> one short line.</li><li>Greeting: <strong>Estimada señora García:</strong> / <strong>Estimado señor López:</strong> / <strong>Estimados señores:</strong></li><li>Use <strong>usted</strong> (third-person verb forms: ¿Puede usted …?) the whole way.</li><li>End: <strong>Atentamente,</strong> + full name</li></ul>
+      <blockquote><p>Asunto: Información sobre el club de deportes</p><p>Estimados señores:</p><p>Me llamo Ana y tengo dieciséis años. Vivo en Bangalore y quiero ser socia de su club de deportes. Me gusta mucho el tenis y entreno todos los días. ¿Me puede decir cuándo empiezan las clases? ¿Cuánto cuesta un mes?</p><p>Muchas gracias por su ayuda.</p><p>Atentamente,<br>Ana Rao</p></blockquote>
+      <div class="warn"><span class="label">Format traps</span><p>Never <em>¡Hola!</em> or <em>tú</em> in a formal email. "Su club", not "tu club".</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-letter" data-title="Informal letter" data-keywords="carta informal querido querida qué tal un abrazo tú">
+    <summary><span class="tog"></span><span class="num">W.4</span><span class="name">Informal letter</span><span class="tag">personal</span></summary>
+    <div class="body">
+      <ol><li>Place and date: <strong>Bangalore, 8 de diciembre de 2026</strong></li><li><strong>Querido</strong> (boy) / <strong>Querida</strong> (girl) + name + colon</li><li>Opening: <strong>¿Qué tal? Yo estoy bien.</strong></li><li>Cover every bullet point.</li><li>A question back: <strong>¿Y tú? …</strong></li><li><strong>¡Escríbeme pronto!</strong></li><li><strong>Un abrazo</strong> / <strong>Besos</strong> + name</li></ol>
+      <blockquote><p style="text-align:right">Bangalore, 8 de diciembre de 2026</p><p>Querido Pablo:</p><p>¿Qué tal? Yo estoy bien. Ahora vivo en un piso nuevo. Cerca de mi casa hay un parque, un supermercado y un cine. ¡Me encanta! Pero es un poco ruidoso porque la calle es muy grande. El fin de semana pasado fui al cine con mi padre.</p><p>¿Y tú? ¿Cómo es tu barrio? ¡Escríbeme pronto!</p><p>Un abrazo,<br>Ana</p></blockquote>
+    </div>
+  </details>
+
+  <details class="topic" id="tt-check" data-title="Before you hand in" data-keywords="checklist connectors opinion">
+    <summary><span class="tog"></span><span class="num">W.5</span><span class="name">Before you hand in</span><span class="tag">checklist</span></summary>
+    <div class="body">
+      <ul class="checklist">
+        <li>Right format, greeting and closing; tú / vosotros / usted</li>
+        <li>Every bullet point answered, with a reason</li>
+        <li>70–150 words</li>
+        <li>3 or more connectors (y, pero, porque, también, además)</li>
+        <li>1 opinion (Me gusta … / Creo que …)</li>
+        <li>1 past sentence (Ayer fui …) and 1 future (Voy a …)</li>
+        <li>2 frequency words (siempre, a veces, nunca, todos los días)</li>
+        <li>Adjectives agree; gusta vs gustan</li>
+        <li>Accents and ¿ ¡ at the start of questions and exclamations</li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="vocab">
+  <h2>Vocabulary by topic</h2>
+
+  <details class="topic" id="v-person" data-title="Personal attributes" data-keywords="alto bajo pelo ojos simpático divertido">
+    <summary><span class="tog"></span><span class="num">T.1</span><span class="name">Personal attributes</span><span class="tag">Identidades</span></summary>
+    <div class="body">
+      <div class="twocol"><div><h3>Físico</h3><div class="tablewrap"><table>
+        <tr><td>alto / bajo</td><td>tall / short</td></tr><tr><td>delgado</td><td>slim</td></tr><tr><td>el pelo corto / largo</td><td>short / long hair</td></tr><tr><td>el pelo negro / castaño / rubio</td><td>black / brown / blond hair</td></tr><tr><td>los ojos marrones / azules</td><td>brown / blue eyes</td></tr><tr><td>Lleva gafas.</td><td>He/she wears glasses.</td></tr></table></div></div>
+      <div><h3>Carácter</h3><div class="tablewrap"><table>
+        <tr><td>simpático</td><td>nice</td></tr><tr><td>divertido</td><td>fun, funny</td></tr><tr><td>tranquilo</td><td>calm, quiet</td></tr><tr><td>trabajador / perezoso</td><td>hard-working / lazy</td></tr><tr><td>tímido</td><td>shy</td></tr><tr><td>deportista</td><td>sporty</td></tr></table></div></div></div>
+      <p><strong>Model:</strong> Me llamo Ana. Tengo dieciséis años y vivo en Bangalore. Soy alta y tengo el pelo largo y negro. Soy simpática y bastante divertida, pero a veces soy perezosa.</p>
+      <div class="warn"><span class="label">Agreement</span><p>Adjectives match the noun: él es alt<strong>o</strong>, ella es alt<strong>a</strong>, ellos son alt<strong>os</strong>. Adjectives ending in -e or -ista do not change for gender (inteligente, deportista).</p></div>
+    </div>
+  </details>
+
+  <details class="topic" id="v-rel" data-title="Relationships" data-keywords="familia padre madre hermano amigo mascota perro">
+    <summary><span class="tog"></span><span class="num">T.2</span><span class="name">Relationships</span><span class="tag">Identidades</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>Spanish</th><th>English</th></tr>
+        <tr><td>el padre / la madre / los padres</td><td>father / mother / parents</td></tr>
+        <tr><td>el hermano / la hermana / los hermanos</td><td>brother / sister / siblings</td></tr>
+        <tr><td>el abuelo / la abuela / los abuelos</td><td>grandfather / grandmother / grandparents</td></tr>
+        <tr><td>el tío / la tía, el primo / la prima</td><td>uncle / aunt, cousin</td></tr>
+        <tr><td>el amigo / la amiga</td><td>friend</td></tr>
+        <tr><td>la mascota</td><td>pet</td></tr>
+      </table></div>
+      <p>Useful: <strong>Me llevo bien con mi hermana.</strong> (I get on well with my sister.) <strong>Mi mejor amigo se llama Pablo.</strong> <strong>Tengo un perro que se llama Bruno.</strong></p>
+    </div>
+  </details>
+
+  <details class="topic" id="v-food" data-title="Eating and drinking" data-keywords="comida desayuno cena fruta verdura gustar encantar restaurante">
+    <summary><span class="tog"></span><span class="num">T.3</span><span class="name">Eating and drinking</span><span class="tag">Experiencias</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>el (masculine)</th><th>la (feminine)</th></tr>
+        <tr><td>el arroz (rice)</td><td>la fruta (fruit)</td></tr>
+        <tr><td>el pan (bread)</td><td>la leche (milk)</td></tr>
+        <tr><td>el queso (cheese)</td><td>la verdura (vegetables)</td></tr>
+        <tr><td>el pollo (chicken)</td><td>la carne (meat)</td></tr>
+        <tr><td>el pescado (fish)</td><td>la manzana (apple)</td></tr>
+        <tr><td>el zumo (juice)</td><td>la ensalada (salad)</td></tr>
+        <tr><td>el agua (water, feminine but takes el)</td><td>la pizza (pizza)</td></tr>
+      </table></div>
+      <p><strong>Meals:</strong> desayunar / el desayuno, comer / la comida, cenar / la cena. <strong>Desayuno pan con queso.</strong></p>
+      <p><strong>gustar:</strong> me gusta + singular or a verb (Me gusta el pollo. Me gusta cocinar.); me gust<strong>an</strong> + plural (Me gustan las manzanas). Same with <strong>encantar</strong> (love) and <strong>no me gusta nada</strong> (hate).</p>
+      <p><strong>Ordering:</strong> Quisiera una ensalada, por favor. Para mí, un zumo. ¿Cuánto cuesta? La cuenta, por favor.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="v-health" data-title="Physical well-being" data-keywords="salud cuerpo cabeza duele deporte sano dormir debes">
+    <summary><span class="tog"></span><span class="num">T.4</span><span class="name">Physical well-being</span><span class="tag">Identidades</span></summary>
+    <div class="body">
+      <div class="twocol"><div><h3>El cuerpo</h3><div class="tablewrap"><table>
+        <tr><td>la cabeza</td><td>head</td></tr><tr><td>el estómago</td><td>stomach</td></tr><tr><td>la espalda</td><td>back</td></tr><tr><td>la pierna</td><td>leg</td></tr><tr><td>el brazo</td><td>arm</td></tr><tr><td>la garganta</td><td>throat</td></tr></table></div></div>
+      <div><h3>Saying what hurts</h3><p><strong>Me duele</strong> la cabeza. <strong>Me duelen</strong> las piernas.</p><p><strong>Tengo dolor de</strong> estómago. <strong>Estoy</strong> enfermo / cansado.</p></div></div>
+      <h3>Healthy habits</h3>
+      <p>comer sano · hacer deporte · dormir ocho horas · beber mucha agua · no fumar · la comida basura (junk food)</p>
+      <p><strong>Advice:</strong> <strong>Debes</strong> beber más agua. <strong>Tienes que</strong> dormir más. <strong>Es importante</strong> comer fruta.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="v-town" data-title="Neighbourhood" data-keywords="barrio ciudad parque cine hay cerca de al lado de ruidoso tranquilo">
+    <summary><span class="tog"></span><span class="num">T.5</span><span class="name">Neighbourhood</span><span class="tag">Organización social</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>el</th><th>la</th></tr>
+        <tr><td>el parque</td><td>la biblioteca (library)</td></tr>
+        <tr><td>el supermercado</td><td>la piscina (pool)</td></tr>
+        <tr><td>el cine</td><td>la estación (station)</td></tr>
+        <tr><td>el hospital</td><td>la tienda (shop)</td></tr>
+        <tr><td>el banco</td><td>la plaza (square)</td></tr>
+      </table></div>
+      <p><strong>Hay</strong> (there is / there are): En mi barrio hay un parque y una biblioteca. No hay estación.</p>
+      <p><strong>Estar</strong> for location: El cine está <strong>cerca de</strong> mi casa, <strong>al lado del</strong> banco, <strong>enfrente de</strong> la plaza.</p>
+      <p><strong>Opinion:</strong> Mi barrio es tranquilo / ruidoso / bonito / limpio / sucio. Me gusta vivir aquí <strong>porque</strong> hay muchos parques.</p>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="grammar">
+  <h2>Grammar for accuracy</h2>
+
+  <details class="topic" id="g-verbs" data-title="Verbs" data-keywords="present tense ar er ir ser estar tener ir hacer stem change reflexive">
+    <summary><span class="tog"></span><span class="num">G.1</span><span class="name">Present tense, ser and estar</span><span class="tag">Criterion A</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th></th><th>hablar</th><th>comer</th><th>vivir</th><th>ser</th><th>estar</th><th>tener</th><th>ir</th></tr>
+        <tr><td>yo</td><td>hablo</td><td>como</td><td>vivo</td><td>soy</td><td>estoy</td><td>tengo</td><td>voy</td></tr>
+        <tr><td>tú</td><td>hablas</td><td>comes</td><td>vives</td><td>eres</td><td>estás</td><td>tienes</td><td>vas</td></tr>
+        <tr><td>él/ella/usted</td><td>habla</td><td>come</td><td>vive</td><td>es</td><td>está</td><td>tiene</td><td>va</td></tr>
+        <tr><td>nosotros</td><td>hablamos</td><td>comemos</td><td>vivimos</td><td>somos</td><td>estamos</td><td>tenemos</td><td>vamos</td></tr>
+        <tr><td>vosotros</td><td>habláis</td><td>coméis</td><td>vivís</td><td>sois</td><td>estáis</td><td>tenéis</td><td>vais</td></tr>
+        <tr><td>ellos/ustedes</td><td>hablan</td><td>comen</td><td>viven</td><td>son</td><td>están</td><td>tienen</td><td>van</td></tr>
+      </table></div>
+      <p><strong>Ser</strong>: who or what something is, characteristics, nationality, time (Soy simpático. Es la una.). <strong>Estar</strong>: location and temporary states (Estoy cansado. El parque está cerca.).</p>
+      <p><strong>Stem changers:</strong> querer → quiero, poder → puedo, dormir → duermo, jugar → juego, preferir → prefiero (not in nosotros/vosotros).</p>
+      <p><strong>Reflexive:</strong> me levanto, te duchas, se acuesta, nos vestimos. Daily routine: Me levanto a las siete.</p>
+      <p><strong>tener que + infinitive</strong> = have to: Tengo que estudiar.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="g-past" data-title="Past and future" data-keywords="pretérito indefinido past fui hice comí jugué ir a future">
+    <summary><span class="tog"></span><span class="num">G.2</span><span class="name">Past (pretérito) and future (ir a)</span><span class="tag">Criterion A</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th></th><th>-ar (hablar)</th><th>-er/-ir (comer)</th><th>ir / ser</th><th>hacer</th></tr>
+        <tr><td>yo</td><td>hablé</td><td>comí</td><td>fui</td><td>hice</td></tr>
+        <tr><td>tú</td><td>hablaste</td><td>comiste</td><td>fuiste</td><td>hiciste</td></tr>
+        <tr><td>él/ella</td><td>habló</td><td>comió</td><td>fue</td><td>hizo</td></tr>
+        <tr><td>nosotros</td><td>hablamos</td><td>comimos</td><td>fuimos</td><td>hicimos</td></tr>
+        <tr><td>ellos</td><td>hablaron</td><td>comieron</td><td>fueron</td><td>hicieron</td></tr>
+      </table></div>
+      <p>Spelling changes in the yo form: jugar → jugué, llegar → llegué, tocar → toqué. Time words: ayer, anoche, el fin de semana pasado, la semana pasada.</p>
+      <p><strong>Near future:</strong> ir + a + infinitive. Mañana <strong>voy a jugar</strong> al tenis. El sábado <strong>vamos a comer</strong> en un restaurante.</p>
+      <p>For descriptions in the past ("it was delicious") use <strong>estaba</strong> / <strong>era</strong>.</p>
+    </div>
+  </details>
+
+  <details class="topic" id="g-nouns" data-title="Nouns and adjectives" data-keywords="gender article agreement possessive connectors">
+    <summary><span class="tog"></span><span class="num">G.3</span><span class="name">Nouns, adjectives and connectors</span><span class="tag">Criterion A</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th></th><th>masc. sing.</th><th>fem. sing.</th><th>masc. pl.</th><th>fem. pl.</th></tr>
+        <tr><td>the</td><td>el</td><td>la</td><td>los</td><td>las</td></tr>
+        <tr><td>a / some</td><td>un</td><td>una</td><td>unos</td><td>unas</td></tr>
+      </table></div>
+      <p>Most nouns ending in -o are masculine and in -a feminine (exceptions: el día, la mano, el problema). Adjectives usually come <strong>after</strong> the noun and agree with it: una casa blanc<strong>a</strong>, los libros interesant<strong>es</strong>.</p>
+      <p><strong>Possessives:</strong> mi/mis, tu/tus, su/sus (his, her, your formal, their), nuestro/a/os/as. Mis padres, nuestra casa.</p>
+      <p><strong>Connectors:</strong> y (and), pero (but), también (also), porque (because), además (moreover), luego / después (then), sin embargo (however), por eso (that's why).</p>
+    </div>
+  </details>
+
+  <details class="topic" id="g-time" data-title="Time expressions" data-keywords="hora es la una son las y media cuarto días meses frecuencia">
+    <summary><span class="tog"></span><span class="num">G.4</span><span class="name">Time expressions</span><span class="tag">Reading + listening</span></summary>
+    <div class="body">
+      <div class="tablewrap"><table>
+        <tr><th>Time</th><th>Spanish</th></tr>
+        <tr><td>1:00</td><td>Es la una.</td></tr>
+        <tr><td>2:15</td><td>Son las dos y cuarto.</td></tr>
+        <tr><td>3:30</td><td>Son las tres y media.</td></tr>
+        <tr><td>4:45</td><td>Son las cinco menos cuarto.</td></tr>
+        <tr><td>at 8:00</td><td>a las ocho</td></tr>
+      </table></div>
+      <p>por la mañana / tarde / noche · el lunes (on Monday) · los lunes (on Mondays) · en diciembre · en invierno</p>
+      <p>Frequency: siempre (always), a menudo (often), a veces (sometimes), nunca (never), todos los días (every day), dos veces a la semana (twice a week).</p>
+      <div class="warn"><span class="label">Trap</span><p>Las cinco menos cuarto is 4:45, not 5:15.</p></div>
+    </div>
+  </details>
+</section>
+
+<section class="block" id="p2">
+  <h2>Reading and listening</h2>
+  <details class="topic" id="p2-read" data-title="Reading strategy" data-keywords="reading verdadero falso justification">
+    <summary><span class="tog"></span><span class="num">R.1</span><span class="name">Reading (40 marks)</span><span class="tag">Paper 2</span></summary>
+    <div class="body">
+      <ol><li>Read the questions first, then the text.</li><li>Answers come in the same order as the text.</li><li>Verdadero/falso justification: copy the exact words from the text.</li><li>Watch the small words that flip meaning: no, nunca, nadie, nada, solo, siempre, a veces, tampoco.</li><li>The answer often comes after <strong>pero</strong> or <strong>sin embargo</strong>.</li></ol>
+    </div>
+  </details>
+  <details class="topic" id="p2-listen" data-title="Listening strategy" data-keywords="listening audio twice">
+    <summary><span class="tog"></span><span class="num">L.1</span><span class="name">Listening (25 marks)</span><span class="tag">Paper 2</span></summary>
+    <div class="body">
+      <ol><li>Read every question before the audio and predict the answer type.</li><li>Listen for numbers, times, days, prices and places.</li><li>First listen: notes. Second listen: check.</li><li>If the speaker corrects themselves ("el lunes … no, el martes"), the second one is the answer.</li></ol>
+      <p class="src">Sources: IB Language ab initio guide (first assessment 2020). Scope assumed from the German ab initio HYE at the same school.</p>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+
+
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "es", "units": [{"name": "Paper 1 // Writing (30 marks)", "topics": [{"num": "W.1", "name": "Text types and their conventions", "tag": "", "items": [["w1.1", "Diary (diario): fecha, Querido diario:, past tense for what happened, feelings, ¡Hasta mañana!"], ["w1.2", "Blog: title, date, ¡Hola a todos!, vosotros to readers, a question at the end, ¡Hasta pronto!"], ["w1.3", "Formal email: Asunto, Estimado/a señor/a …:, usted throughout, Atentamente + full name"], ["w1.4", "Informal letter: Ciudad, fecha; Querido/a …:, ¿Qué tal?, tú throughout, Un abrazo / Besos"], ["w1.5", "Two tasks, 70–150 words each (IB guide); cover every bullet point"]]}, {"num": "W.2", "name": "Criteria and how to score", "tag": "", "items": [["w2.1", "Criterion A Language (6 per task): accurate verbs, agreement, word order; some variety"], ["w2.2", "Criterion B Message (6 per task): every bullet answered with detail and reasons"], ["w2.3", "Criterion C Conceptual understanding (3 per task): right format, register and audience"], ["w2.4", "Use the checklist: 3+ connectors, 1 opinion, 1 past-tense sentence, 1 future (ir a), 2 frequency words"]]}]}, {"name": "Topics // Vocabulary", "topics": [{"num": "T.1", "name": "Personal attributes", "tag": "", "items": [["t1.1", "Appearance: alto, bajo, delgado, el pelo corto/largo, los ojos marrones, llevar gafas"], ["t1.2", "Personality: simpático, divertido, tranquilo, trabajador, perezoso, tímido, deportista"], ["t1.3", "Introducing yourself: me llamo, tengo … años, vivo en, mi cumpleaños es el …"]]}, {"num": "T.2", "name": "Relationships", "tag": "", "items": [["t2.1", "Family members (el padre, la madre, los padres, el hermano, la hermana, los abuelos …)"], ["t2.2", "Friends: mi mejor amigo/a; llevarse bien con"], ["t2.3", "Pets: la mascota, el perro, el gato; Tengo un perro que se llama …"]]}, {"num": "T.3", "name": "Eating and drinking", "tag": "", "items": [["t3.1", "Meals: el desayuno, la comida/el almuerzo, la cena; desayuno …, ceno …"], ["t3.2", "Food and drink vocabulary with genders"], ["t3.3", "Likes and dislikes with gustar / encantar: me gusta el arroz, me gustan las frutas"], ["t3.4", "Ordering: Quisiera …, Para mí …, ¿Cuánto cuesta?, La cuenta, por favor"]]}, {"num": "T.4", "name": "Physical well-being", "tag": "", "items": [["t4.1", "Body parts and Me duele la cabeza / Me duelen los pies / Tengo dolor de …"], ["t4.2", "Healthy habits: comer sano, hacer deporte, dormir ocho horas, beber agua"], ["t4.3", "Giving advice: Debes …, Tienes que …, Es importante + infinitive"]]}, {"num": "T.5", "name": "Neighbourhood", "tag": "", "items": [["t5.1", "Places in town with articles: el parque, el supermercado, la biblioteca, el cine …"], ["t5.2", "Hay + noun (Hay un parque); está + location: cerca de, al lado de, enfrente de"], ["t5.3", "Describing your area and opinion: tranquilo, ruidoso, bonito; Me gusta vivir aquí porque …"]]}]}, {"name": "Grammar // Accuracy", "topics": [{"num": "G.1", "name": "Verbs", "tag": "", "items": [["g1.1", "Present tense regular -ar, -er, -ir endings"], ["g1.2", "Key irregulars: ser, estar, tener, ir, hacer; stem changers (querer → quiero, poder → puedo, dormir → duermo)"], ["g1.3", "Ser vs estar: ser for identity and characteristics, estar for location and temporary states"], ["g1.4", "Reflexive verbs: me levanto, me ducho, me acuesto"], ["g1.5", "Pretérito indefinido for past events: comí, fui, hice, jugué"], ["g1.6", "Near future: ir a + infinitive (Voy a visitar …)"]]}, {"num": "G.2", "name": "Nouns, adjectives and connectors", "tag": "", "items": [["g2.1", "Gender and number; el/la/los/las, un/una/unos/unas"], ["g2.2", "Adjective agreement and position: una casa blanca, los chicos altos"], ["g2.3", "Possessives mi/mis, tu/tus, su/sus, nuestro/a"], ["g2.4", "Connectors: y, pero, también, porque, además, luego, sin embargo"], ["g2.5", "Time: a las ocho, por la mañana, el lunes, los fines de semana, en invierno; es la una / son las dos y media"]]}]}, {"name": "Paper 2 // Reading and listening", "topics": [{"num": "R.1", "name": "Reading (40 marks)", "tag": "", "items": [["r1.1", "Read the questions first; answers follow the order of the text"], ["r1.2", "True/false justification: copy the exact words from the text"], ["r1.3", "Watch meaning-flippers: no, nunca, nadie, nada, solo, siempre, a veces, pero"]]}, {"num": "L.1", "name": "Listening (25 marks)", "tag": "", "items": [["l1.1", "Read every question before the audio; predict the answer type"], ["l1.2", "First listen: notes. Second listen: check"], ["l1.3", "If the speaker corrects themselves, the second answer counts"]]}]}], "papers": {"sl": [{"sess": "May 2026", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension_SL_markscheme_Spanish.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ1_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ1_SL_markscheme_Spanish.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_TZ1_SL_markscheme_Spanish.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ2_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ2_SL_markscheme_Spanish.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_TZ2_SL_markscheme_Spanish.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ3_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ3_SL_markscheme_Spanish.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme_Spanish.pdf"}, {"sess": "November 2025", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension_SL_markscheme_Spanish.pdf"}, {"sess": "November 2025", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_SL_markscheme_Spanish.pdf"}, {"sess": "November 2025", "tz": "", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ1_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ1_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_TZ1_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ2_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ2_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_TZ2_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ3_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_1_TZ3_SL_markscheme_Spanish.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme_Spanish.pdf"}, {"sess": "November 2024", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_markscheme_Spanish.pdf"}, {"sess": "November 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__SL_markscheme_Spanish.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension__SL_markscheme_Spanish.pdf"}, {"sess": "May 2024", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_markscheme_Spanish.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ1_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ1_SL_markscheme_Spanish.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension__TZ1_SL_markscheme_Spanish.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ2_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ2_SL_markscheme_Spanish.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension__TZ2_SL_markscheme_Spanish.pdf"}, {"sess": "November 2023", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_markscheme_Spanish.pdf"}, {"sess": "November 2023", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__SL_markscheme_Spanish.pdf"}, {"sess": "November 2023", "tz": "", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension__SL_markscheme_Spanish.pdf"}, {"sess": "May 2023", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_Spanish.48c.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_listening_comprehension__SL_markscheme_.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2 Reading", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_2_reading_comprehension__SL_marks.pdf", "ms": ""}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ1_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ1_SL_markscheme_Spanish.48cd.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ2_SL_Spanish.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/Spanish_ab_initio_paper_1__TZ2_SL_markscheme_Spanish.48cf.pdf"}]}, "notes": {"W.1": "tt-diary", "W.2": "criteria", "T.1": "v-person", "T.2": "v-rel", "T.3": "v-food", "T.4": "v-health", "T.5": "v-town", "G.1": "g-verbs", "R.1": "p2-read", "L.1": "p2-listen", "G.2": "g-nouns"}, "tips": {}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 2 - Language Acquisition/Spanish ab initio/index.html"}], "links": []}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>
