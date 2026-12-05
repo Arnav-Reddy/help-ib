@@ -177,7 +177,7 @@ document.addEventListener("keydown", e => {
 });
 
 /* ---------- home ---------- */
-const abbr = s => s.short.length <= 3 ? s.short : s.short.slice(0, 2);
+const abbr = s => s.ab || (s.short.length <= 3 ? s.short : s.short.slice(0, 2));
 function home() {
   topbar("", "home");
   const m = me();
@@ -229,31 +229,29 @@ function home() {
 
 function picker(editing) {
   const box = $("#picker"); box.classList.remove("hide");
-  const m = me() || {};
-  const sel = Object.assign({}, m);
-  $("#ptitle").textContent = editing ? "Change your subjects" : "Pick your subjects";
-  const groups = [...new Set(H.subjects.map(s => s.group))];
-  $("#pick").innerHTML = H.subjects.map(s => `<div class="tile" role="button" tabindex="0" aria-pressed="${!!sel[s.id]}" data-id="${s.id}" style="--lc:var(--${s.id})">
+  const sel = Object.assign({}, me() || {});
+  if (editing) { $("#ptitle").textContent = "Change your subjects"; setTimeout(() => $("#choose").scrollIntoView(), 30); }
+  const groups = [...new Set(H.subjects.map(s => s.group))].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+  const tile = s => `<div class="tile" role="button" tabindex="0" aria-pressed="${!!sel[s.id]}" data-id="${s.id}" style="--lc:var(--${s.id})">
       <div class="row1"><span class="glyph">${esc(abbr(s))}</span><span class="tick"></span></div>
-      <div><h3>${esc(s.name)}</h3><p>${esc(s.group)}</p></div>
-      ${s.levels.length > 1 ? `<div class="lvl2" role="group" aria-label="Level">${s.levels.map(l => `<button type="button" data-l="${l}" aria-pressed="${(sel[s.id] || s.levels[s.levels.length - 1]) === l}">${l}</button>`).join("")}</div>` : `<div class="lvl2"><button type="button" aria-pressed="true" disabled>${s.levels[0]}</button></div>`}
-    </div>`).join("");
-  const count = () => { const n = Object.keys(sel).length; $("#pcount").textContent = n ? `${n} selected` : "Choose at least one"; $("#pgo").disabled = !n; };
+      <div><h3>${esc(s.name)}</h3><p>${s.levels.length > 1 ? "SL or HL" : s.levels[0] + " only"}</p></div>
+      <div class="lvl2" role="group" aria-label="Level">${s.levels.map(l => `<button type="button" data-l="${l}" aria-pressed="${(sel[s.id] || s.levels[0]) === l}"${s.levels.length < 2 ? " disabled" : ""}>${l}</button>`).join("")}</div></div>`;
+  $("#pick").innerHTML = groups.map(g => `<div class="pgroup"><h3>${esc(g)}</h3><div class="pick">${H.subjects.filter(s => s.group === g).map(tile).join("")}</div></div>`).join("");
+  const count = () => {
+    const ids = Object.keys(sel), hl = ids.filter(i => sel[i] === "HL").length;
+    $("#pcount").textContent = ids.length ? `${ids.length} ${ids.length === 1 ? "subject" : "subjects"} · ${hl} HL · ${ids.length - hl} SL` : "Choose at least one subject";
+    $("#pgo").disabled = !ids.length;
+  };
   $("#pick").onclick = e => {
     const t = e.target.closest(".tile"); if (!t) return;
     const id = t.dataset.id, s = byId[id], b = e.target.closest(".lvl2 button");
-    if (b && !b.disabled) {
-      $$(".lvl2 button", t).forEach(x => x.setAttribute("aria-pressed", x === b));
-      sel[id] = b.dataset.l; t.setAttribute("aria-pressed", "true");
-    } else if (!b) {
-      if (sel[id]) delete sel[id]; else sel[id] = $(".lvl2 button[aria-pressed=true]", t)?.textContent || s.levels[0];
-      t.setAttribute("aria-pressed", !!sel[id]);
-    }
+    if (b && !b.disabled) { $$(".lvl2 button", t).forEach(x => x.setAttribute("aria-pressed", x === b)); sel[id] = b.dataset.l; t.setAttribute("aria-pressed", "true"); }
+    else if (!b || b.disabled) { if (sel[id]) delete sel[id]; else sel[id] = $(".lvl2 button[aria-pressed=true]", t)?.dataset.l || s.levels[0]; t.setAttribute("aria-pressed", !!sel[id]); }
     count();
   };
   $("#pick").onkeydown = e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches(".tile")) { e.preventDefault(); e.target.click(); } };
   $("#pgo").onclick = () => { save(K.me, sel); location.reload(); };
-  $("#pall2").onclick = () => { H.subjects.forEach(s => { if (!sel[s.id]) sel[s.id] = s.levels[s.levels.length - 1]; }); $$(".tile").forEach(t => t.setAttribute("aria-pressed", "true")); count(); };
+  $("#pclear").onclick = () => { Object.keys(sel).forEach(k => delete sel[k]); $$(".tile").forEach(t => t.setAttribute("aria-pressed", "false")); count(); };
   count();
 }
 

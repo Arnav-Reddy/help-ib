@@ -11,7 +11,7 @@
 --line:light-dark(#ececef,#23252d);--panel:light-dark(#f5f5f7,#15161c);--panel2:light-dark(#ebebef,#1e2028);
 --brand:light-dark(#7c3aed,#a78bfa);--brandink:light-dark(#ffffff,#140a2a);--brandsoft:light-dark(#f2e9ff,#241a3d);
 --wash:light-dark(linear-gradient(180deg,#f3ecff 0%,#faf7ff 55%,#ffffff 100%),linear-gradient(180deg,#1a1430 0%,#0c0d12 100%));
---bm:#e0962e;--math:#0284c5;--eng:#e11d48;--de:#059669;--cs:#bf27d3;--phys:#0891b2;--chem:#7c3aed;--econ:#a16207;--es:#ea580c;
+--bm:#e0962e;--math:#0284c5;--eng:#e11d48;--de:#059669;--cs:#bf27d3;--phys:#0891b2;--chem:#7c3aed;--econ:#a16207;--es:#ea580c;--mathai:#4f46e5;--bio:#16a34a;--ess:#65a30d;--fr:#2563eb;
 --ok:light-dark(#059669,#34d399);--warn:light-dark(#d97706,#fbbf24);--bad:light-dark(#dc2626,#f87171);
 --c:var(--brand);--r:18px}
 :root[data-theme=light]{color-scheme:light}
@@ -329,3 +329,38 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand);outline:none;b
 }
 @media(prefers-reduced-motion:reduce){.tile,.card{transition:none}.topic li.flash,.notes .flash{animation:none}}
 @media print{.topbar,.tabs,.tools{display:none}.view{display:block}}
+/* welcome */
+.welcome{padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(36px,6vw,72px)}
+.wgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.welcome h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.035em}
+.feats{list-style:none;margin:26px 0 28px;padding:0;display:grid;gap:12px}
+.feats li{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:12px}
+.feats li::before{content:"";grid-row:span 2;width:28px;height:28px;border-radius:9px;background:var(--brandsoft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237c3aed' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.feats b{font-weight:600}
+.feats span{color:var(--soft);font-size:15px}
+.btn.big{min-height:54px;padding:12px 28px;font-size:16px}
+.preview{position:relative;min-height:360px}
+.pv-card{position:absolute;background:var(--bg);border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 48px -28px rgba(60,20,120,.45);padding:16px 18px}
+.pv-next{top:0;left:6%;width:62%;display:flex;flex-direction:column;gap:4px}
+.pv-next small{color:var(--soft);font-size:13px}
+.pv-next b{font:800 44px/1 Manrope,Inter,sans-serif;letter-spacing:-.04em}
+.pv-next span{font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px}
+.pv-next span i{width:9px;height:9px;border-radius:50%}
+.pv-row{display:flex;gap:12px;align-items:center;width:58%}
+.pv-row:nth-of-type(2){top:150px;right:0}
+.pv-row:nth-of-type(3){top:232px;right:12%}
+.pv-row>i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;font:800 13px Manrope,Inter,sans-serif;font-style:normal;flex:none}
+.pv-row>div{flex:1}
+.pv-row b{font-size:14px}
+.pv-bar{height:7px;border-radius:4px;background:var(--panel2);margin-top:8px;display:flex;overflow:hidden}
+.pv-bar span{background:var(--ok)}.pv-bar em{background:var(--warn)}
+.pv-search{bottom:0;left:0;width:66%;display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);border-radius:999px;padding:12px 18px}
+.pv-search svg{color:var(--soft)}
+.pv-search em{margin-left:auto;font-style:normal;font-size:12px;color:var(--brand);background:var(--brandsoft);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.pgroup{margin-top:28px}
+.pgroup>h3{font-size:14px;font-weight:600;color:var(--soft);font-family:Inter,sans-serif;letter-spacing:0;margin-bottom:10px}
+.pgroup .pick{margin-top:0}
+@media(prefers-reduced-motion:no-preference){.pv-card{animation:rise .6s ease-out both}.pv-row:nth-of-type(2){animation-delay:.08s}.pv-row:nth-of-type(3){animation-delay:.16s}.pv-search{animation-delay:.24s}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@media(max-width:900px){.wgrid{grid-template-columns:minmax(0,1fr)}.preview{min-height:330px;max-width:520px}}
+@media(max-width:600px){.pv-next{width:78%;left:0}.pv-row{width:80%}.pv-row:nth-of-type(3){display:none}.preview{min-height:290px}.pv-search{width:92%}}

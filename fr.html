@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%237c3aed'/%3E%3Cpath d='M14 9.5c-2-1.4-4.6-1.8-7-1.2v10.4c2.4-.6 5-.2 7 1.2 2-1.4 4.6-1.8 7-1.2V8.3c-2.4-.6-5-.2-7 1.2Zm0 0v10.4' stroke='white' stroke-width='1.9' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+<title>French ab initio · help-ib</title>
+<meta name="description" content="French ab initio for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="topbar" class="topbar"></div>
+<header class="shead band fr" style="--c:var(--fr)">
+  <div class="wrap row">
+    <div>
+      <h1>French ab initio<span class="lvl" id="slvl"></span></h1>
+      <div class="lvlpick" id="lvlbox"></div>
+      <div class="sess" id="sess"></div>
+      <p class="fmt">Paper 1 Writing (30), Paper 2 Reading (40) and Listening (25). Topics assumed to match the other ab initio languages at the same school.</p>
+      <div id="datebox"></div>
+    </div>
+    <div>
+      <div class="ring" id="ring" style="--p:0;--q:0"><div><span><b id="ringv">0%</b><small>solid</small></span></div></div>
+      <div class="cd" id="cd"></div>
+    </div>
+  </div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <a href="#checklist" id="t-checklist" role="tab">Checklist <span id="tabck"></span></a>
+  <a href="#notes" id="t-notes" role="tab">Notes</a>
+  
+  <a href="#papers" id="t-papers" role="tab">Past papers</a>
+  <a href="#errors" id="t-errors" role="tab">Error log <span id="tabel"></span></a>
+</nav>
+<main class="band" style="padding-top:22px">
+<div class="wrap">
+
+<section class="view" id="v-checklist" aria-labelledby="t-checklist">
+  <div class="tools">
+    <input type="search" id="ckq" placeholder="Filter this checklist" aria-label="Filter checklist">
+    <div class="seg" id="ckf" role="group" aria-label="Show">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="n" aria-pressed="false">Not yet</button><button type="button" data-f="h" aria-pressed="false">Shaky</button><button type="button" data-f="s" aria-pressed="false">Solid</button>
+    </div>
+    <button class="btn sm" id="ckopen" type="button">Expand all</button>
+  </div>
+  <p class="howto"><span><span class="dot n"></span> not yet</span><span><span class="dot h"></span> shaky: slipped on a cold test</span><span><span class="dot s"></span> solid: right on a cold test</span><span>Tap a circle to move it along. Saved on this device.</span></p>
+  <div id="cklist"></div>
+  <p class="empty hide" id="ckempty">Nothing matches that filter.</p>
+</section>
+
+<section class="view" id="v-notes" aria-labelledby="t-notes">
+  <div class="tools">
+    <input type="search" id="nq" placeholder="Search the notes" aria-label="Search notes">
+    <button class="btn sm" id="nopen" type="button">Expand all</button>
+    <span class="soft" id="nmeta" style="font-size:14px"></span>
+  </div>
+  <div class="notes" id="notes">
+<nav aria-label="Index" class="index" id="index"><h2>Index</h2><div class="indexgrid">
+<div class="indexgroup"><h3>Exam playbook</h3><a href="#exam-format">Format and scope</a><a href="#criteria">How Paper 1 is marked</a></div>
+<div class="indexgroup"><h3>Writing</h3><a href="#tt-diary">Diary</a><a href="#tt-blog">Blog</a><a href="#tt-email">Formal email</a><a href="#tt-letter">Informal letter</a><a href="#tt-check">Before you hand in</a></div>
+<div class="indexgroup"><h3>Vocabulary</h3><a href="#v-person">Personal attributes</a><a href="#v-rel">Relationships</a><a href="#v-food">Eating and drinking</a><a href="#v-health">Physical well-being</a><a href="#v-town">Neighbourhood</a></div>
+<div class="indexgroup"><h3>Grammar and Paper 2</h3><a href="#g-verbs">Verbs</a><a href="#g-past">Past and future</a><a href="#g-nouns">Nouns and adjectives</a><a href="#g-time">Time expressions</a><a href="#p2-read">Reading</a><a href="#p2-listen">Listening</a></div>
+</div></nav>
+<section class="block" id="exam-format"><h2>Format and scope</h2>
+<p class="lead">The school's French scope was not available, so this uses the same five topics and four formats as the other ab initio languages at the same school. Check them with your teacher.</p>
+<div class="tablewrap"><table><tr><th>Paper</th><th>Marks</th><th>Time (IB)</th><th>What you do</th></tr>
+<tr><td><strong>Paper 1 Writing</strong></td><td>30</td><td>1 h</td><td>Two tasks, 70–150 words each, each from a choice of three.</td></tr>
+<tr><td><strong>Paper 2 Reading</strong></td><td>40</td><td>1 h</td><td>Questions on three written texts.</td></tr>
+<tr><td><strong>Paper 2 Listening</strong></td><td>25</td><td>45 min</td><td>Questions on three audio passages, each played twice.</td></tr></table></div></section>
+<section class="block" id="criteria"><h2>How Paper 1 is marked</h2><div class="tablewrap"><table>
+<tr><th>Criterion</th><th>Marks per task</th><th>How to get top band</th></tr>
+<tr><td><strong>A Language</strong></td><td>6</td><td>Varied vocabulary; simple sentences done right plus some complex ones (parce que, passé composé, futur proche, il faut).</td></tr>
+<tr><td><strong>B Message</strong></td><td>6</td><td>Every bullet point answered with detail and a reason.</td></tr>
+<tr><td><strong>C Conceptual understanding</strong></td><td>3</td><td>Right format, register (tu or vous) and greeting.</td></tr></table></div></section>
+<section class="block" id="writing"><h2>Writing: the four formats</h2>
+<details class="topic" data-keywords="journal intime cher journal passé composé" data-title="Diary" id="tt-diary">
+<summary><span class="tog"></span><span class="num">W.1</span><span class="name">Diary (journal intime)</span><span class="tag">personal</span></summary><div class="body">
+<ul><li>Top: <strong>samedi 12 décembre</strong></li><li>Greeting: <strong>Cher journal,</strong></li><li>What happened today in the passé composé, then feelings.</li><li>End: <strong>À demain !</strong></li></ul>
+<blockquote><p>samedi 12 décembre</p><p>Cher journal,</p><p>Aujourd'hui, c'était une super journée ! Le matin, je suis allé au parc avec ma sœur et nous avons joué avec notre chien. Ensuite, nous avons mangé une pizza au restaurant. C'était délicieux ! L'après-midi, j'ai fait mes devoirs, mais c'était ennuyeux. Maintenant, je suis fatigué parce que j'ai beaucoup marché. Demain, je vais rendre visite à mes grands-parents.</p><p>À demain !</p></blockquote>
+<p class="src">Today was a great day! In the morning I went to the park with my sister and we played with our dog. Then we ate pizza at a restaurant. It was delicious! In the afternoon I did my homework, but it was boring. Now I'm tired because I walked a lot. Tomorrow I'm going to visit my grandparents.</p></div></details>
+<details class="topic" data-keywords="blog salut tout le monde vous" data-title="Blog" id="tt-blog">
+<summary><span class="tog"></span><span class="num">W.2</span><span class="name">Blog</span><span class="tag">personal / mass media</span></summary><div class="body">
+<ul><li>A <strong>title</strong> and a date.</li><li>Greeting: <strong>Salut tout le monde !</strong></li><li>Speak to readers with <strong>vous</strong> (Et vous, qu'est-ce que vous mangez ?).</li><li>End with a question and <strong>À bientôt !</strong></li></ul>
+<blockquote><p><strong>Ma vie saine</strong> · 10 décembre</p><p>Salut tout le monde !</p><p>Aujourd'hui, je parle de ma santé. Au petit-déjeuner, je mange toujours des fruits et je bois du lait. Je joue au badminton trois fois par semaine parce que j'adore le sport. Parfois, je mange du chocolat, mais pas souvent. Je dors huit heures parce que c'est important. Hier, j'ai préparé une salade et c'était très bon.</p><p>Et vous ? Qu'est-ce que vous faites pour être en forme ? Écrivez-moi !</p><p>À bientôt !</p></blockquote></div></details>
+<details class="topic" data-keywords="courriel formel objet madame monsieur vous cordialement veuillez agréer" data-title="Formal email" id="tt-email">
+<summary><span class="tog"></span><span class="num">W.3</span><span class="name">Formal email</span><span class="tag">professional</span></summary><div class="body">
+<ul><li><strong>Objet :</strong> one short line.</li><li>Greeting: <strong>Madame,</strong> / <strong>Monsieur,</strong> / <strong>Madame, Monsieur,</strong></li><li>Use <strong>vous</strong> the whole way.</li><li>End: <strong>Cordialement,</strong> or <strong>Veuillez agréer, Madame, Monsieur, mes salutations distinguées.</strong> + full name</li></ul>
+<blockquote><p>Objet : Renseignements sur le club de sport</p><p>Madame, Monsieur,</p><p>Je m'appelle Léa et j'ai seize ans. J'habite à Bangalore et je voudrais m'inscrire à votre club de sport. J'aime beaucoup le tennis et je m'entraîne tous les jours. Pouvez-vous me dire quand les cours commencent ? Combien coûte un mois ?</p><p>Merci beaucoup pour votre aide.</p><p>Cordialement,<br/>Léa Martin</p></blockquote>
+<div class="warn"><span class="label">Format traps</span><p>Never <em>Salut</em> or <em>tu</em> in a formal email. "Votre club", not "ton club".</p></div></div></details>
+<details class="topic" data-keywords="lettre amicale cher chère comment ça va bisous amitiés tu" data-title="Informal letter" id="tt-letter">
+<summary><span class="tog"></span><span class="num">W.4</span><span class="name">Informal letter</span><span class="tag">personal</span></summary><div class="body">
+<ol><li>Place and date top right: <strong>Bangalore, le 8 décembre 2026</strong></li><li><strong>Cher</strong> (boy) / <strong>Chère</strong> (girl) + name + comma</li><li>Opening: <strong>Comment ça va ? Moi, ça va bien.</strong></li><li>Cover every bullet point.</li><li>A question back: <strong>Et toi ? …</strong></li><li><strong>Écris-moi vite !</strong></li><li><strong>Bisous</strong> / <strong>Amitiés</strong> + name</li></ol>
+<blockquote><p style="text-align:right">Bangalore, le 8 décembre 2026</p><p>Cher Paul,</p><p>Comment ça va ? Moi, ça va bien. Maintenant, j'habite dans un nouvel appartement. Près de chez moi, il y a un parc, un supermarché et un cinéma. J'adore ça ! Mais c'est un peu bruyant parce que la rue est très grande. Le week-end dernier, je suis allée au cinéma avec mon père.</p><p>Et toi ? Comment est ton quartier ? Écris-moi vite !</p><p>Bisous,<br/>Léa</p></blockquote></div></details>
+<details class="topic" data-keywords="checklist connectors opinion" data-title="Before you hand in" id="tt-check">
+<summary><span class="tog"></span><span class="num">W.5</span><span class="name">Before you hand in</span><span class="tag">checklist</span></summary><div class="body"><ul class="checklist">
+<li>Right format, greeting and closing; tu or vous</li><li>Every bullet point answered, with a reason</li><li>70–150 words</li><li>3 or more connectors (et, mais, parce que, ensuite, cependant)</li><li>1 opinion (J'aime … / Je trouve que …)</li><li>1 passé composé and 1 futur proche</li><li>2 frequency words (toujours, souvent, parfois, jamais)</li><li>Adjectives agree; être verbs agree in the passé composé (je suis allée)</li><li>Accents (é, è, à, ç)</li></ul></div></details></section>
+<section class="block" id="vocab"><h2>Vocabulary by topic</h2>
+<details class="topic" data-keywords="grand petit cheveux yeux sympa drôle timide" data-title="Personal attributes" id="v-person">
+<summary><span class="tog"></span><span class="num">T.1</span><span class="name">Personal attributes</span><span class="tag">Identités</span></summary><div class="body">
+<div class="twocol"><div><h3>Le physique</h3><div class="tablewrap"><table>
+<tr><td>grand / petit</td><td>tall / short</td></tr><tr><td>mince</td><td>slim</td></tr><tr><td>les cheveux courts / longs</td><td>short / long hair</td></tr><tr><td>les cheveux noirs / bruns / blonds</td><td>black / brown / blond hair</td></tr><tr><td>les yeux marron / bleus</td><td>brown / blue eyes</td></tr><tr><td>Il porte des lunettes.</td><td>He wears glasses.</td></tr></table></div></div>
+<div><h3>Le caractère</h3><div class="tablewrap"><table>
+<tr><td>sympa / gentil</td><td>nice / kind</td></tr><tr><td>drôle</td><td>funny</td></tr><tr><td>calme</td><td>calm</td></tr><tr><td>travailleur / paresseux</td><td>hard-working / lazy</td></tr><tr><td>timide</td><td>shy</td></tr><tr><td>sportif / sportive</td><td>sporty</td></tr></table></div></div></div>
+<p><strong>Model:</strong> Je m'appelle Léa. J'ai seize ans et j'habite à Bangalore. Je suis grande et j'ai les cheveux longs et noirs. Je suis sympa et assez drôle, mais parfois je suis paresseuse.</p>
+<div class="warn"><span class="label">Agreement</span><p>Add <strong>-e</strong> for feminine (grand → grande), <strong>-s</strong> for plural. Watch irregulars: travailleur → travailleuse, paresseux → paresseuse, sportif → sportive. <em>Marron</em> never changes.</p></div></div></details>
+<details class="topic" data-keywords="famille père mère frère sœur ami chien chat" data-title="Relationships" id="v-rel">
+<summary><span class="tog"></span><span class="num">T.2</span><span class="name">Relationships</span><span class="tag">Identités</span></summary><div class="body">
+<div class="tablewrap"><table><tr><th>French</th><th>English</th></tr>
+<tr><td>le père / la mère / les parents</td><td>father / mother / parents</td></tr><tr><td>le frère / la sœur</td><td>brother / sister</td></tr>
+<tr><td>le grand-père / la grand-mère / les grands-parents</td><td>grandparents</td></tr><tr><td>l'oncle / la tante, le cousin / la cousine</td><td>uncle / aunt, cousin</td></tr>
+<tr><td>l'ami / l'amie, le copain / la copine</td><td>friend</td></tr><tr><td>l'animal domestique</td><td>pet</td></tr></table></div>
+<p>Useful: <strong>Je m'entends bien avec ma sœur.</strong> <strong>Mon meilleur ami s'appelle Paul.</strong> <strong>J'ai un chien qui s'appelle Bruno.</strong></p></div></details>
+<details class="topic" data-keywords="repas petit-déjeuner déjeuner dîner fruits légumes j'aime partitive du de la restaurant" data-title="Eating and drinking" id="v-food">
+<summary><span class="tog"></span><span class="num">T.3</span><span class="name">Eating and drinking</span><span class="tag">Expériences</span></summary><div class="body">
+<div class="tablewrap"><table><tr><th>le (masculine)</th><th>la (feminine)</th></tr>
+<tr><td>le pain (bread)</td><td>la viande (meat)</td></tr><tr><td>le riz (rice)</td><td>la salade (salad)</td></tr><tr><td>le fromage (cheese)</td><td>la pomme (apple)</td></tr>
+<tr><td>le poulet (chicken)</td><td>la soupe (soup)</td></tr><tr><td>le poisson (fish)</td><td>la pizza (pizza)</td></tr><tr><td>le lait (milk)</td><td>l'eau, f. (water)</td></tr></table></div>
+<p><strong>Meals:</strong> le petit-déjeuner, le déjeuner, le dîner. <strong>Au petit-déjeuner, je mange du pain avec du fromage.</strong></p>
+<p><strong>Partitive:</strong> after manger and boire use <strong>du / de la / de l' / des</strong> (je bois de l'eau). After liking verbs use <strong>le / la / les</strong> (j'aime le chocolat).</p>
+<p><strong>Ordering:</strong> Je voudrais une soupe, s'il vous plaît. Pour moi, un jus d'orange. C'est combien ? L'addition, s'il vous plaît.</p></div></details>
+<details class="topic" data-keywords="santé corps tête ventre mal sport sain dormir il faut tu dois" data-title="Physical well-being" id="v-health">
+<summary><span class="tog"></span><span class="num">T.4</span><span class="name">Physical well-being</span><span class="tag">Identités</span></summary><div class="body">
+<div class="twocol"><div><h3>Le corps</h3><div class="tablewrap"><table>
+<tr><td>la tête</td><td>head</td></tr><tr><td>le ventre</td><td>stomach</td></tr><tr><td>le dos</td><td>back</td></tr><tr><td>la jambe</td><td>leg</td></tr><tr><td>le bras</td><td>arm</td></tr><tr><td>la gorge</td><td>throat</td></tr></table></div></div>
+<div><h3>Saying what hurts</h3><p>J'ai mal <strong>à la</strong> tête. J'ai mal <strong>au</strong> ventre. J'ai mal <strong>aux</strong> pieds.</p><p>Je suis malade. Je suis fatigué(e).</p></div></div>
+<p>manger sain · faire du sport · dormir huit heures · boire beaucoup d'eau · ne pas fumer · la malbouffe (junk food)</p>
+<p><strong>Advice:</strong> <strong>Tu dois</strong> boire plus d'eau. <strong>Il faut</strong> dormir plus. <strong>Il est important de</strong> manger des fruits.</p></div></details>
+<details class="topic" data-keywords="quartier ville parc cinéma il y a près de à côté de bruyant calme" data-title="Neighbourhood" id="v-town">
+<summary><span class="tog"></span><span class="num">T.5</span><span class="name">Neighbourhood</span><span class="tag">Organisation sociale</span></summary><div class="body">
+<div class="tablewrap"><table><tr><th>le</th><th>la</th></tr>
+<tr><td>le parc</td><td>la bibliothèque (library)</td></tr><tr><td>le supermarché</td><td>la piscine (pool)</td></tr><tr><td>le cinéma</td><td>la gare (station)</td></tr><tr><td>l'hôpital, m.</td><td>la boulangerie (bakery)</td></tr><tr><td>le marché</td><td>la poste (post office)</td></tr></table></div>
+<p><strong>Il y a</strong> (there is / are): Dans mon quartier, il y a un parc et une bibliothèque. Il n'y a pas <strong>de</strong> gare.</p>
+<p><strong>Where:</strong> près de (near), à côté de (next to), en face de (opposite), au centre-ville. <strong>Opinion:</strong> Mon quartier est calme / bruyant / joli / propre / sale. J'aime habiter ici <strong>parce qu'</strong>il y a beaucoup de parcs.</p></div></details></section>
+<section class="block" id="grammar"><h2>Grammar for accuracy</h2>
+<details class="topic" data-keywords="present tense er ir re être avoir aller faire negation reflexive" data-title="Verbs" id="g-verbs">
+<summary><span class="tog"></span><span class="num">G.1</span><span class="name">Present tense and negation</span><span class="tag">Criterion A</span></summary><div class="body">
+<div class="tablewrap"><table><tr><th></th><th>parler</th><th>finir</th><th>être</th><th>avoir</th><th>aller</th><th>faire</th></tr>
+<tr><td>je</td><td>parle</td><td>finis</td><td>suis</td><td>ai</td><td>vais</td><td>fais</td></tr>
+<tr><td>tu</td><td>parles</td><td>finis</td><td>es</td><td>as</td><td>vas</td><td>fais</td></tr>
+<tr><td>il/elle/on</td><td>parle</td><td>finit</td><td>est</td><td>a</td><td>va</td><td>fait</td></tr>
+<tr><td>nous</td><td>parlons</td><td>finissons</td><td>sommes</td><td>avons</td><td>allons</td><td>faisons</td></tr>
+<tr><td>vous</td><td>parlez</td><td>finissez</td><td>êtes</td><td>avez</td><td>allez</td><td>faites</td></tr>
+<tr><td>ils/elles</td><td>parlent</td><td>finissent</td><td>sont</td><td>ont</td><td>vont</td><td>font</td></tr></table></div>
+<p><strong>Negation</strong> wraps the verb: je <strong>ne</strong> mange <strong>pas</strong>, je <strong>ne</strong> fume <strong>jamais</strong>. After a negative, <em>un / une / du / des</em> become <strong>de</strong>: je n'ai pas <strong>de</strong> chien.</p>
+<p><strong>Reflexive:</strong> je me lève, tu te douches, il se couche. Daily routine: Je me lève à sept heures.</p></div></details>
+<details class="topic" data-keywords="passé composé avoir être participle futur proche aller imparfait c'était" data-title="Past and future" id="g-past">
+<summary><span class="tog"></span><span class="num">G.2</span><span class="name">Passé composé and futur proche</span><span class="tag">Criterion A</span></summary><div class="body">
+<p><strong>Passé composé</strong> = avoir or être in the present + past participle. Regular participles: -er → <strong>-é</strong> (mangé), -ir → <strong>-i</strong> (fini), -re → <strong>-u</strong> (vendu). Irregular: fait, eu, été, vu, bu, pris.</p>
+<p>Use <strong>être</strong> with movement verbs (aller, venir, arriver, partir, entrer, sortir, rester, tomber, naître, mourir) and all reflexive verbs; the participle agrees: elle est allé<strong>e</strong>, nous sommes parti<strong>s</strong>.</p>
+<p><strong>Futur proche:</strong> aller + infinitive. Demain, je <strong>vais jouer</strong> au tennis.</p>
+<p>For descriptions in the past use <strong>c'était</strong> (it was): C'était génial !</p></div></details>
+<details class="topic" data-keywords="article gender agreement possessive connectors partitive" data-title="Nouns and adjectives" id="g-nouns">
+<summary><span class="tog"></span><span class="num">G.3</span><span class="name">Articles, adjectives and connectors</span><span class="tag">Criterion A</span></summary><div class="body">
+<div class="tablewrap"><table><tr><th></th><th>masc.</th><th>fem.</th><th>before a vowel</th><th>plural</th></tr>
+<tr><td>the</td><td>le</td><td>la</td><td>l'</td><td>les</td></tr><tr><td>a / some</td><td>un</td><td>une</td><td>un / une</td><td>des</td></tr><tr><td>some (partitive)</td><td>du</td><td>de la</td><td>de l'</td><td>des</td></tr></table></div>
+<p>Most adjectives go <strong>after</strong> the noun (une maison blanche). Short common ones go before: beau, joli, grand, petit, bon, nouveau, vieux. <strong>Possessives</strong> agree with the thing owned: mon frère, ma sœur, mes parents (and <em>mon amie</em> before a vowel).</p>
+<p><strong>Connectors:</strong> et, mais, ou, aussi, parce que / car, ensuite, puis, d'abord, enfin, cependant, donc.</p></div></details>
+<details class="topic" data-keywords="heure il est et demie et quart moins le quart jours mois fréquence" data-title="Time expressions" id="g-time">
+<summary><span class="tog"></span><span class="num">G.4</span><span class="name">Time expressions</span><span class="tag">Reading + listening</span></summary><div class="body">
+<div class="tablewrap"><table><tr><th>Time</th><th>French</th></tr>
+<tr><td>1:00</td><td>Il est une heure.</td></tr><tr><td>2:15</td><td>Il est deux heures et quart.</td></tr><tr><td>3:30</td><td>Il est trois heures et demie.</td></tr><tr><td>4:45</td><td>Il est cinq heures moins le quart.</td></tr><tr><td>at 20:00</td><td>à vingt heures</td></tr></table></div>
+<p>le matin / l'après-midi / le soir · lundi (on Monday) · le lundi (on Mondays) · en décembre · en hiver, au printemps</p>
+<p>Frequency: toujours, souvent, parfois / quelquefois, rarement, ne … jamais, tous les jours, deux fois par semaine.</p>
+<div class="warn"><span class="label">Trap</span><p>Cinq heures moins le quart is 4:45, not 5:15.</p></div></div></details></section>
+<section class="block" id="p2"><h2>Reading and listening</h2>
+<details class="topic" data-keywords="reading vrai faux justification" data-title="Reading strategy" id="p2-read">
+<summary><span class="tog"></span><span class="num">R.1</span><span class="name">Reading (40 marks)</span><span class="tag">Paper 2</span></summary><div class="body"><ol>
+<li>Read the questions first, then the text.</li><li>Answers come in the same order as the text.</li><li>Vrai/faux justification: copy the exact words from the text.</li><li>Watch the words that flip meaning: ne … pas, ne … jamais, ne … plus, seulement, toujours, parfois.</li><li>The answer often comes after <strong>mais</strong> or <strong>cependant</strong>.</li></ol></div></details>
+<details class="topic" data-keywords="listening audio twice" data-title="Listening strategy" id="p2-listen">
+<summary><span class="tog"></span><span class="num">L.1</span><span class="name">Listening (25 marks)</span><span class="tag">Paper 2</span></summary><div class="body"><ol>
+<li>Read every question before the audio and predict the answer type.</li><li>Listen for numbers, times, days, prices and places. French numbers 70–99 are traps: soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90).</li><li>First listen: notes. Second listen: check.</li><li>If the speaker corrects themselves ("lundi … non, mardi"), the second one is the answer.</li></ol>
+<p class="src">Sources: IB Language ab initio guide (first assessment 2020). Scope assumed to match the other ab initio languages at the same school.</p></div></details></section>
+
+  </div>
+</section>
+
+
+
+<section class="view" id="v-papers" aria-labelledby="t-papers">
+  <h2 style="margin-bottom:6px">Past papers · <span id="plvl"></span></h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">Current-syllabus sessions from the IB resources index, each paired with its markscheme. Links open the PDF on the host site. Tick a paper once you've done it timed.</p>
+  <div id="ptab"></div>
+  <h2 style="margin:30px 0 10px">More from the index</h2>
+  <div id="res"></div>
+</section>
+
+<section class="view elog" id="v-errors" aria-labelledby="t-errors">
+  <h2 style="margin-bottom:6px">Error log</h2>
+  <p class="soft" style="margin:0 0 14px;max-width:70ch">End every session with one line: what you got wrong and why. Each entry asks for a cold redo 24 hours later. Right the second time means fixed; wrong again means you only patched a symptom.</p>
+  <form id="eform" class="panel">
+    <div><label for="etopic">Topic</label><select id="etopic"></select></div>
+    <div><label for="ewhat">What I got wrong</label><input type="text" id="ewhat" placeholder="e.g. forgot the ½ in the triangle area formula"></div>
+    <div><label for="ewhy">Why</label><input type="text" id="ewhy" placeholder="e.g. rushed the last step"></div>
+    <div><label for="efix">The fix</label><input type="text" id="efix" placeholder="e.g. write the formula out before substituting"></div>
+    <div class="full"><button class="btn solid" type="submit">Log it</button></div>
+  </form>
+  <div id="elist"></div>
+</section>
+
+</div>
+</main>
+<footer class="band foot"><div class="wrap">
+  <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Grade 11 HYE timetable (December 2026); set your own on any subject page. Not affiliated with the IB.</p>
+</div></footer>
+<script src="assets/data.js"></script>
+<script src="assets/meta.js"></script>
+<script src="assets/search.js"></script>
+<script>window.PAGE = {"id": "fr", "units": [{"name": "Paper 1 // Writing (30 marks)", "topics": [{"num": "W.1", "name": "Text types and their conventions", "tag": "", "items": [["w1.1", "Diary (journal intime): date, Cher journal, passé composé for what happened, feelings, À demain !"], ["w1.2", "Blog: title, date, Salut tout le monde !, vous to readers, a question at the end, À bientôt !"], ["w1.3", "Formal email: Objet, Madame, / Monsieur,, vous throughout, Veuillez agréer … or Cordialement + full name"], ["w1.4", "Informal letter: Ville, le date; Cher / Chère …, Comment ça va ?, tu throughout, Bisous / Amitiés"], ["w1.5", "Two tasks, 70–150 words each (IB guide); cover every bullet point"]]}, {"num": "W.2", "name": "Criteria and how to score", "tag": "", "items": [["w2.1", "Criterion A Language (6 per task): accurate verbs, agreement, word order; some variety"], ["w2.2", "Criterion B Message (6 per task): every bullet answered with detail and reasons"], ["w2.3", "Criterion C Conceptual understanding (3 per task): right format, register and audience"], ["w2.4", "Use the checklist: 3+ connectors, 1 opinion, 1 passé composé, 1 futur proche, 2 frequency words"]]}]}, {"name": "Topics // Vocabulary", "topics": [{"num": "T.1", "name": "Personal attributes", "tag": "", "items": [["t1.1", "Appearance: grand, petit, mince, les cheveux courts/longs, les yeux marron, porter des lunettes"], ["t1.2", "Personality: sympa, drôle, calme, travailleur, paresseux, timide, sportif"], ["t1.3", "Introducing yourself: je m'appelle, j'ai … ans, j'habite à, mon anniversaire est le …"]]}, {"num": "T.2", "name": "Relationships", "tag": "", "items": [["t2.1", "Family members (le père, la mère, les parents, le frère, la sœur, les grands-parents …)"], ["t2.2", "Friends: mon meilleur ami / ma meilleure amie; s'entendre bien avec"], ["t2.3", "Pets: l'animal domestique, le chien, le chat; J'ai un chien qui s'appelle …"]]}, {"num": "T.3", "name": "Eating and drinking", "tag": "", "items": [["t3.1", "Meals: le petit-déjeuner, le déjeuner, le dîner; au petit-déjeuner, je mange …"], ["t3.2", "Food and drink vocabulary with genders"], ["t3.3", "Likes and dislikes: j'aime, j'adore, je n'aime pas, je déteste + le/la/les"], ["t3.4", "Ordering: Je voudrais …, Pour moi …, C'est combien ?, L'addition, s'il vous plaît"]]}, {"num": "T.4", "name": "Physical well-being", "tag": "", "items": [["t4.1", "Body parts and J'ai mal à la tête / au ventre / aux pieds"], ["t4.2", "Healthy habits: manger sain, faire du sport, dormir huit heures, boire de l'eau"], ["t4.3", "Giving advice: Tu dois …, Il faut …, Il est important de + infinitive"]]}, {"num": "T.5", "name": "Neighbourhood", "tag": "", "items": [["t5.1", "Places in town with articles: le parc, le supermarché, la bibliothèque, le cinéma …"], ["t5.2", "Il y a + noun (Il y a un parc); location: près de, à côté de, en face de"], ["t5.3", "Describing your area and opinion: calme, bruyant, joli; J'aime habiter ici parce que …"]]}]}, {"name": "Grammar // Accuracy", "topics": [{"num": "G.1", "name": "Verbs", "tag": "", "items": [["g1.1", "Present tense regular -er, -ir, -re endings"], ["g1.2", "Key irregulars: être, avoir, aller, faire; vouloir, pouvoir, devoir"], ["g1.3", "Negation ne … pas, ne … jamais, ne … plus; de after negation (je n'ai pas de chien)"], ["g1.4", "Reflexive verbs: je me lève, je me douche, je me couche"], ["g1.5", "Passé composé with avoir or être: j'ai mangé, je suis allé(e)"], ["g1.6", "Futur proche: aller + infinitive (Je vais visiter …)"]]}, {"num": "G.2", "name": "Nouns, adjectives and connectors", "tag": "", "items": [["g2.1", "Gender and number; le/la/l'/les, un/une/des; du/de la/des for some"], ["g2.2", "Adjective agreement and position: une maison blanche, les garçons grands; beau, petit, grand go before"], ["g2.3", "Possessives mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos"], ["g2.4", "Connectors: et, mais, aussi, parce que, car, ensuite, cependant"], ["g2.5", "Time: à huit heures, le matin, lundi, le week-end, en hiver; il est une heure / deux heures et demie"]]}]}, {"name": "Paper 2 // Reading and listening", "topics": [{"num": "R.1", "name": "Reading (40 marks)", "tag": "", "items": [["r1.1", "Read the questions first; answers follow the order of the text"], ["r1.2", "True/false justification: copy the exact words from the text"], ["r1.3", "Watch meaning-flippers: ne … pas, ne … jamais, ne … plus, seulement, toujours, parfois, mais"]]}, {"num": "L.1", "name": "Listening (25 marks)", "tag": "", "items": [["l1.1", "Read every question before the audio; predict the answer type"], ["l1.2", "First listen: notes. Second listen: check"], ["l1.3", "If the speaker corrects themselves, the second answer counts"]]}]}], "papers": {"sl": [{"sess": "May 2026", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_listening_comprehension_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_listening_comprehension_SL_markscheme_French.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ1_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ1_SL_markscheme_French.pdf"}, {"sess": "May 2026", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ1_SL_markscheme_French.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ2_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ2_SL_markscheme_French.pdf"}, {"sess": "May 2026", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ2_SL_markscheme_French.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ3_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ3_SL_markscheme_French.pdf"}, {"sess": "May 2026", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2026 Examination Session/May 2026 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme_French.pdf"}, {"sess": "November 2025", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_listening_comprehension_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_listening_comprehension_SL_markscheme_French.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ1_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ1_SL_markscheme_French.pdf"}, {"sess": "November 2025", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ1_SL_markscheme_French.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ3_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ3_SL_markscheme_French.pdf"}, {"sess": "November 2025", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/November 2025 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_listening_comprehension_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_listening_comprehension_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ1_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ1_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ1_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ2_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ2_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ2_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ3_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_1_TZ3_SL_markscheme_French.pdf"}, {"sess": "May 2025", "tz": "TZ3", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2025 Examination Session/May 2025 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension_TZ3_SL_markscheme_French.pdf"}, {"sess": "November 2024", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_markscheme_French.pdf"}, {"sess": "November 2024", "tz": "", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/French_ab_initio_paper_1__SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/French_ab_initio_paper_1__SL_markscheme_French.pdf"}, {"sess": "November 2024", "tz": "", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/November 2024 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension__SL_markscheme_French.pdf"}, {"sess": "May 2024", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_markscheme_French.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ1_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ1_SL_markscheme_French.pdf"}, {"sess": "May 2024", "tz": "TZ1", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension__TZ1_SL_markscheme_French.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ2_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ2_SL_markscheme_French.pdf"}, {"sess": "May 2024", "tz": "TZ2", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2024 Examination Session/May 2024 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension__TZ2_SL_markscheme_French.pdf"}, {"sess": "November 2023", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_markscheme_French.pdf"}, {"sess": "November 2023", "tz": "", "p": "P2 Reading", "paper": "", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension__SL_markscheme_French.pdf"}, {"sess": "November 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ1_SL_French.pdf", "ms": ""}, {"sess": "November 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ2_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/November 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ2_SL_markscheme_French.pdf"}, {"sess": "May 2023", "tz": "", "p": "Listening", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_French.480a.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_listening_comprehension__SL_markscheme_F.pdf"}, {"sess": "May 2023", "tz": "", "p": "P2 Reading", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_paper_2_reading_comprehension__SL_marksc.pdf", "ms": ""}, {"sess": "May 2023", "tz": "TZ1", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ1_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ1_SL_markscheme_French.480d.pdf"}, {"sess": "May 2023", "tz": "TZ2", "p": "P1", "paper": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ2_SL_French.pdf", "ms": "https://papers.xtremepape.rs/IB/2023 Examination Session/May 2023 Examination Session/Language acquisition/French_ab_initio_paper_1__TZ2_SL_markscheme_French.480f.pdf"}]}, "notes": {"W.1": "tt-diary", "W.2": "criteria", "T.1": "v-person", "T.2": "v-rel", "T.3": "v-food", "T.4": "v-health", "T.5": "v-town", "G.1": "g-verbs", "R.1": "p2-read", "L.1": "p2-listen", "G.2": "g-nouns"}, "tips": {}, "extras": {"extra": [{"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 2 - Language Acquisition/French ab initio/index.html"}, {"l": "Specimen papers", "u": "https://repo.pirateib.sh/IB SPECIMEN PAPERS/Group 2 - Language Acquisition/French B and ab initio (2013)/index.html"}], "links": []}};</script>
+<script src="assets/site.js"></script>
+<script>window.HYE_INIT("subject");</script>
+<script defer src="assets/katex/katex.min.js"></script>
+<script defer src="assets/katex/auto-render.min.js" onload="window.dispatchEvent(new Event('katexready'))"></script>
+</body>
+</html>

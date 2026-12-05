@@ -16,12 +16,30 @@
 <div id="topbar" class="topbar"></div>
 
 <section id="picker" class="hide">
-  <div class="band" style="padding-bottom:0"><div class="wrap">
-    <h1 id="ptitle">Pick your subjects</h1>
-    <p class="lede">help-ib builds your exam line from the subjects you take: a countdown, a checklist per subject, notes, formula booklets and past papers with markschemes. Choose your subjects and levels; you can change them any time.</p>
-    <div class="pick" id="pick"></div>
+  <div class="band washband welcome"><div class="wrap wgrid">
+    <div>
+      <h1 id="ptitle">Every IB subject, one calm place to revise</h1>
+      <p class="lede">Checklists for every topic, clear notes, formula booklets and past papers with markschemes, for DP1. Pick your subjects once and help-ib remembers them.</p>
+      <ul class="feats">
+        <li><b>Checklists</b><span>Test yourself, then tick topics shaky or solid</span></li>
+        <li><b>Notes and formulas</b><span>Typeset maths, booklets one tap away</span></li>
+        <li><b>Past papers</b><span>Paired with markschemes, by level</span></li>
+      </ul>
+      <a class="btn solid big" href="#choose">Choose my subjects</a>
+    </div>
+    <div class="preview" aria-hidden="true">
+      <div class="pv-card pv-next"><small>Next paper in</small><b>1d 17h</b><span><i style="background:var(--math)"></i>Maths AA HL · Paper 1</span></div>
+      <div class="pv-card pv-row"><i style="background:var(--phys)">Ph</i><div><b>Physics HL</b><div class="pv-bar"><span style="width:62%"></span><em style="width:14%"></em></div></div></div>
+      <div class="pv-card pv-row"><i style="background:var(--bio)">Bi</i><div><b>Biology SL</b><div class="pv-bar"><span style="width:40%"></span><em style="width:22%"></em></div></div></div>
+      <div class="pv-card pv-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>bm profit<em>Profit and loss account</em></div>
+    </div>
   </div></div>
-  <div class="pickbar"><span class="soft" id="pcount"></span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="pall2" type="button">Select all</button><button class="btn solid" id="pgo" type="button">Build my line</button></span></div>
+  <div class="band" id="choose"><div class="wrap">
+    <h2>Pick your subjects</h2>
+    <p class="soft" style="margin:6px 0 0">Tap a subject to add it and choose SL or HL. You can change this later.</p>
+    <div id="pick"></div>
+  </div></div>
+  <div class="pickbar"><span id="pcount" class="soft"></span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="pclear" type="button">Clear</button><button class="btn solid" id="pgo" type="button">Continue</button></span></div>
 </section>
 
 <div id="dash" class="hide">
@@ -59,7 +77,7 @@
 </div>
 <footer class="band foot"><div class="wrap">
   <p><b>help-ib</b> · free revision hub for IB DP1. Progress, ticks and error logs stay on your device; nothing is uploaded.</p>
-  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Indus Grade 11 HYE 2026–27 timetable; set your own on any subject page. Not affiliated with the IB.</p>
+  <p>Papers and booklets link to third-party archives found through the IB resources index; links can break. Default exam dates follow the Grade 11 HYE timetable (December 2026); set your own on any subject page. Not affiliated with the IB.</p>
 </div></footer>
 <script src="assets/data.js"></script>
 <script src="assets/meta.js"></script>
