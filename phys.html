@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%237c3aed'/%3E%3Cpath d='M14 9.5c-2-1.4-4.6-1.8-7-1.2v10.4c2.4-.6 5-.2 7 1.2 2-1.4 4.6-1.8 7-1.2V8.3c-2.4-.6-5-.2-7 1.2Zm0 0v10.4' stroke='white' stroke-width='1.9' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
 <title>Physics · help-ib</title>
 <meta name="description" content="Physics for IB DP1: topic checklist, notes, formulas, past papers with markschemes, and an error log.">
 <link rel="stylesheet" href="assets/katex/katex.min.css">
@@ -60,279 +60,265 @@
     <span class="soft" id="nmeta" style="font-size:14px"></span>
   </div>
   <div class="notes" id="notes">
-<nav class="index" id="index" aria-label="Index">
-  <h2>Index</h2>
-  <div class="indexgrid">
-    <div class="indexgroup"><h3>Exam playbook</h3>
-      <a href="#exam-format">Format and scope</a><a href="#command">Command terms that cost marks</a></div>
-    <div class="indexgroup"><h3>Theme A</h3>
-      <a href="#topic-a-1">A.1 Kinematics</a><a href="#topic-a-2">A.2 Forces and momentum</a><a href="#topic-a-3">A.3 Work, energy and power</a><a href="#topic-a-4">A.4 Rigid body mechanics (HL)</a></div>
-    <div class="indexgroup"><h3>Theme D</h3>
-      <a href="#topic-d-1">D.1 Gravitational fields</a><a href="#topic-d-2">D.2 Electric and magnetic fields</a></div>
-    <div class="indexgroup"><h3>Paper 1B</h3>
-      <a href="#topic-u">Uncertainties and graphs</a><a href="#topic-x">Stress, pressure, Stokes, Bernoulli</a><a href="#formulae">Formula sheet</a></div>
-  </div>
+<nav aria-label="Index" class="index" id="index">
+<h2>Index</h2>
+<div class="indexgrid">
+<div class="indexgroup"><h3>Exam playbook</h3>
+<a href="#exam-format">Format and scope</a><a href="#command">Command terms that cost marks</a></div>
+<div class="indexgroup"><h3>Theme A</h3>
+<a href="#topic-a-1">A.1 Kinematics</a><a href="#topic-a-2">A.2 Forces and momentum</a><a href="#topic-a-3">A.3 Work, energy and power</a><a href="#topic-a-4">A.4 Rigid body mechanics (HL)</a></div>
+<div class="indexgroup"><h3>Theme D</h3>
+<a href="#topic-d-1">D.1 Gravitational fields</a><a href="#topic-d-2">D.2 Electric and magnetic fields</a></div>
+<div class="indexgroup"><h3>Paper 1B</h3>
+<a href="#topic-u">Uncertainties and graphs</a><a href="#topic-x">Stress, pressure, Stokes, Bernoulli</a><a href="#formulae">Formula sheet</a></div>
+</div>
 </nav>
-
 <section class="block" id="exam-format">
-  <h2>Format and scope</h2>
-  <p class="lead">School HYE scope: A.1–A.4, D.1, D.2, plus four practical topics for Paper 1B. The exam date and paper split were not in the timetable available to this site, so confirm both with your teacher.</p>
-  <div class="tablewrap"><table>
-    <tr><th>Part</th><th>Full IB HL paper (Physics guide 2025)</th><th>What it tests</th></tr>
-    <tr><td><strong>Paper 1A</strong></td><td>40 multiple-choice questions, 40 marks</td><td>Quick recall and one-line calculations. No marks lost for wrong answers, so never leave one blank.</td></tr>
-    <tr><td><strong>Paper 1B</strong></td><td>Data-based questions, 20 marks</td><td>Reading data, uncertainties, gradients, linearising. Uncertainty propagation is the school's main focus here.</td></tr>
-    <tr><td><strong>Paper 2</strong></td><td>Short and extended response, 90 marks</td><td>Multi-step calculations and explanations.</td></tr>
-  </table></div>
-  <p>The HYE is a shortened version of these papers. You get the <strong>Physics data booklet</strong> and a calculator in every paper. Use \(g = 9.81\ \text{m s}^{-2}\) unless told otherwise.</p>
+<h2>Format and scope</h2>
+<p class="lead">School HYE scope: A.1–A.4, D.1, D.2, plus four practical topics for Paper 1B. The exam date and paper split were not in the timetable available to this site, so confirm both with your teacher.</p>
+<div class="tablewrap"><table>
+<tr><th>Part</th><th>Full IB HL paper (Physics guide 2025)</th><th>What it tests</th></tr>
+<tr><td><strong>Paper 1A</strong></td><td>40 multiple-choice questions, 40 marks</td><td>Quick recall and one-line calculations. No marks lost for wrong answers, so never leave one blank.</td></tr>
+<tr><td><strong>Paper 1B</strong></td><td>Data-based questions, 20 marks</td><td>Reading data, uncertainties, gradients, linearising. Uncertainty propagation is the school's main focus here.</td></tr>
+<tr><td><strong>Paper 2</strong></td><td>Short and extended response, 90 marks</td><td>Multi-step calculations and explanations.</td></tr>
+</table></div>
+<p>The HYE is a shortened version of these papers. You get the <strong>Physics data booklet</strong> and a calculator in every paper. Use \(g = 9.81\ \text{m s}^{-2}\) unless told otherwise.</p>
 </section>
-
 <section class="block" id="command">
-  <h2>Command terms that cost marks</h2>
-  <div class="tablewrap"><table>
-    <tr><th>Term</th><th>What the markscheme wants</th></tr>
-    <tr><td><strong>State</strong></td><td>One fact or value, no working needed.</td></tr>
-    <tr><td><strong>Calculate</strong></td><td>Working shown and a numerical answer with a unit.</td></tr>
-    <tr><td><strong>Determine</strong></td><td>One answer, reached by a method you show. Often from a graph.</td></tr>
-    <tr><td><strong>Show that</strong></td><td>Every step, and the final value to <em>one more</em> significant figure than the value given.</td></tr>
-    <tr><td><strong>Explain</strong></td><td>Cause and effect: name the physics law, then link it to what happens.</td></tr>
-    <tr><td><strong>Outline</strong></td><td>A brief account or summary, usually two points.</td></tr>
-    <tr><td><strong>Estimate</strong></td><td>An approximate value from reasonable assumptions. State the assumption.</td></tr>
-  </table></div>
+<h2>Command terms that cost marks</h2>
+<div class="tablewrap"><table>
+<tr><th>Term</th><th>What the markscheme wants</th></tr>
+<tr><td><strong>State</strong></td><td>One fact or value, no working needed.</td></tr>
+<tr><td><strong>Calculate</strong></td><td>Working shown and a numerical answer with a unit.</td></tr>
+<tr><td><strong>Determine</strong></td><td>One answer, reached by a method you show. Often from a graph.</td></tr>
+<tr><td><strong>Show that</strong></td><td>Every step, and the final value to <em>one more</em> significant figure than the value given.</td></tr>
+<tr><td><strong>Explain</strong></td><td>Cause and effect: name the physics law, then link it to what happens.</td></tr>
+<tr><td><strong>Outline</strong></td><td>A brief account or summary, usually two points.</td></tr>
+<tr><td><strong>Estimate</strong></td><td>An approximate value from reasonable assumptions. State the assumption.</td></tr>
+</table></div>
 </section>
-
 <section class="block" id="theme-a">
-  <h2>Theme A: space, time and motion</h2>
-
-  <details class="topic" id="topic-a-1" data-title="A.1 Kinematics" data-keywords="suvat displacement velocity acceleration projectile graph gradient area air resistance">
-    <summary><span class="tog"></span><span class="num">A.1</span><span class="name">Kinematics</span><span class="tag">SL</span></summary>
-    <div class="body">
-      <p><strong>Displacement</strong> is distance in a stated direction (vector). <strong>Velocity</strong> is the rate of change of displacement; <strong>acceleration</strong> is the rate of change of velocity. Speed and distance are their scalar versions.</p>
-      <h3>The suvat equations (uniform acceleration only)</h3>
-      <p>\[ v = u + at \qquad s = ut + \tfrac12 at^2 \qquad v^2 = u^2 + 2as \qquad s = \frac{(u+v)t}{2} \]</p>
-      <div class="vars"><span>\(s\)</span><span>displacement</span><span>m</span><span>\(u\)</span><span>initial velocity</span><span>m s⁻¹</span><span>\(v\)</span><span>final velocity</span><span>m s⁻¹</span><span>\(a\)</span><span>acceleration</span><span>m s⁻²</span><span>\(t\)</span><span>time</span><span>s</span></div>
-      <p>Method: write down the three values you know and the one you want. Use the equation that does not contain the fifth.</p>
-      <h3>Reading motion graphs</h3>
-      <div class="tablewrap"><table>
-        <tr><th>Graph</th><th>Gradient gives</th><th>Area under gives</th></tr>
-        <tr><td>displacement–time</td><td>velocity</td><td>nothing useful</td></tr>
-        <tr><td>velocity–time</td><td>acceleration</td><td>displacement</td></tr>
-        <tr><td>acceleration–time</td><td>nothing useful</td><td>change in velocity</td></tr>
-      </table></div>
-      <h3>Projectiles</h3>
-      <p>Horizontal and vertical motion are independent. Horizontally \(a = 0\), so \(s_x = u_x t\). Vertically \(a = -g\). The time of flight links the two.</p>
-      <p>\[ u_x = u\cos\theta \qquad u_y = u\sin\theta \]</p>
-      <h3>Worked example</h3>
-      <p>A ball is kicked at \(20\ \text{m s}^{-1}\) at \(30^\circ\) above flat ground. Find its range.</p>
-      <ul>
-        <li>\(u_x = 20\cos30^\circ = 17.3\ \text{m s}^{-1}\), \(u_y = 20\sin30^\circ = 10.0\ \text{m s}^{-1}\).</li>
-        <li>It lands when \(s_y = 0\): \(0 = 10.0t - 4.905t^2\), so \(t = 2.04\ \text{s}\).</li>
-        <li>Range \(= 17.3 \times 2.04 = 35.3\ \text{m}\).</li>
-      </ul>
-      <div class="exam"><span class="label">Air resistance (qualitative)</span><p>With drag the range and maximum height both decrease, and the path is no longer symmetric: the descent is steeper than the climb. Drag acts opposite to velocity, so it reduces both components.</p></div>
-      <div class="warn"><span class="label">Mark leaks</span><p>Mixing signs: choose up as positive and keep \(a = -9.81\) for the whole calculation. At the top of a vertical throw \(v = 0\) but \(a\) is still \(-g\).</p></div>
-    </div>
-  </details>
-
-  <details class="topic" id="topic-a-2" data-title="A.2 Forces and momentum" data-keywords="newton laws free body friction hooke drag buoyancy momentum impulse collision elastic inelastic circular centripetal">
-    <summary><span class="tog"></span><span class="num">A.2</span><span class="name">Forces and momentum</span><span class="tag">SL + HL</span></summary>
-    <div class="body">
-      <h3>Newton's laws</h3>
-      <ul>
-        <li><strong>First:</strong> a body stays at rest or at constant velocity unless a resultant force acts.</li>
-        <li><strong>Second:</strong> resultant force equals rate of change of momentum, \(F = \dfrac{\Delta p}{\Delta t}\); for constant mass \(F = ma\).</li>
-        <li><strong>Third:</strong> if A exerts a force on B, B exerts an equal and opposite force on A, of the same type. The pair acts on <em>different</em> bodies, so they never cancel.</li>
-      </ul>
-      <h3>Forces to know</h3>
-      <div class="tablewrap"><table>
-        <tr><th>Force</th><th>Formula</th><th>Notes</th></tr>
-        <tr><td>Weight</td><td>\(F_g = mg\)</td><td>acts at the centre of mass</td></tr>
-        <tr><td>Static friction</td><td>\(F_f \le \mu_s F_N\)</td><td>only as big as needed to stop sliding</td></tr>
-        <tr><td>Dynamic friction</td><td>\(F_f = \mu_d F_N\)</td><td>\(\mu_d &lt; \mu_s\)</td></tr>
-        <tr><td>Spring (Hooke)</td><td>\(F_H = -kx\)</td><td>\(k\) in N m⁻¹; minus means restoring</td></tr>
-        <tr><td>Viscous drag (Stokes)</td><td>\(F_d = 6\pi\eta r v\)</td><td>small sphere, slow, laminar flow</td></tr>
-        <tr><td>Buoyancy</td><td>\(F_b = \rho V g\)</td><td>\(\rho\) and \(V\) of the displaced fluid</td></tr>
-      </table></div>
-      <h3>Momentum and impulse</h3>
-      <p>\[ p = mv \qquad J = F\Delta t = \Delta p \]</p>
-      <div class="vars"><span>\(p\)</span><span>momentum</span><span>kg m s⁻¹</span><span>\(J\)</span><span>impulse (area under a force–time graph)</span><span>N s</span><span>\(\Delta t\)</span><span>contact time</span><span>s</span></div>
-      <p>In a closed system total momentum is conserved. In an <strong>elastic</strong> collision kinetic energy is also conserved; in an <strong>inelastic</strong> one some is transferred to thermal energy and sound. An explosion starts with zero momentum, so the pieces have equal and opposite momenta.</p>
-      <p><strong>HL, two dimensions:</strong> conserve momentum separately along \(x\) and along \(y\), then combine with Pythagoras.</p>
-      <h3>Worked example: collision</h3>
-      <p>A 2.0 kg trolley at \(3.0\ \text{m s}^{-1}\) hits a stationary 1.0 kg trolley and they stick together.</p>
-      <ul>
-        <li>\(2.0 \times 3.0 = 3.0\,v\), so \(v = 2.0\ \text{m s}^{-1}\).</li>
-        <li>\(E_k\) before \(= \tfrac12(2.0)(3.0)^2 = 9.0\ \text{J}\); after \(= \tfrac12(3.0)(2.0)^2 = 6.0\ \text{J}\). Inelastic: 3.0 J dissipated.</li>
-      </ul>
-      <h3>Circular motion</h3>
-      <p>\[ v = \frac{2\pi r}{T} = \omega r \qquad a = \frac{v^2}{r} = \omega^2 r = \frac{4\pi^2 r}{T^2} \qquad F = \frac{mv^2}{r} \]</p>
-      <div class="vars"><span>\(\omega\)</span><span>angular speed</span><span>rad s⁻¹</span><span>\(T\)</span><span>period</span><span>s</span><span>\(r\)</span><span>radius</span><span>m</span></div>
-      <div class="warn"><span class="label">Mark leaks</span><p>Never draw "centripetal force" on a free-body diagram. Draw the real forces (tension, gravity, friction, normal) and say that their resultant points to the centre. Speed is constant but velocity changes, so the body is accelerating.</p></div>
-    </div>
-  </details>
-
-  <details class="topic" id="topic-a-3" data-title="A.3 Work, energy and power" data-keywords="work kinetic potential elastic energy conservation power efficiency energy density">
-    <summary><span class="tog"></span><span class="num">A.3</span><span class="name">Work, energy and power</span><span class="tag">SL</span></summary>
-    <div class="body">
-      <p>\[ W = Fs\cos\theta \qquad E_k = \tfrac12 mv^2 = \frac{p^2}{2m} \qquad \Delta E_p = mg\Delta h \qquad E_H = \tfrac12 k\Delta x^2 \]</p>
-      <div class="vars"><span>\(W\)</span><span>work done</span><span>J</span><span>\(\theta\)</span><span>angle between force and displacement</span><span>°</span><span>\(\Delta h\)</span><span>change in height</span><span>m</span><span>\(\Delta x\)</span><span>extension</span><span>m</span></div>
-      <p>\[ P = \frac{\Delta W}{\Delta t} = Fv \qquad \eta = \frac{\text{useful output}}{\text{total input}} \]</p>
-      <p>Work done is energy transferred. On a force–displacement graph, work is the area under the line. Energy density is energy released per unit mass (J kg⁻¹) or per unit volume (J m⁻³) of fuel.</p>
-      <h3>Worked example</h3>
-      <p>A 60 kg cyclist freewheels from rest down a 12 m high hill and reaches \(14\ \text{m s}^{-1}\). How much energy went to resistive forces?</p>
-      <ul>
-        <li>\(\Delta E_p = 60 \times 9.81 \times 12 = 7063\ \text{J}\).</li>
-        <li>\(E_k = \tfrac12 \times 60 \times 14^2 = 5880\ \text{J}\).</li>
-        <li>Dissipated \(= 7063 - 5880 \approx 1.2 \times 10^3\ \text{J}\) (to thermal energy of the air, tyres and road).</li>
-      </ul>
-      <div class="warn"><span class="label">Mark leaks</span><p>A car at constant velocity still needs power: \(P = Fv\) where \(F\) equals the total resistive force. "Energy is lost" earns nothing; say where it goes.</p></div>
-    </div>
-  </details>
-
-  <details class="topic" id="topic-a-4" data-title="A.4 Rigid body mechanics" data-keywords="torque moment of inertia angular velocity acceleration angular momentum rolling rotational kinetic energy couple equilibrium">
-    <summary><span class="tog"></span><span class="num">A.4</span><span class="name">Rigid body mechanics</span><span class="tag">HL</span></summary>
-    <div class="body">
-      <p>Every linear quantity has a rotational twin. Learn them as pairs.</p>
-      <div class="tablewrap"><table>
-        <tr><th>Linear</th><th>Rotational</th><th>Unit</th></tr>
-        <tr><td>\(s\)</td><td>\(\theta\)</td><td>rad</td></tr>
-        <tr><td>\(v\)</td><td>\(\omega\)</td><td>rad s⁻¹</td></tr>
-        <tr><td>\(a\)</td><td>\(\alpha\)</td><td>rad s⁻²</td></tr>
-        <tr><td>\(m\)</td><td>\(I = \sum mr^2\)</td><td>kg m²</td></tr>
-        <tr><td>\(F = ma\)</td><td>\(\tau = I\alpha\)</td><td>N m</td></tr>
-        <tr><td>\(p = mv\)</td><td>\(L = I\omega\)</td><td>kg m² s⁻¹</td></tr>
-        <tr><td>\(E_k = \tfrac12mv^2\)</td><td>\(E_k = \tfrac12 I\omega^2\)</td><td>J</td></tr>
-      </table></div>
-      <p>\[ \tau = Fr\sin\theta \qquad \omega_f = \omega_i + \alpha t \qquad \theta = \omega_i t + \tfrac12\alpha t^2 \qquad \omega_f^2 = \omega_i^2 + 2\alpha\theta \]</p>
-      <div class="vars"><span>\(\tau\)</span><span>torque</span><span>N m</span><span>\(r\)</span><span>distance from the axis to where the force acts</span><span>m</span><span>\(\theta\)</span><span>angle between \(F\) and \(r\)</span><span>°</span><span>\(I\)</span><span>moment of inertia (depends on the axis)</span><span>kg m²</span></div>
-      <p><strong>Equilibrium</strong> needs both: resultant force zero <em>and</em> resultant torque zero about any point. A <strong>couple</strong> is two equal, opposite, parallel forces: zero resultant force, non-zero torque.</p>
-      <p><strong>Conservation of angular momentum:</strong> with no external torque \(I\omega\) stays constant. A skater pulling in her arms lowers \(I\), so \(\omega\) rises (and her \(E_k\) increases, from the work her muscles do).</p>
-      <p><strong>Rolling without slipping:</strong> \(v = \omega r\), and total \(E_k = \tfrac12mv^2 + \tfrac12I\omega^2\).</p>
-      <h3>Worked example</h3>
-      <p>A solid cylinder (\(I = \tfrac12 MR^2\)) rolls from rest down a slope of vertical height \(h\). Find its speed at the bottom.</p>
-      <p>\[ Mgh = \tfrac12Mv^2 + \tfrac12\left(\tfrac12MR^2\right)\left(\frac{v}{R}\right)^2 = \tfrac34Mv^2 \;\Rightarrow\; v = \sqrt{\tfrac43 gh} \]</p>
-      <p>It is slower than a sliding block (\(\sqrt{2gh}\)) because some energy goes into rotation.</p>
-      <div class="warn"><span class="label">Mark leaks</span><p>Angles in the rotational equations must be in radians. One revolution is \(2\pi\) rad. Check which axis the data booklet's \(I\) formula is for.</p></div>
-    </div>
-  </details>
+<h2>Theme A: space, time and motion</h2>
+<details class="topic" data-keywords="suvat displacement velocity acceleration projectile graph gradient area air resistance" data-title="A.1 Kinematics" id="topic-a-1">
+<summary><span class="tog"></span><span class="num">A.1</span><span class="name">Kinematics</span><span class="tag">SL</span></summary>
+<div class="body">
+<p><strong>Displacement</strong> is distance in a stated direction (vector). <strong>Velocity</strong> is the rate of change of displacement; <strong>acceleration</strong> is the rate of change of velocity. Speed and distance are their scalar versions.</p>
+<h3 id="topic-a-1--1">The suvat equations (uniform acceleration only)</h3>
+<p>\[ v = u + at \qquad s = ut + \tfrac12 at^2 \qquad v^2 = u^2 + 2as \qquad s = \frac{(u+v)t}{2} \]</p>
+<div class="vars"><span>\(s\)</span><span>displacement</span><span>m</span><span>\(u\)</span><span>initial velocity</span><span>m s⁻¹</span><span>\(v\)</span><span>final velocity</span><span>m s⁻¹</span><span>\(a\)</span><span>acceleration</span><span>m s⁻²</span><span>\(t\)</span><span>time</span><span>s</span></div>
+<p>Method: write down the three values you know and the one you want. Use the equation that does not contain the fifth.</p>
+<h3 id="topic-a-1--2">Reading motion graphs</h3>
+<div class="tablewrap"><table>
+<tr><th>Graph</th><th>Gradient gives</th><th>Area under gives</th></tr>
+<tr><td>displacement–time</td><td>velocity</td><td>nothing useful</td></tr>
+<tr><td>velocity–time</td><td>acceleration</td><td>displacement</td></tr>
+<tr><td>acceleration–time</td><td>nothing useful</td><td>change in velocity</td></tr>
+</table></div>
+<h3 id="topic-a-1--3">Projectiles</h3>
+<p>Horizontal and vertical motion are independent. Horizontally \(a = 0\), so \(s_x = u_x t\). Vertically \(a = -g\). The time of flight links the two.</p>
+<p>\[ u_x = u\cos\theta \qquad u_y = u\sin\theta \]</p>
+<h3 id="topic-a-1--4">Worked example</h3>
+<p>A ball is kicked at \(20\ \text{m s}^{-1}\) at \(30^\circ\) above flat ground. Find its range.</p>
+<ul>
+<li>\(u_x = 20\cos30^\circ = 17.3\ \text{m s}^{-1}\), \(u_y = 20\sin30^\circ = 10.0\ \text{m s}^{-1}\).</li>
+<li>It lands when \(s_y = 0\): \(0 = 10.0t - 4.905t^2\), so \(t = 2.04\ \text{s}\).</li>
+<li>Range \(= 17.3 \times 2.04 = 35.3\ \text{m}\).</li>
+</ul>
+<div class="exam"><span class="label">Air resistance (qualitative)</span><p>With drag the range and maximum height both decrease, and the path is no longer symmetric: the descent is steeper than the climb. Drag acts opposite to velocity, so it reduces both components.</p></div>
+<div class="warn"><span class="label">Mark leaks</span><p>Mixing signs: choose up as positive and keep \(a = -9.81\) for the whole calculation. At the top of a vertical throw \(v = 0\) but \(a\) is still \(-g\).</p></div>
+</div>
+</details>
+<details class="topic" data-keywords="newton laws free body friction hooke drag buoyancy momentum impulse collision elastic inelastic circular centripetal" data-title="A.2 Forces and momentum" id="topic-a-2">
+<summary><span class="tog"></span><span class="num">A.2</span><span class="name">Forces and momentum</span><span class="tag">SL + HL</span></summary>
+<div class="body">
+<h3 id="topic-a-2--1">Newton's laws</h3>
+<ul>
+<li><strong>First:</strong> a body stays at rest or at constant velocity unless a resultant force acts.</li>
+<li><strong>Second:</strong> resultant force equals rate of change of momentum, \(F = \dfrac{\Delta p}{\Delta t}\); for constant mass \(F = ma\).</li>
+<li><strong>Third:</strong> if A exerts a force on B, B exerts an equal and opposite force on A, of the same type. The pair acts on <em>different</em> bodies, so they never cancel.</li>
+</ul>
+<h3 id="topic-a-2--2">Forces to know</h3>
+<div class="tablewrap"><table>
+<tr><th>Force</th><th>Formula</th><th>Notes</th></tr>
+<tr><td>Weight</td><td>\(F_g = mg\)</td><td>acts at the centre of mass</td></tr>
+<tr><td>Static friction</td><td>\(F_f \le \mu_s F_N\)</td><td>only as big as needed to stop sliding</td></tr>
+<tr><td>Dynamic friction</td><td>\(F_f = \mu_d F_N\)</td><td>\(\mu_d &lt; \mu_s\)</td></tr>
+<tr><td>Spring (Hooke)</td><td>\(F_H = -kx\)</td><td>\(k\) in N m⁻¹; minus means restoring</td></tr>
+<tr><td>Viscous drag (Stokes)</td><td>\(F_d = 6\pi\eta r v\)</td><td>small sphere, slow, laminar flow</td></tr>
+<tr><td>Buoyancy</td><td>\(F_b = \rho V g\)</td><td>\(\rho\) and \(V\) of the displaced fluid</td></tr>
+</table></div>
+<h3 id="topic-a-2--3">Momentum and impulse</h3>
+<p>\[ p = mv \qquad J = F\Delta t = \Delta p \]</p>
+<div class="vars"><span>\(p\)</span><span>momentum</span><span>kg m s⁻¹</span><span>\(J\)</span><span>impulse (area under a force–time graph)</span><span>N s</span><span>\(\Delta t\)</span><span>contact time</span><span>s</span></div>
+<p>In a closed system total momentum is conserved. In an <strong>elastic</strong> collision kinetic energy is also conserved; in an <strong>inelastic</strong> one some is transferred to thermal energy and sound. An explosion starts with zero momentum, so the pieces have equal and opposite momenta.</p>
+<p><strong>HL, two dimensions:</strong> conserve momentum separately along \(x\) and along \(y\), then combine with Pythagoras.</p>
+<h3 id="topic-a-2--4">Worked example: collision</h3>
+<p>A 2.0 kg trolley at \(3.0\ \text{m s}^{-1}\) hits a stationary 1.0 kg trolley and they stick together.</p>
+<ul>
+<li>\(2.0 \times 3.0 = 3.0\,v\), so \(v = 2.0\ \text{m s}^{-1}\).</li>
+<li>\(E_k\) before \(= \tfrac12(2.0)(3.0)^2 = 9.0\ \text{J}\); after \(= \tfrac12(3.0)(2.0)^2 = 6.0\ \text{J}\). Inelastic: 3.0 J dissipated.</li>
+</ul>
+<h3 id="topic-a-2--5">Circular motion</h3>
+<p>\[ v = \frac{2\pi r}{T} = \omega r \qquad a = \frac{v^2}{r} = \omega^2 r = \frac{4\pi^2 r}{T^2} \qquad F = \frac{mv^2}{r} \]</p>
+<div class="vars"><span>\(\omega\)</span><span>angular speed</span><span>rad s⁻¹</span><span>\(T\)</span><span>period</span><span>s</span><span>\(r\)</span><span>radius</span><span>m</span></div>
+<div class="warn"><span class="label">Mark leaks</span><p>Never draw "centripetal force" on a free-body diagram. Draw the real forces (tension, gravity, friction, normal) and say that their resultant points to the centre. Speed is constant but velocity changes, so the body is accelerating.</p></div>
+</div>
+</details>
+<details class="topic" data-keywords="work kinetic potential elastic energy conservation power efficiency energy density" data-title="A.3 Work, energy and power" id="topic-a-3">
+<summary><span class="tog"></span><span class="num">A.3</span><span class="name">Work, energy and power</span><span class="tag">SL</span></summary>
+<div class="body">
+<p>\[ W = Fs\cos\theta \qquad E_k = \tfrac12 mv^2 = \frac{p^2}{2m} \qquad \Delta E_p = mg\Delta h \qquad E_H = \tfrac12 k\Delta x^2 \]</p>
+<div class="vars"><span>\(W\)</span><span>work done</span><span>J</span><span>\(\theta\)</span><span>angle between force and displacement</span><span>°</span><span>\(\Delta h\)</span><span>change in height</span><span>m</span><span>\(\Delta x\)</span><span>extension</span><span>m</span></div>
+<p>\[ P = \frac{\Delta W}{\Delta t} = Fv \qquad \eta = \frac{\text{useful output}}{\text{total input}} \]</p>
+<p>Work done is energy transferred. On a force–displacement graph, work is the area under the line. Energy density is energy released per unit mass (J kg⁻¹) or per unit volume (J m⁻³) of fuel.</p>
+<h3 id="topic-a-3--1">Worked example</h3>
+<p>A 60 kg cyclist freewheels from rest down a 12 m high hill and reaches \(14\ \text{m s}^{-1}\). How much energy went to resistive forces?</p>
+<ul>
+<li>\(\Delta E_p = 60 \times 9.81 \times 12 = 7063\ \text{J}\).</li>
+<li>\(E_k = \tfrac12 \times 60 \times 14^2 = 5880\ \text{J}\).</li>
+<li>Dissipated \(= 7063 - 5880 \approx 1.2 \times 10^3\ \text{J}\) (to thermal energy of the air, tyres and road).</li>
+</ul>
+<div class="warn"><span class="label">Mark leaks</span><p>A car at constant velocity still needs power: \(P = Fv\) where \(F\) equals the total resistive force. "Energy is lost" earns nothing; say where it goes.</p></div>
+</div>
+</details>
+<details class="topic" data-keywords="torque moment of inertia angular velocity acceleration angular momentum rolling rotational kinetic energy couple equilibrium" data-title="A.4 Rigid body mechanics" id="topic-a-4">
+<summary><span class="tog"></span><span class="num">A.4</span><span class="name">Rigid body mechanics</span><span class="tag">HL</span></summary>
+<div class="body">
+<p>Every linear quantity has a rotational twin. Learn them as pairs.</p>
+<div class="tablewrap"><table>
+<tr><th>Linear</th><th>Rotational</th><th>Unit</th></tr>
+<tr><td>\(s\)</td><td>\(\theta\)</td><td>rad</td></tr>
+<tr><td>\(v\)</td><td>\(\omega\)</td><td>rad s⁻¹</td></tr>
+<tr><td>\(a\)</td><td>\(\alpha\)</td><td>rad s⁻²</td></tr>
+<tr><td>\(m\)</td><td>\(I = \sum mr^2\)</td><td>kg m²</td></tr>
+<tr><td>\(F = ma\)</td><td>\(\tau = I\alpha\)</td><td>N m</td></tr>
+<tr><td>\(p = mv\)</td><td>\(L = I\omega\)</td><td>kg m² s⁻¹</td></tr>
+<tr><td>\(E_k = \tfrac12mv^2\)</td><td>\(E_k = \tfrac12 I\omega^2\)</td><td>J</td></tr>
+</table></div>
+<p>\[ \tau = Fr\sin\theta \qquad \omega_f = \omega_i + \alpha t \qquad \theta = \omega_i t + \tfrac12\alpha t^2 \qquad \omega_f^2 = \omega_i^2 + 2\alpha\theta \]</p>
+<div class="vars"><span>\(\tau\)</span><span>torque</span><span>N m</span><span>\(r\)</span><span>distance from the axis to where the force acts</span><span>m</span><span>\(\theta\)</span><span>angle between \(F\) and \(r\)</span><span>°</span><span>\(I\)</span><span>moment of inertia (depends on the axis)</span><span>kg m²</span></div>
+<p><strong>Equilibrium</strong> needs both: resultant force zero <em>and</em> resultant torque zero about any point. A <strong>couple</strong> is two equal, opposite, parallel forces: zero resultant force, non-zero torque.</p>
+<p><strong>Conservation of angular momentum:</strong> with no external torque \(I\omega\) stays constant. A skater pulling in her arms lowers \(I\), so \(\omega\) rises (and her \(E_k\) increases, from the work her muscles do).</p>
+<p><strong>Rolling without slipping:</strong> \(v = \omega r\), and total \(E_k = \tfrac12mv^2 + \tfrac12I\omega^2\).</p>
+<h3 id="topic-a-4--1">Worked example</h3>
+<p>A solid cylinder (\(I = \tfrac12 MR^2\)) rolls from rest down a slope of vertical height \(h\). Find its speed at the bottom.</p>
+<p>\[ Mgh = \tfrac12Mv^2 + \tfrac12\left(\tfrac12MR^2\right)\left(\frac{v}{R}\right)^2 = \tfrac34Mv^2 \;\Rightarrow\; v = \sqrt{\tfrac43 gh} \]</p>
+<p>It is slower than a sliding block (\(\sqrt{2gh}\)) because some energy goes into rotation.</p>
+<div class="warn"><span class="label">Mark leaks</span><p>Angles in the rotational equations must be in radians. One revolution is \(2\pi\) rad. Check which axis the data booklet's \(I\) formula is for.</p></div>
+</div>
+</details>
 </section>
-
 <section class="block" id="theme-d">
-  <h2>Theme D: fields</h2>
-
-  <details class="topic" id="topic-d-1" data-title="D.1 Gravitational fields" data-keywords="kepler newton gravitation field strength orbit orbital speed potential energy escape speed satellite equipotential">
-    <summary><span class="tog"></span><span class="num">D.1</span><span class="name">Gravitational fields</span><span class="tag">SL + HL</span></summary>
-    <div class="body">
-      <h3>Kepler's laws</h3>
-      <ol>
-        <li>Planets move in ellipses with the Sun at one focus.</li>
-        <li>A line from the Sun to a planet sweeps out equal areas in equal times (so a planet moves fastest when closest).</li>
-        <li>\(T^2 \propto r^3\) for all planets of the same star.</li>
-      </ol>
-      <p>\[ F = \frac{GMm}{r^2} \qquad g = \frac{F}{m} = \frac{GM}{r^2} \]</p>
-      <div class="vars"><span>\(G\)</span><span>gravitational constant, \(6.67\times10^{-11}\)</span><span>N m² kg⁻²</span><span>\(M\)</span><span>mass of the central body (planet, star)</span><span>kg</span><span>\(r\)</span><span>distance between <em>centres</em></span><span>m</span><span>\(g\)</span><span>field strength</span><span>N kg⁻¹</span></div>
-      <h3>Orbits</h3>
-      <p>Gravity provides the centripetal force:</p>
-      <p>\[ \frac{GMm}{r^2} = \frac{mv^2}{r} \;\Rightarrow\; v = \sqrt{\frac{GM}{r}} \qquad \text{and with } v = \frac{2\pi r}{T}:\; T^2 = \frac{4\pi^2}{GM}r^3 \]</p>
-      <h3>Potential and energy (HL)</h3>
-      <p>\[ E_p = -\frac{GMm}{r} \qquad V_g = -\frac{GM}{r} \qquad g = -\frac{\Delta V_g}{\Delta r} \qquad W = m\Delta V_g \qquad v_{esc} = \sqrt{\frac{2GM}{r}} \]</p>
-      <p>Potential is zero at infinity and negative everywhere else, because work must be done <em>on</em> a mass to pull it away. Equipotentials are perpendicular to field lines; moving along one takes no work.</p>
-      <p>Orbiting satellite: \(E_k = \dfrac{GMm}{2r}\), \(E_p = -\dfrac{GMm}{r}\), total \(E = -\dfrac{GMm}{2r}\). Atmospheric drag lowers total energy, so the orbit shrinks and the satellite <em>speeds up</em>.</p>
-      <h3>Worked example</h3>
-      <p>Find the orbital speed 400 km above Earth (\(M = 5.97\times10^{24}\) kg, \(R = 6.37\times10^6\) m).</p>
-      <p>\[ r = 6.77\times10^6\ \text{m},\quad v = \sqrt{\frac{6.67\times10^{-11}\times5.97\times10^{24}}{6.77\times10^6}} = 7.67\times10^3\ \text{m s}^{-1} \]</p>
-      <div class="warn"><span class="label">Mark leaks</span><p>Forgetting to add the planet's radius to the height. Writing \(r\) for height above the surface instead of distance from the centre.</p></div>
-    </div>
-  </details>
-
-  <details class="topic" id="topic-d-2" data-title="D.2 Electric and magnetic fields" data-keywords="charge coulomb permittivity electric field parallel plates millikan potential equipotential magnetic field solenoid wire right hand grip induction friction">
-    <summary><span class="tog"></span><span class="num">D.2</span><span class="name">Electric and magnetic fields</span><span class="tag">SL + HL</span></summary>
-    <div class="body">
-      <p>Charge is conserved and quantised: every charge is a whole-number multiple of \(e = 1.60\times10^{-19}\ \text{C}\). In solids only electrons move. Charging by <strong>friction</strong> moves electrons between insulators; by <strong>contact</strong> both conductors end with the same sign; by <strong>induction</strong> a nearby charge separates charge in a conductor, which is then earthed.</p>
-      <p>\[ F = k\frac{q_1q_2}{r^2},\quad k = \frac{1}{4\pi\varepsilon_0} \qquad E = \frac{F}{q} \qquad E = \frac{kQ}{r^2} \qquad E = \frac{V}{d} \]</p>
-      <div class="vars"><span>\(k\)</span><span>Coulomb constant, \(8.99\times10^9\)</span><span>N m² C⁻²</span><span>\(\varepsilon_0\)</span><span>permittivity of free space, \(8.85\times10^{-12}\)</span><span>C² N⁻¹ m⁻²</span><span>\(E\)</span><span>electric field strength</span><span>N C⁻¹ or V m⁻¹</span><span>\(V\)</span><span>potential difference between plates</span><span>V</span><span>\(d\)</span><span>plate separation</span><span>m</span></div>
-      <p>In a material, replace \(\varepsilon_0\) by its permittivity \(\varepsilon\) (always larger), so the force between the same charges is smaller.</p>
-      <h3>Field patterns</h3>
-      <ul>
-        <li>Field lines point the way a <em>positive</em> test charge would move; closer lines mean a stronger field.</li>
-        <li>Between parallel plates the field is uniform (parallel, equally spaced lines), with edge effects at the ends.</li>
-        <li>Magnetic field lines are closed loops, N to S outside a magnet. Straight wire: concentric circles. Solenoid: uniform inside, like a bar magnet outside. <strong>Right-hand grip rule:</strong> thumb along the current, fingers curl the way the field goes (for a coil, fingers follow the current and the thumb points to N).</li>
-      </ul>
-      <h3>Millikan's oil drop</h3>
-      <p>Adjust \(V\) until a charged drop hovers: \(qE = mg\), so \(q = \dfrac{mgd}{V}\). Every measured \(q\) was a multiple of \(e\), so charge is quantised.</p>
-      <h3>Potential (HL)</h3>
-      <p>\[ E_p = \frac{kq_1q_2}{r} \qquad V_e = \frac{kQ}{r} \qquad E = -\frac{\Delta V_e}{\Delta r} \qquad W = q\Delta V_e \]</p>
-      <p>Both are scalars, zero at infinity. \(E_p\) is positive for like charges and negative for unlike. The field points from high to low potential.</p>
-      <h3>Worked example</h3>
-      <p>Plates 2.0 cm apart have 500 V across them. Find the force on an electron between them.</p>
-      <p>\[ E = \frac{500}{0.020} = 2.5\times10^4\ \text{V m}^{-1},\qquad F = qE = 1.60\times10^{-19}\times2.5\times10^4 = 4.0\times10^{-15}\ \text{N} \]</p>
-      <div class="warn"><span class="label">Mark leaks</span><p>Confusing potential (J C⁻¹, per unit charge) with potential energy (J, total). Forgetting to convert cm to m before using \(E = V/d\).</p></div>
-    </div>
-  </details>
+<h2>Theme D: fields</h2>
+<details class="topic" data-keywords="kepler newton gravitation field strength orbit orbital speed potential energy escape speed satellite equipotential" data-title="D.1 Gravitational fields" id="topic-d-1">
+<summary><span class="tog"></span><span class="num">D.1</span><span class="name">Gravitational fields</span><span class="tag">SL + HL</span></summary>
+<div class="body">
+<h3 id="topic-d-1--1">Kepler's laws</h3>
+<ol>
+<li>Planets move in ellipses with the Sun at one focus.</li>
+<li>A line from the Sun to a planet sweeps out equal areas in equal times (so a planet moves fastest when closest).</li>
+<li>\(T^2 \propto r^3\) for all planets of the same star.</li>
+</ol>
+<p>\[ F = \frac{GMm}{r^2} \qquad g = \frac{F}{m} = \frac{GM}{r^2} \]</p>
+<div class="vars"><span>\(G\)</span><span>gravitational constant, \(6.67\times10^{-11}\)</span><span>N m² kg⁻²</span><span>\(M\)</span><span>mass of the central body (planet, star)</span><span>kg</span><span>\(r\)</span><span>distance between <em>centres</em></span><span>m</span><span>\(g\)</span><span>field strength</span><span>N kg⁻¹</span></div>
+<h3 id="topic-d-1--2">Orbits</h3>
+<p>Gravity provides the centripetal force:</p>
+<p>\[ \frac{GMm}{r^2} = \frac{mv^2}{r} \;\Rightarrow\; v = \sqrt{\frac{GM}{r}} \qquad \text{and with } v = \frac{2\pi r}{T}:\; T^2 = \frac{4\pi^2}{GM}r^3 \]</p>
+<h3 id="topic-d-1--3">Potential and energy (HL)</h3>
+<p>\[ E_p = -\frac{GMm}{r} \qquad V_g = -\frac{GM}{r} \qquad g = -\frac{\Delta V_g}{\Delta r} \qquad W = m\Delta V_g \qquad v_{esc} = \sqrt{\frac{2GM}{r}} \]</p>
+<p>Potential is zero at infinity and negative everywhere else, because work must be done <em>on</em> a mass to pull it away. Equipotentials are perpendicular to field lines; moving along one takes no work.</p>
+<p>Orbiting satellite: \(E_k = \dfrac{GMm}{2r}\), \(E_p = -\dfrac{GMm}{r}\), total \(E = -\dfrac{GMm}{2r}\). Atmospheric drag lowers total energy, so the orbit shrinks and the satellite <em>speeds up</em>.</p>
+<h3 id="topic-d-1--4">Worked example</h3>
+<p>Find the orbital speed 400 km above Earth (\(M = 5.97\times10^{24}\) kg, \(R = 6.37\times10^6\) m).</p>
+<p>\[ r = 6.77\times10^6\ \text{m},\quad v = \sqrt{\frac{6.67\times10^{-11}\times5.97\times10^{24}}{6.77\times10^6}} = 7.67\times10^3\ \text{m s}^{-1} \]</p>
+<div class="warn"><span class="label">Mark leaks</span><p>Forgetting to add the planet's radius to the height. Writing \(r\) for height above the surface instead of distance from the centre.</p></div>
+</div>
+</details>
+<details class="topic" data-keywords="charge coulomb permittivity electric field parallel plates millikan potential equipotential magnetic field solenoid wire right hand grip induction friction" data-title="D.2 Electric and magnetic fields" id="topic-d-2">
+<summary><span class="tog"></span><span class="num">D.2</span><span class="name">Electric and magnetic fields</span><span class="tag">SL + HL</span></summary>
+<div class="body">
+<p>Charge is conserved and quantised: every charge is a whole-number multiple of \(e = 1.60\times10^{-19}\ \text{C}\). In solids only electrons move. Charging by <strong>friction</strong> moves electrons between insulators; by <strong>contact</strong> both conductors end with the same sign; by <strong>induction</strong> a nearby charge separates charge in a conductor, which is then earthed.</p>
+<p>\[ F = k\frac{q_1q_2}{r^2},\quad k = \frac{1}{4\pi\varepsilon_0} \qquad E = \frac{F}{q} \qquad E = \frac{kQ}{r^2} \qquad E = \frac{V}{d} \]</p>
+<div class="vars"><span>\(k\)</span><span>Coulomb constant, \(8.99\times10^9\)</span><span>N m² C⁻²</span><span>\(\varepsilon_0\)</span><span>permittivity of free space, \(8.85\times10^{-12}\)</span><span>C² N⁻¹ m⁻²</span><span>\(E\)</span><span>electric field strength</span><span>N C⁻¹ or V m⁻¹</span><span>\(V\)</span><span>potential difference between plates</span><span>V</span><span>\(d\)</span><span>plate separation</span><span>m</span></div>
+<p>In a material, replace \(\varepsilon_0\) by its permittivity \(\varepsilon\) (always larger), so the force between the same charges is smaller.</p>
+<h3 id="topic-d-2--1">Field patterns</h3>
+<ul>
+<li>Field lines point the way a <em>positive</em> test charge would move; closer lines mean a stronger field.</li>
+<li>Between parallel plates the field is uniform (parallel, equally spaced lines), with edge effects at the ends.</li>
+<li>Magnetic field lines are closed loops, N to S outside a magnet. Straight wire: concentric circles. Solenoid: uniform inside, like a bar magnet outside. <strong>Right-hand grip rule:</strong> thumb along the current, fingers curl the way the field goes (for a coil, fingers follow the current and the thumb points to N).</li>
+</ul>
+<h3 id="topic-d-2--2">Millikan's oil drop</h3>
+<p>Adjust \(V\) until a charged drop hovers: \(qE = mg\), so \(q = \dfrac{mgd}{V}\). Every measured \(q\) was a multiple of \(e\), so charge is quantised.</p>
+<h3 id="topic-d-2--3">Potential (HL)</h3>
+<p>\[ E_p = \frac{kq_1q_2}{r} \qquad V_e = \frac{kQ}{r} \qquad E = -\frac{\Delta V_e}{\Delta r} \qquad W = q\Delta V_e \]</p>
+<p>Both are scalars, zero at infinity. \(E_p\) is positive for like charges and negative for unlike. The field points from high to low potential.</p>
+<h3 id="topic-d-2--4">Worked example</h3>
+<p>Plates 2.0 cm apart have 500 V across them. Find the force on an electron between them.</p>
+<p>\[ E = \frac{500}{0.020} = 2.5\times10^4\ \text{V m}^{-1},\qquad F = qE = 1.60\times10^{-19}\times2.5\times10^4 = 4.0\times10^{-15}\ \text{N} \]</p>
+<div class="warn"><span class="label">Mark leaks</span><p>Confusing potential (J C⁻¹, per unit charge) with potential energy (J, total). Forgetting to convert cm to m before using \(E = V/d\).</p></div>
+</div>
+</details>
 </section>
-
 <section class="block" id="paper-1b">
-  <h2>Paper 1B: practical and data skills</h2>
-
-  <details class="topic" id="topic-u" data-title="Uncertainties and graphs" data-keywords="uncertainty absolute fractional percentage propagation random systematic error bars gradient significant figures linearise">
-    <summary><span class="tog"></span><span class="num">1B.1</span><span class="name">Uncertainties and graphs</span><span class="tag">main focus</span></summary>
-    <div class="body">
-      <p><strong>Random error</strong> scatters readings either side of the true value; reduce it by repeating and averaging. <strong>Systematic error</strong> shifts every reading the same way (zero error, wrong calibration); repeating does not help, and it shows up as a non-zero intercept.</p>
-      <div class="tablewrap"><table>
-        <tr><th>If</th><th>Then</th><th>Rule</th></tr>
-        <tr><td>\(y = a \pm b\)</td><td>\(\Delta y = \Delta a + \Delta b\)</td><td>add absolute uncertainties</td></tr>
-        <tr><td>\(y = \dfrac{ab}{c}\)</td><td>\(\dfrac{\Delta y}{y} = \dfrac{\Delta a}{a} + \dfrac{\Delta b}{b} + \dfrac{\Delta c}{c}\)</td><td>add fractional uncertainties</td></tr>
-        <tr><td>\(y = a^n\)</td><td>\(\dfrac{\Delta y}{y} = \left|n\right|\dfrac{\Delta a}{a}\)</td><td>multiply by the power</td></tr>
-      </table></div>
-      <h3>Worked example</h3>
-      <p>\(m = 2.00 \pm 0.02\) kg, \(v = 3.0 \pm 0.1\ \text{m s}^{-1}\). Find \(E_k\) with its uncertainty.</p>
-      <ul>
-        <li>\(E_k = \tfrac12(2.00)(3.0)^2 = 9.0\ \text{J}\).</li>
-        <li>Fractional: \(\dfrac{0.02}{2.00} + 2\times\dfrac{0.1}{3.0} = 0.010 + 0.067 = 0.077\).</li>
-        <li>\(\Delta E_k = 0.077 \times 9.0 = 0.69 \approx 0.7\ \text{J}\), so \(E_k = 9.0 \pm 0.7\ \text{J}\).</li>
-      </ul>
-      <h3>Graphs</h3>
-      <ul>
-        <li>Error bars: plot \(\pm\) the absolute uncertainty. The best-fit line should pass through every bar.</li>
-        <li>Uncertainty in gradient: draw the steepest and shallowest lines through the bars; \(\Delta m = \dfrac{m_{max} - m_{min}}{2}\).</li>
-        <li>Linearise: for a pendulum \(T = 2\pi\sqrt{L/g}\), plot \(T^2\) against \(L\); gradient \(= 4\pi^2/g\).</li>
-        <li>Quote the uncertainty to 1 s.f. and the value to the same decimal place.</li>
-      </ul>
-    </div>
-  </details>
-
-  <details class="topic" id="topic-x" data-title="Stress, pressure, Stokes, Bernoulli" data-keywords="stress strain young modulus pressure pascal hydraulic terminal velocity stokes viscosity bernoulli continuity">
-    <summary><span class="tog"></span><span class="num">1B.2</span><span class="name">Stress, pressure, Stokes and Bernoulli</span><span class="tag">school extras</span></summary>
-    <div class="body">
-      <h3>Stress, strain, Young modulus</h3>
-      <p>\[ \sigma = \frac{F}{A} \qquad \varepsilon = \frac{\Delta l}{l_0} \qquad E = \frac{\sigma}{\varepsilon} \]</p>
-      <div class="vars"><span>\(\sigma\)</span><span>stress</span><span>Pa</span><span>\(\varepsilon\)</span><span>strain (no unit)</span><span>–</span><span>\(E\)</span><span>Young modulus, the gradient of the linear part of a stress–strain graph</span><span>Pa</span></div>
-      <p>For a wire, \(A = \pi d^2/4\). The diameter carries the biggest percentage uncertainty, doubled because it is squared.</p>
-      <h3>Fluid pressure and Pascal</h3>
-      <p>\[ p = p_0 + \rho g d \]</p>
-      <p>Pascal's principle: a pressure change applied to an enclosed fluid is transmitted equally everywhere. In a hydraulic press \(\dfrac{F_1}{A_1} = \dfrac{F_2}{A_2}\), so a small force on a small piston gives a large force on a large piston (but moves a shorter distance).</p>
-      <h3>Terminal velocity and Stokes' law</h3>
-      <p>A ball falling through a fluid speeds up until weight \(=\) drag \(+\) buoyancy, then moves at terminal velocity:</p>
-      <p>\[ mg = 6\pi\eta r v_t + \rho_{fluid} V g \]</p>
-      <div class="vars"><span>\(\eta\)</span><span>viscosity of the fluid</span><span>Pa s</span><span>\(r\)</span><span>radius of the sphere</span><span>m</span><span>\(v_t\)</span><span>terminal velocity</span><span>m s⁻¹</span></div>
-      <h3>Bernoulli</h3>
-      <p>Continuity: \(Av = \text{constant}\), so fluid speeds up where the pipe narrows. Bernoulli: where the fluid moves faster its pressure is lower. Uses: aerofoil lift, the Venturi meter, a spinning ball curving.</p>
-    </div>
-  </details>
+<h2>Paper 1B: practical and data skills</h2>
+<details class="topic" data-keywords="uncertainty absolute fractional percentage propagation random systematic error bars gradient significant figures linearise" data-title="Uncertainties and graphs" id="topic-u">
+<summary><span class="tog"></span><span class="num">1B.1</span><span class="name">Uncertainties and graphs</span><span class="tag">main focus</span></summary>
+<div class="body">
+<p><strong>Random error</strong> scatters readings either side of the true value; reduce it by repeating and averaging. <strong>Systematic error</strong> shifts every reading the same way (zero error, wrong calibration); repeating does not help, and it shows up as a non-zero intercept.</p>
+<div class="tablewrap"><table>
+<tr><th>If</th><th>Then</th><th>Rule</th></tr>
+<tr><td>\(y = a \pm b\)</td><td>\(\Delta y = \Delta a + \Delta b\)</td><td>add absolute uncertainties</td></tr>
+<tr><td>\(y = \dfrac{ab}{c}\)</td><td>\(\dfrac{\Delta y}{y} = \dfrac{\Delta a}{a} + \dfrac{\Delta b}{b} + \dfrac{\Delta c}{c}\)</td><td>add fractional uncertainties</td></tr>
+<tr><td>\(y = a^n\)</td><td>\(\dfrac{\Delta y}{y} = \left|n\right|\dfrac{\Delta a}{a}\)</td><td>multiply by the power</td></tr>
+</table></div>
+<h3 id="topic-u--1">Worked example</h3>
+<p>\(m = 2.00 \pm 0.02\) kg, \(v = 3.0 \pm 0.1\ \text{m s}^{-1}\). Find \(E_k\) with its uncertainty.</p>
+<ul>
+<li>\(E_k = \tfrac12(2.00)(3.0)^2 = 9.0\ \text{J}\).</li>
+<li>Fractional: \(\dfrac{0.02}{2.00} + 2\times\dfrac{0.1}{3.0} = 0.010 + 0.067 = 0.077\).</li>
+<li>\(\Delta E_k = 0.077 \times 9.0 = 0.69 \approx 0.7\ \text{J}\), so \(E_k = 9.0 \pm 0.7\ \text{J}\).</li>
+</ul>
+<h3 id="topic-u--2">Graphs</h3>
+<ul>
+<li>Error bars: plot \(\pm\) the absolute uncertainty. The best-fit line should pass through every bar.</li>
+<li>Uncertainty in gradient: draw the steepest and shallowest lines through the bars; \(\Delta m = \dfrac{m_{max} - m_{min}}{2}\).</li>
+<li>Linearise: for a pendulum \(T = 2\pi\sqrt{L/g}\), plot \(T^2\) against \(L\); gradient \(= 4\pi^2/g\).</li>
+<li>Quote the uncertainty to 1 s.f. and the value to the same decimal place.</li>
+</ul>
+</div>
+</details>
+<details class="topic" data-keywords="stress strain young modulus pressure pascal hydraulic terminal velocity stokes viscosity bernoulli continuity" data-title="Stress, pressure, Stokes, Bernoulli" id="topic-x">
+<summary><span class="tog"></span><span class="num">1B.2</span><span class="name">Stress, pressure, Stokes and Bernoulli</span><span class="tag">school extras</span></summary>
+<div class="body">
+<h3 id="topic-x--1">Stress, strain, Young modulus</h3>
+<p>\[ \sigma = \frac{F}{A} \qquad \varepsilon = \frac{\Delta l}{l_0} \qquad E = \frac{\sigma}{\varepsilon} \]</p>
+<div class="vars"><span>\(\sigma\)</span><span>stress</span><span>Pa</span><span>\(\varepsilon\)</span><span>strain (no unit)</span><span>–</span><span>\(E\)</span><span>Young modulus, the gradient of the linear part of a stress–strain graph</span><span>Pa</span></div>
+<p>For a wire, \(A = \pi d^2/4\). The diameter carries the biggest percentage uncertainty, doubled because it is squared.</p>
+<h3 id="topic-x--2">Fluid pressure and Pascal</h3>
+<p>\[ p = p_0 + \rho g d \]</p>
+<p>Pascal's principle: a pressure change applied to an enclosed fluid is transmitted equally everywhere. In a hydraulic press \(\dfrac{F_1}{A_1} = \dfrac{F_2}{A_2}\), so a small force on a small piston gives a large force on a large piston (but moves a shorter distance).</p>
+<h3 id="topic-x--3">Terminal velocity and Stokes' law</h3>
+<p>A ball falling through a fluid speeds up until weight \(=\) drag \(+\) buoyancy, then moves at terminal velocity:</p>
+<p>\[ mg = 6\pi\eta r v_t + \rho_{fluid} V g \]</p>
+<div class="vars"><span>\(\eta\)</span><span>viscosity of the fluid</span><span>Pa s</span><span>\(r\)</span><span>radius of the sphere</span><span>m</span><span>\(v_t\)</span><span>terminal velocity</span><span>m s⁻¹</span></div>
+<h3 id="topic-x--4">Bernoulli</h3>
+<p>Continuity: \(Av = \text{constant}\), so fluid speeds up where the pipe narrows. Bernoulli: where the fluid moves faster its pressure is lower. Uses: aerofoil lift, the Venturi meter, a spinning ball curving.</p>
+</div>
+</details>
 </section>
-
 <section class="block" id="formulae">
-  <h2>Formula sheet</h2>
-  <div class="tablewrap"><table>
-    <tr><th>Topic</th><th>Equations</th></tr>
-    <tr><td>A.1</td><td>\(v=u+at\), \(s=ut+\frac12at^2\), \(v^2=u^2+2as\), \(s=\frac{(u+v)t}{2}\)</td></tr>
-    <tr><td>A.2</td><td>\(F=ma\), \(p=mv\), \(J=F\Delta t\), \(F_H=-kx\), \(F_d=6\pi\eta rv\), \(F_b=\rho Vg\), \(a=\frac{v^2}{r}=\omega^2r\)</td></tr>
-    <tr><td>A.3</td><td>\(W=Fs\cos\theta\), \(E_k=\frac12mv^2\), \(E_p=mg\Delta h\), \(E_H=\frac12k\Delta x^2\), \(P=Fv\)</td></tr>
-    <tr><td>A.4</td><td>\(\tau=Fr\sin\theta\), \(\tau=I\alpha\), \(L=I\omega\), \(E_k=\frac12I\omega^2\), \(\Delta L=\tau\Delta t\)</td></tr>
-    <tr><td>D.1</td><td>\(F=\frac{GMm}{r^2}\), \(g=\frac{GM}{r^2}\), \(v=\sqrt{\frac{GM}{r}}\), \(V_g=-\frac{GM}{r}\), \(E_p=-\frac{GMm}{r}\), \(v_{esc}=\sqrt{\frac{2GM}{r}}\)</td></tr>
-    <tr><td>D.2</td><td>\(F=\frac{kq_1q_2}{r^2}\), \(E=\frac{F}{q}\), \(E=\frac{V}{d}\), \(V_e=\frac{kQ}{r}\), \(E_p=\frac{kq_1q_2}{r}\), \(W=q\Delta V_e\)</td></tr>
-    <tr><td>1B</td><td>\(\sigma=\frac{F}{A}\), \(\varepsilon=\frac{\Delta l}{l_0}\), \(E=\frac{\sigma}{\varepsilon}\), \(p=p_0+\rho gd\), \(Av=\text{const}\)</td></tr>
-  </table></div>
-  <p class="src">Sources: IB Physics guide (first assessment 2025) and data booklet; RevisionDojo cheatsheets A.1–A.4, D.1, D.2; school HYE scope from your Physics chat.</p>
+<h2>Formula sheet</h2>
+<div class="tablewrap"><table>
+<tr><th>Topic</th><th>Equations</th></tr>
+<tr><td>A.1</td><td>\(v=u+at\), \(s=ut+\frac12at^2\), \(v^2=u^2+2as\), \(s=\frac{(u+v)t}{2}\)</td></tr>
+<tr><td>A.2</td><td>\(F=ma\), \(p=mv\), \(J=F\Delta t\), \(F_H=-kx\), \(F_d=6\pi\eta rv\), \(F_b=\rho Vg\), \(a=\frac{v^2}{r}=\omega^2r\)</td></tr>
+<tr><td>A.3</td><td>\(W=Fs\cos\theta\), \(E_k=\frac12mv^2\), \(E_p=mg\Delta h\), \(E_H=\frac12k\Delta x^2\), \(P=Fv\)</td></tr>
+<tr><td>A.4</td><td>\(\tau=Fr\sin\theta\), \(\tau=I\alpha\), \(L=I\omega\), \(E_k=\frac12I\omega^2\), \(\Delta L=\tau\Delta t\)</td></tr>
+<tr><td>D.1</td><td>\(F=\frac{GMm}{r^2}\), \(g=\frac{GM}{r^2}\), \(v=\sqrt{\frac{GM}{r}}\), \(V_g=-\frac{GM}{r}\), \(E_p=-\frac{GMm}{r}\), \(v_{esc}=\sqrt{\frac{2GM}{r}}\)</td></tr>
+<tr><td>D.2</td><td>\(F=\frac{kq_1q_2}{r^2}\), \(E=\frac{F}{q}\), \(E=\frac{V}{d}\), \(V_e=\frac{kQ}{r}\), \(E_p=\frac{kq_1q_2}{r}\), \(W=q\Delta V_e\)</td></tr>
+<tr><td>1B</td><td>\(\sigma=\frac{F}{A}\), \(\varepsilon=\frac{\Delta l}{l_0}\), \(E=\frac{\sigma}{\varepsilon}\), \(p=p_0+\rho gd\), \(Av=\text{const}\)</td></tr>
+</table></div>
+<p class="src">Sources: IB Physics guide (first assessment 2025) and data booklet; RevisionDojo cheatsheets A.1–A.4, D.1, D.2; school HYE scope from your Physics chat.</p>
 </section>
 
   </div>
@@ -343,20 +329,20 @@
   <div class="blinks" id="fblinks"></div>
   <div class="fsheet"><h2 style="margin-bottom:4px">Typed sheet</h2><p class="soft" style="margin:0 0 6px">The formulas that matter for DP1, typeset. Check them against the booklet.</p><div class="notes" id="fsheet"><section class="block"><h2>Key equations</h2><div class="tablewrap"><table>
 <tr><th>Topic</th><th>Equations</th></tr>
-<tr><td>A.1 Kinematics</td><td>\(v=u+at\), \(s=ut+\frac12at^2\), \(v^2=u^2+2as\), \(s=\frac{(u+v)t}{2}\)</td></tr>
-<tr><td>A.2 Forces and momentum</td><td>\(F=ma\), \(p=mv\), \(J=F\Delta t\), \(F_H=-kx\), \(F_d=6\pi\eta rv\), \(F_b=\rho Vg\), \(a=\frac{v^2}{r}=\omega^2r=\frac{4\pi^2r}{T^2}\)</td></tr>
-<tr><td>A.3 Work, energy, power</td><td>\(W=Fs\cos\theta\), \(E_k=\frac12mv^2=\frac{p^2}{2m}\), \(\Delta E_p=mg\Delta h\), \(E_H=\frac12k\Delta x^2\), \(P=Fv\), \(\eta=\frac{\text{useful}}{\text{input}}\)</td></tr>
-<tr><td>A.4 Rigid body (HL)</td><td>\(\tau=Fr\sin\theta\), \(\tau=I\alpha\), \(I=\sum mr^2\), \(L=I\omega\), \(\Delta L=\tau\Delta t\), \(E_k=\frac12I\omega^2\)</td></tr>
-<tr><td>D.1 Gravitational fields</td><td>\(F=\frac{GMm}{r^2}\), \(g=\frac{GM}{r^2}\), \(v=\sqrt{\frac{GM}{r}}\); HL: \(V_g=-\frac{GM}{r}\), \(E_p=-\frac{GMm}{r}\), \(g=-\frac{\Delta V_g}{\Delta r}\), \(v_{esc}=\sqrt{\frac{2GM}{r}}\)</td></tr>
-<tr><td>D.2 Electric and magnetic fields</td><td>\(F=\frac{kq_1q_2}{r^2}\), \(k=\frac{1}{4\pi\varepsilon_0}\), \(E=\frac Fq\), \(E=\frac Vd\); HL: \(V_e=\frac{kQ}{r}\), \(E_p=\frac{kq_1q_2}{r}\), \(E=-\frac{\Delta V_e}{\Delta r}\), \(W=q\Delta V_e\)</td></tr>
-<tr><td>Practical extras</td><td>\(\sigma=\frac FA\), \(\varepsilon=\frac{\Delta l}{l_0}\), \(E=\frac\sigma\varepsilon\), \(p=p_0+\rho gd\), \(Av=\text{constant}\)</td></tr>
-<tr><td>Uncertainties</td><td>\(\Delta y=\Delta a+\Delta b\) for \(y=a\pm b\); \(\frac{\Delta y}{y}=\frac{\Delta a}{a}+\frac{\Delta b}{b}\) for \(y=\frac{ab}{c}\); \(\frac{\Delta y}{y}=|n|\frac{\Delta a}{a}\) for \(y=a^n\)</td></tr>
+<tr id="fx-phys-1"><td>A.1 Kinematics</td><td>\(v=u+at\), \(s=ut+\frac12at^2\), \(v^2=u^2+2as\), \(s=\frac{(u+v)t}{2}\)</td></tr>
+<tr id="fx-phys-2"><td>A.2 Forces and momentum</td><td>\(F=ma\), \(p=mv\), \(J=F\Delta t\), \(F_H=-kx\), \(F_d=6\pi\eta rv\), \(F_b=\rho Vg\), \(a=\frac{v^2}{r}=\omega^2r=\frac{4\pi^2r}{T^2}\)</td></tr>
+<tr id="fx-phys-3"><td>A.3 Work, energy, power</td><td>\(W=Fs\cos\theta\), \(E_k=\frac12mv^2=\frac{p^2}{2m}\), \(\Delta E_p=mg\Delta h\), \(E_H=\frac12k\Delta x^2\), \(P=Fv\), \(\eta=\frac{\text{useful}}{\text{input}}\)</td></tr>
+<tr id="fx-phys-4"><td>A.4 Rigid body (HL)</td><td>\(\tau=Fr\sin\theta\), \(\tau=I\alpha\), \(I=\sum mr^2\), \(L=I\omega\), \(\Delta L=\tau\Delta t\), \(E_k=\frac12I\omega^2\)</td></tr>
+<tr id="fx-phys-5"><td>D.1 Gravitational fields</td><td>\(F=\frac{GMm}{r^2}\), \(g=\frac{GM}{r^2}\), \(v=\sqrt{\frac{GM}{r}}\); HL: \(V_g=-\frac{GM}{r}\), \(E_p=-\frac{GMm}{r}\), \(g=-\frac{\Delta V_g}{\Delta r}\), \(v_{esc}=\sqrt{\frac{2GM}{r}}\)</td></tr>
+<tr id="fx-phys-6"><td>D.2 Electric and magnetic fields</td><td>\(F=\frac{kq_1q_2}{r^2}\), \(k=\frac{1}{4\pi\varepsilon_0}\), \(E=\frac Fq\), \(E=\frac Vd\); HL: \(V_e=\frac{kQ}{r}\), \(E_p=\frac{kq_1q_2}{r}\), \(E=-\frac{\Delta V_e}{\Delta r}\), \(W=q\Delta V_e\)</td></tr>
+<tr id="fx-phys-7"><td>Practical extras</td><td>\(\sigma=\frac FA\), \(\varepsilon=\frac{\Delta l}{l_0}\), \(E=\frac\sigma\varepsilon\), \(p=p_0+\rho gd\), \(Av=\text{constant}\)</td></tr>
+<tr id="fx-phys-8"><td>Uncertainties</td><td>\(\Delta y=\Delta a+\Delta b\) for \(y=a\pm b\); \(\frac{\Delta y}{y}=\frac{\Delta a}{a}+\frac{\Delta b}{b}\) for \(y=\frac{ab}{c}\); \(\frac{\Delta y}{y}=|n|\frac{\Delta a}{a}\) for \(y=a^n\)</td></tr>
 </table></div></section>
 <section class="block"><h2>Constants you'll use most</h2><div class="tablewrap"><table>
 <tr><th>Constant</th><th>Value</th></tr>
-<tr><td>\(g\)</td><td>\(9.81\ \text{m s}^{-2}\)</td></tr><tr><td>\(G\)</td><td>\(6.67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}\)</td></tr>
-<tr><td>\(e\)</td><td>\(1.60\times10^{-19}\ \text{C}\)</td></tr><tr><td>\(k\)</td><td>\(8.99\times10^{9}\ \text{N m}^2\,\text{C}^{-2}\)</td></tr>
-<tr><td>\(\varepsilon_0\)</td><td>\(8.85\times10^{-12}\ \text{C}^2\,\text{N}^{-1}\,\text{m}^{-2}\)</td></tr><tr><td>\(m_e\)</td><td>\(9.11\times10^{-31}\ \text{kg}\)</td></tr>
+<tr id="fx-phys-10"><td>\(g\)</td><td>\(9.81\ \text{m s}^{-2}\)</td></tr><tr id="fx-phys-11"><td>\(G\)</td><td>\(6.67\times10^{-11}\ \text{N m}^2\,\text{kg}^{-2}\)</td></tr>
+<tr id="fx-phys-12"><td>\(e\)</td><td>\(1.60\times10^{-19}\ \text{C}\)</td></tr><tr id="fx-phys-13"><td>\(k\)</td><td>\(8.99\times10^{9}\ \text{N m}^2\,\text{C}^{-2}\)</td></tr>
+<tr id="fx-phys-14"><td>\(\varepsilon_0\)</td><td>\(8.85\times10^{-12}\ \text{C}^2\,\text{N}^{-1}\,\text{m}^{-2}\)</td></tr><tr id="fx-phys-15"><td>\(m_e\)</td><td>\(9.11\times10^{-31}\ \text{kg}\)</td></tr>
 </table></div><p class="src">Check every value against the official 2025 data booklet before relying on it.</p></section>
 </div></div>
 </section>

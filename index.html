@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='1' y='10' width='24' height='6' rx='3' fill='%230a5cff'/%3E%3Ccircle cx='13' cy='13' r='7' fill='white' stroke='black' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8' fill='%237c3aed'/%3E%3Cpath d='M14 9.5c-2-1.4-4.6-1.8-7-1.2v10.4c2.4-.6 5-.2 7 1.2 2-1.4 4.6-1.8 7-1.2V8.3c-2.4-.6-5-.2-7 1.2Zm0 0v10.4' stroke='white' stroke-width='1.9' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
 <title>help-ib</title>
 <meta name="description" content="Free IB DP1 revision hub: checklists, notes, formula booklets, past papers with markschemes and an exam countdown for nine subjects.">
 <link rel="stylesheet" href="assets/site.css">
@@ -25,37 +25,34 @@
 </section>
 
 <div id="dash" class="hide">
-<header class="band" style="padding-bottom:20px">
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <h1>Half-yearly exams, 4–16 December</h1>
-        <p class="soft" id="dsub"></p>
-        <p style="margin:10px 0 0"><button class="btn sm" id="edit" type="button">Change subjects</button> <a class="btn sm" href="formulas.html">Formula booklets</a></p>
+<header class="band washband">
+  <div class="wrap hello">
+    <div>
+      <h1 id="hi">Half-yearly exams</h1>
+      <p class="lede" id="dsub"></p>
+      <div class="bigsearch">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="hq" placeholder="Search a topic, e.g. profit, projectile, weil" autocomplete="off" aria-label="Search every subject">
+        <kbd>/</kbd>
       </div>
-      <div class="next" id="next"></div>
+      <div class="chips" id="hchips"></div>
+      <div class="results" id="hres"></div>
     </div>
-    <div class="map"><svg id="map" role="img" aria-label="Your exam timetable drawn as a metro line"></svg></div>
-    <div class="legend" id="legend"></div>
+    <aside class="nextcard" id="next"></aside>
   </div>
 </header>
 <main>
-  <section class="band" style="padding-top:12px"><div class="wrap">
-    <h2 style="margin-bottom:14px">Your subjects, in exam order</h2>
+  <section class="band" style="padding-top:10px"><div class="wrap">
+    <div class="sechead"><h2>Your subjects</h2><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" id="edit" type="button">Change subjects</button><a class="btn sm" href="formulas.html">Formula booklets</a></span></div>
     <div class="cards" id="cards"></div>
   </div></section>
-  <section class="band" style="padding-top:0"><div class="wrap twocols">
-    <div class="panel"><h2>Every paper</h2><ul class="plist" id="plist"></ul></div>
-    <div class="panel"><h2>How to use this</h2>
-      <ol class="rules">
-        <li><b>Diagnose before you drill.</b> Mark a topic shaky only after a cold test (a past-paper question or blank-page recall), not because it feels shaky.</li>
-        <li><b>Solid means right on a cold test.</b> Move a circle to green only then.</li>
-        <li><b>Read the red boxes.</b> Each checklist topic lists where marks are usually lost.</li>
-        <li><b>Papers beat textbooks</b> for Maths, Physics and Chemistry. Do one timed section a day.</li>
-        <li><b>One line per session</b> in the error log. Redo it cold the next day.</li>
-        <li><b>Languages are output-tested.</b> Spend over half your time writing, not reading notes.</li>
-      </ol>
-      <p class="soft" style="font-size:14px;margin:12px 0 0">Search everything with <kbd>Ctrl</kbd> <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on a Mac).</p>
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2 style="margin-bottom:14px">How to revise with this</h2>
+    <div class="tips">
+      <div class="tip"><b>Test, then tick</b><p>Mark a topic shaky only after a cold test, and solid only when you get it right cold.</p></div>
+      <div class="tip"><b>Read the red boxes</b><p>Every checklist topic lists where marks are usually lost.</p></div>
+      <div class="tip"><b>Papers over textbooks</b><p>For Maths and the sciences, do one timed past-paper section a day.</p></div>
+      <div class="tip"><b>One line a session</b><p>Log what went wrong and why, then redo it cold the next day.</p></div>
     </div>
   </div></section>
 </main>

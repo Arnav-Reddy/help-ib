@@ -13,7 +13,10 @@ const fmtTime = d => d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2
 const isHL = t => /\bA?HL\b/.test(t || "");
 
 /* the viewer's subjects and levels: { bm: "SL", math: "HL", ... } */
-const me = () => load(K.me, null);
+const me = () => H.personal || load(K.me, null);
+if (H.personal) Object.keys(H.personal).forEach(id => {
+  ["ck", "el"].forEach(t => { try { const n = "hib-" + t + "-" + id, o = localStorage.getItem("hye-a-" + t + "-" + id); if (o && !localStorage.getItem(n)) localStorage.setItem(n, o); } catch (e) {} });
+});
 const levelOf = id => { const m = me(); const s = byId[id]; return (m && m[id]) || s.levels[s.levels.length - 1]; };
 
 /* date overrides */
@@ -53,94 +56,174 @@ function meter(p) {
 }
 const dueErrors = id => load(K.el(id), []).filter(e => !e.fixed && e.redo <= Date.now()).length;
 
-/* ---------- top bar + search palette ---------- */
-const LOGO = `<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="10" width="24" height="6" rx="3" fill="var(--math)"/><circle cx="13" cy="13" r="7" fill="var(--bg)" stroke="var(--ink)" stroke-width="3.5"/></svg>`;
+/* ---------- top bar ---------- */
+const ICON = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>`;
+const LOGO = `<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="var(--brand)"/><path d="M14 9.5c-2-1.4-4.6-1.8-7-1.2v10.4c2.4-.6 5-.2 7 1.2 2-1.4 4.6-1.8 7-1.2V8.3c-2.4-.6-5-.2-7 1.2Zm0 0v10.4" stroke="#fff" stroke-width="1.9" stroke-linejoin="round" fill="none"/></svg>`;
 function topbar(cur, page) {
   const el = $("#topbar"); if (!el) return;
   const mac = /Mac|iPhone|iPad/.test(navigator.platform || "");
-  el.innerHTML = `<a class="brand" href="index.html">${LOGO}<b>help-ib</b></a>
-    <nav class="navlinks" aria-label="Main"><a href="index.html"${page === "home" ? ' aria-current="page"' : ""}>My line</a><a href="formulas.html"${page === "formulas" ? ' aria-current="page"' : ""}>Formulas</a>
+  el.innerHTML = `<a class="brand" href="index.html">${LOGO}<b>${esc(H.brand || "help-ib")}</b></a>
+    <nav class="navlinks" aria-label="Main"><a href="index.html"${page === "home" ? ' aria-current="page"' : ""}>Home</a><a href="formulas.html"${page === "formulas" ? ' aria-current="page"' : ""}>Formulas</a>
     <button class="sbtn" type="button" id="sopen"><span>Search every subject</span><kbd>${mac ? "⌘" : "Ctrl"} K</kbd></button></nav>
-    <nav class="lines" aria-label="Subjects">` + mySubs().map(s => `<a href="${s.id}.html" style="--lc:var(--${s.id})"${s.id === cur ? ' aria-current="page"' : ""}>${esc(s.short)}</a>`).join("") + `</nav>`;
-  $("#sopen").onclick = openPal;
+    ${page === "subject" ? `<nav class="lines" aria-label="Subjects">` + mySubs().map(s => `<a href="${s.id}.html" style="--lc:var(--${s.id})"${s.id === cur ? ' aria-current="page"' : ""}>${esc(s.short)}</a>`).join("") + `</nav>` : ""}`;
+  $("#sopen").onclick = () => openPal();
+  const setTb = () => document.documentElement.style.setProperty("--tb", el.offsetHeight + "px");
+  setTb(); new ResizeObserver(setTb).observe(el);
 }
-let palSel = 0, palRes = [];
+
+/* ---------- search engine ----------
+   Index rows: { s: subject, t: s|t|i|n|f, n: title, p: parent, x: text, u: url }.
+   Matching is word-prefix on stemmed words; a subject name in the query narrows to that subject. */
+const ALIAS = { bm: ["bm", "business", "busman", "management"], econ: ["econ", "economics", "eco", "econs"], math: ["math", "maths", "mathematics", "aa"],
+  phys: ["phys", "physics"], chem: ["chem", "chemistry"], cs: ["cs", "compsci", "computer", "comp"], eng: ["english", "eng", "lang", "lit"], de: ["german", "deutsch"], es: ["spanish", "espanol", "español"] };
+const SYN = [[/\bp\s*(?:&|and|n)\s*l\b|\bpnl\b|income statement/g, "profit loss"], [/balance sheet|\bsofp\b/g, "financial position"], [/\bsuvat\b/g, "uniform acceleration kinematics"],
+  [/\bbreak ?even\b|\bbep\b/g, "break even"], [/\bped\b/g, "price elasticity demand"], [/\byed\b/g, "income elasticity demand"], [/\bpes\b/g, "price elasticity supply"], [/\bimf\b/g, "intermolecular"], [/\bgdc\b/g, "calculator"], [/\bbig o\b/g, "complexity"]];
+const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").replace(/\\[a-z]+/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
+const stem = w => w.length > 4 ? w.replace(/(ies)$/, "y").replace(/(ing|ed|es|s)$/, "") : w;
+const stems = s => " " + norm(s).split(" ").filter(Boolean).map(stem).join(" ") + " ";
+let IDX = null, idxWait = [];
+function needIndex(cb) {
+  if (IDX) return cb();
+  idxWait.push(cb);
+  if (idxWait.length > 1) return;
+  const sc = document.createElement("script"); sc.src = "assets/search.js";
+  sc.onload = () => { IDX = (window.SEARCH || []).map(r => ({ ...r, _n: stems(r.n), _x: stems(r.p + " " + r.x) })); idxWait.forEach(f => f()); idxWait = []; };
+  document.head.appendChild(sc);
+}
+function search(q, only) {
+  let raw = String(q || "").toLowerCase();
+  SYN.forEach(([re, r]) => { raw = raw.replace(re, " " + r + " "); });
+  let words = norm(raw).split(" ").filter(Boolean), subj = only || null;
+  if (!subj && words.length > 1) {
+    for (const [id, al] of Object.entries(ALIAS)) {
+      const i = words.findIndex(w => al.includes(w));
+      if (i >= 0 && byId[id]) { subj = id; words.splice(i, 1); break; }
+    }
+  }
+  const qs = [...new Set(words.map(stem))];
+  const mine = new Set(mySubs().map(s => s.id));
+  if (!qs.length) return { subj, rows: subj ? IDX.filter(r => r.s === subj && r.t === "t").slice(0, 30) : [] };
+  const out = [];
+  for (const r of IDX) {
+    if (subj && r.s !== subj) continue;
+    let sc = 0, ok = true;
+    for (const w of qs) {
+      const inT = r._n.includes(" " + w), inX = r._x.includes(" " + w);
+      if (!inT && !inX) { ok = false; break; }
+      sc += inT ? (r._n.includes(" " + w + " ") ? 12 : 9) : 3;
+      if (!inT) { let n = 0, i = 0; while ((i = r._x.indexOf(" " + w, i + 1)) > 0 && n < 3) n++; sc += n; }
+    }
+    if (!ok) continue;
+    sc += { s: 6, t: 4, n: 3, f: 2, i: 1 }[r.t] + (mine.has(r.s) ? 2 : 0);
+    out.push([sc, r]);
+  }
+  out.sort((a, b) => b[0] - a[0]);
+  return { subj, words, rows: out.slice(0, 40).map(x => x[1]) };
+}
+function snippet(text, words) {
+  const t = String(text || "");
+  if (!words || !words.length) return esc(t.slice(0, 150));
+  const low = t.toLowerCase();
+  let at = -1;
+  for (const w of words) { const i = low.search(new RegExp("\\b" + w.replace(/[^a-z0-9]/g, ""))); if (i >= 0 && (at < 0 || i < at)) at = i; }
+  const start = Math.max(0, at - 60), part = (start ? "…" : "") + t.slice(start, start + 170) + (t.length > start + 170 ? "…" : "");
+  let h = esc(part);
+  words.forEach(w => { const c = w.replace(/[^a-z0-9]/g, ""); if (c.length > 1) h = h.replace(new RegExp("\\b(" + c + "[a-z]*)", "gi"), "<mark>$1</mark>"); });
+  return h;
+}
+const KIND = { s: "Subject", t: "Checklist topic", i: "Checklist", n: "Notes", f: "Formula" };
+function drawResults(box, res, sel) {
+  if (!res) { box.innerHTML = ""; return; }
+  const sub = res.subj ? byId[res.subj] : null;
+  box.innerHTML = `<div class="rhead"><span>${res.rows.length ? res.rows.length + (res.rows.length === 40 ? "+" : "") + " results" : "No matches"}${sub ? " in " + esc(sub.name) : ""}</span><span>Enter opens the top result</span></div>` +
+    (res.rows.length ? `<ul class="rlist">${res.rows.map((r, i) => `<li><a href="${esc(r.u)}" aria-selected="${i === sel}" style="--lc:var(--${r.s})"><span class="rc tag">${esc(byId[r.s].short)}</span><span class="rt">${esc(r.n)}<span class="rk">${KIND[r.t]}${r.p && r.t !== "t" ? " · " + esc(r.p) : ""}</span></span><span class="rs">${snippet(r.t === "i" ? r.n : r.x, res.words)}</span></a></li>`).join("")}</ul>`
+      : `<div class="rempty">Try fewer or shorter words, or a subject name plus a topic, like <b>bm profit</b>.</div>`);
+  box.querySelector("[aria-selected=true]")?.scrollIntoView({ block: "nearest" });
+}
+function wireSearch(input, box, getOnly) {
+  let sel = 0, res = null;
+  const run = () => needIndex(() => { const v = input.value.trim(); if (!v && !(getOnly && getOnly())) { res = null; drawResults(box, null); return; } res = search(v, getOnly && getOnly()); sel = 0; drawResults(box, res, sel); });
+  input.addEventListener("input", run);
+  input.addEventListener("focus", () => needIndex(() => {}));
+  input.addEventListener("keydown", e => {
+    if (!res || !res.rows.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(0, Math.min(res.rows.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1))); drawResults(box, res, sel); }
+    if (e.key === "Enter") { e.preventDefault(); goTo(res.rows[sel].u); }
+  });
+  return run;
+}
+function goTo(u) {
+  const [page, hash] = u.split("#");
+  if (location.pathname.endsWith("/" + page) && hash) { closePal(); location.hash = hash; window.dispatchEvent(new HashChangeEvent("hashchange")); }
+  else location.href = u;
+}
 function openPal() {
   let p = $("#pal");
   if (!p) {
     document.body.insertAdjacentHTML("beforeend", `<div class="pal" id="pal" role="dialog" aria-modal="true" aria-label="Search"><div class="box">
-      <input id="palq" type="search" placeholder="Search topics and notes in every subject" autocomplete="off" aria-label="Search">
-      <ul id="pall" role="listbox"></ul><div class="hint"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>`);
+      <div class="pin">${ICON}<input id="palq" type="search" placeholder="Search topics, notes and formulas" autocomplete="off" aria-label="Search"></div>
+      <div class="results" id="palr"></div><div class="hint"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span><span>Add a subject name to narrow, e.g. <b>bm profit</b></span></div></div></div>`);
     p = $("#pal");
-    p.addEventListener("click", e => { if (e.target === p) closePal(); });
-    $("#palq").addEventListener("input", palSearch);
-    $("#palq").addEventListener("keydown", e => {
-      if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); palSel = Math.max(0, Math.min(palRes.length - 1, palSel + (e.key === "ArrowDown" ? 1 : -1))); palDraw(); }
-      if (e.key === "Enter" && palRes[palSel]) location.href = palRes[palSel].u;
-      if (e.key === "Escape") closePal();
-    });
+    p.addEventListener("click", e => { if (e.target === p) closePal(); if (e.target.closest("#palr a")) closePal(); });
+    wireSearch($("#palq"), $("#palr"));
+    $("#palq").addEventListener("keydown", e => { if (e.key === "Escape") closePal(); });
   }
-  p.classList.add("on"); $("#palq").value = ""; $("#palq").focus(); palSearch();
+  p.classList.add("on"); $("#palq").value = ""; $("#palr").innerHTML = ""; $("#palq").focus(); needIndex(() => {});
 }
 function closePal() { $("#pal")?.classList.remove("on"); }
-function palSearch() {
-  const q = $("#palq").value.trim().toLowerCase(), terms = q.split(/\s+/).filter(Boolean);
-  const pool = window.SEARCH || [];
-  const mine = new Set(mySubs().map(s => s.id));
-  const score = r => (terms.every(t => r.n.toLowerCase().includes(t)) ? 4 : 0) + (mine.has(r.s) ? 2 : 0) + (r.t === "t" ? 1 : 0);
-  palRes = (terms.length ? pool.filter(r => terms.every(t => r.k.includes(t))) : pool.filter(r => r.t === "s"))
-    .sort((a, b) => score(b) - score(a)).slice(0, 40);
-  palSel = 0; palDraw();
-}
-function palDraw() {
-  $("#pall").innerHTML = palRes.length ? palRes.map((r, i) => `<li><a href="${esc(r.u)}" role="option" aria-selected="${i === palSel}" style="--lc:var(--${r.s})"><i></i><span>${esc(r.n)}</span><small>${esc(byId[r.s].short)} · ${r.t === "s" ? "subject" : r.t === "t" ? "checklist" : r.t === "f" ? "formulas" : "notes"}</small></a></li>`).join("")
-    : `<li class="empty" style="padding:16px">No matches. Try a shorter word.</li>`;
-  $("#pall [aria-selected=true]")?.scrollIntoView({ block: "nearest" });
-}
 document.addEventListener("keydown", e => {
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openPal(); }
+  else if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); ($("#hq") || null) ? $("#hq").focus() : openPal(); }
 });
 
 /* ---------- home ---------- */
+const abbr = s => s.short.length <= 3 ? s.short : s.short.slice(0, 2);
 function home() {
   topbar("", "home");
   const m = me();
   if (!m || !Object.keys(m).length) return picker();
   $("#picker").classList.add("hide"); $("#dash").classList.remove("hide");
   const subs = mySubs();
+  const hr = new Date().getHours();
+  $("#hi").textContent = (hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening") + (H.personal ? ", Arnav" : "");
   const nextEl = $("#next");
   function tick() {
-    const now = new Date(), up = allSessions(subs).find(x => x.E > now);
-    if (!up) { nextEl.innerHTML = `<div class="lab">No more papers on your line</div><div class="big">Done</div>`; return; }
-    const live = up.S <= now;
+    const now = new Date(), all = allSessions(subs), i = all.findIndex(x => x.E > now);
+    const left = all.filter(x => x.E > now).length;
+    $("#dsub").textContent = left ? `${left} ${left === 1 ? "paper" : "papers"} to go. Search anything below, or open a subject.` : "All your papers are done.";
+    if (i < 0) { nextEl.innerHTML = `<div class="lab">Exams</div><div class="big">Done</div><div class="what">Nothing left on your timetable.</div>`; return; }
+    const up = all[i], live = up.S <= now;
     nextEl.style.setProperty("--c", `var(--${up.sub.id})`);
-    nextEl.innerHTML = `<div class="lab">${live ? "Happening now" : "Next paper in"}</div><div class="big">${live ? "Live" : untilText(up.S, now)}</div><div class="what"><b>${esc(up.sub.short)} ${esc(levelOf(up.sub.id))}</b> ${esc(up.l)} · ${fmtDay(up.S)} ${fmtTime(up.S)}</div>`;
+    nextEl.innerHTML = `<div class="lab">${live ? "Happening now" : "Next paper in"}</div><div class="big">${live ? "Live" : untilText(up.S, now)}</div>
+      <div class="what"><b>${esc(up.sub.short)} ${esc(levelOf(up.sub.id))}</b> ${esc(up.l)} · ${fmtDay(up.S)} ${fmtTime(up.S)}</div>
+      ${all.slice(i + 1, i + 4).length ? `<ul class="then">${all.slice(i + 1, i + 4).map(x => `<li><span><b>${esc(x.sub.short)}</b> ${esc(x.l)}</span><span>${fmtDay(x.S)}</span></li>`).join("")}</ul>` : ""}`;
   }
   tick(); setInterval(tick, 30000);
-  const n = allSessions(subs).length;
-  $("#dsub").textContent = `${subs.length} subjects, ${n} papers on your line. Tap a station to open its checklist.`;
+  let only = null;
+  const run = wireSearch($("#hq"), $("#hres"), () => only);
+  $("#hchips").innerHTML = `<button type="button" data-s="" aria-pressed="true">All subjects</button>` + subs.map(s => `<button type="button" data-s="${s.id}" aria-pressed="false">${esc(s.short)}</button>`).join("");
+  $("#hchips").onclick = e => {
+    const b = e.target.closest("button"); if (!b) return;
+    only = b.dataset.s || null;
+    $$("#hchips button").forEach(x => { x.setAttribute("aria-pressed", x === b); x.style.background = x === b ? "var(--ink)" : ""; x.style.color = x === b ? "var(--bg)" : ""; });
+    $("#hq").focus(); run();
+  };
   const now = new Date();
-  const order = [...subs].sort((a, b) => (firstStart(a) || 9e15) - (firstStart(b) || 9e15));
+  const order = [...subs].sort((a, b) => ((firstStart(a) && lastEnd(a) > now ? firstStart(a) : 9e15) - (firstStart(b) && lastEnd(b) > now ? firstStart(b) : 9e15)));
   $("#cards").innerHTML = order.map(s => {
-    const lv = levelOf(s.id), p = progress(s.id), f = firstStart(s), le = lastEnd(s);
-    const days = f ? Math.ceil((new Date(f.toDateString()) - new Date(now.toDateString())) / DAY) : null;
-    const dtxt = !f ? "date not set" : le < now ? "done" : days <= 0 ? "today" : days === 1 ? "tomorrow" : "in " + days + " days";
-    const when = f ? sessFor(s).map(x => `<b>${esc(x.l)}</b> ${fmtDay(x.S)} ${fmtTime(x.S)}`).join("<br>") : `<b>No date yet.</b> Set it on the subject page.`;
+    const lv = levelOf(s.id), p = progress(s.id), f = sessFor(s).find(x => x.E > now), le = lastEnd(s);
+    const days = f ? Math.ceil((new Date(f.S.toDateString()) - new Date(now.toDateString())) / DAY) : null;
+    const dtxt = !sessFor(s).length ? "No date" : !f ? "Done" : days <= 0 ? "Today" : days === 1 ? "Tomorrow" : "In " + days + " days";
     const due = dueErrors(s.id);
     return `<article class="card${le && le < now ? " past" : ""}" style="--lc:var(--${s.id})">
-      <h3>${esc(s.name)} <small>${esc(lv)}</small></h3>
-      <div><span class="days">${dtxt}</span>${(s.assumed || s.guess) && !s.edited ? ' <span class="soft" style="font-size:13px">' + (s.guess ? "scope assumed" : "times assumed") + "</span>" : ""}</div>
-      <div class="when">${when}</div>
+      <div class="top"><span class="ico">${esc(abbr(s))}</span><span class="days${f && days <= 1 ? " soon" : ""}">${dtxt}</span></div>
+      <h3>${esc(s.name)}<small>${esc(lv)}</small></h3>
       ${meter(p)}
-      <div class="mstat"><span><span class="dot s"></span> <b>${p.s}</b> solid</span><span><span class="dot h"></span> <b>${p.h}</b> shaky</span><span><span class="dot n"></span> <b>${p.n}</b> not yet</span></div>
-      ${due ? `<div class="soft" style="font-size:14px"><b style="color:var(--bad)">${due}</b> error-log ${due === 1 ? "item" : "items"} due for a cold redo</div>` : ""}
+      <div class="mstat"><span><span class="dot s"></span> <b>${p.s}</b> solid</span><span><span class="dot h"></span> <b>${p.h}</b> shaky</span><span><span class="dot n"></span> <b>${p.n}</b> to test</span></div>
+      ${due ? `<div style="font-size:13px;color:var(--bad);font-weight:600">${due} error-log ${due === 1 ? "redo" : "redos"} due</div>` : ""}
       <div class="acts"><a class="btn sm solid" href="${s.id}.html#checklist">Checklist</a><a class="btn sm" href="${s.id}.html#notes">Notes</a><a class="btn sm" href="${s.id}.html#papers">Papers</a></div></article>`;
   }).join("");
-  $("#plist").innerHTML = allSessions(subs).map(x => `<li style="--lc:var(--${x.sub.id})" class="${x.E < now ? "soft" : ""}"><span class="t">${fmtDay(x.S)}</span><span><span class="tag">${esc(x.sub.short)}</span> ${esc(x.l)} <span class="soft">· ${esc(x.d)}</span></span><span class="t">${fmtTime(x.S)}</span></li>`).join("") +
-    subs.filter(s => !firstStart(s)).map(s => `<li style="--lc:var(--${s.id})"><span class="t">TBC</span><span><span class="tag">${esc(s.short)}</span> no date yet</span><a href="${s.id}.html" class="t">Set</a></li>`).join("");
-  $("#legend").innerHTML = subs.map(s => `<span style="--lc:var(--${s.id})"><i></i>${esc(s.short)} ${esc(levelOf(s.id))}${!firstStart(s) ? " (no date yet)" : ""}</span>`).join("");
-  $("#edit").onclick = () => { $("#dash").classList.add("hide"); picker(true); };
-  drawMap(subs);
+  if (H.personal) $("#edit").remove(); else $("#edit").onclick = () => { $("#dash").classList.add("hide"); picker(true); };
 }
 
 function picker(editing) {
@@ -150,7 +233,7 @@ function picker(editing) {
   $("#ptitle").textContent = editing ? "Change your subjects" : "Pick your subjects";
   const groups = [...new Set(H.subjects.map(s => s.group))];
   $("#pick").innerHTML = H.subjects.map(s => `<div class="tile" role="button" tabindex="0" aria-pressed="${!!sel[s.id]}" data-id="${s.id}" style="--lc:var(--${s.id})">
-      <div class="row1"><span class="glyph"><i></i><b></b></span><span class="tick"></span></div>
+      <div class="row1"><span class="glyph">${esc(abbr(s))}</span><span class="tick"></span></div>
       <div><h3>${esc(s.name)}</h3><p>${esc(s.group)}</p></div>
       ${s.levels.length > 1 ? `<div class="lvl2" role="group" aria-label="Level">${s.levels.map(l => `<button type="button" data-l="${l}" aria-pressed="${(sel[s.id] || s.levels[s.levels.length - 1]) === l}">${l}</button>`).join("")}</div>` : `<div class="lvl2"><button type="button" aria-pressed="true" disabled>${s.levels[0]}</button></div>`}
     </div>`).join("");
@@ -171,64 +254,6 @@ function picker(editing) {
   $("#pgo").onclick = () => { save(K.me, sel); location.reload(); };
   $("#pall2").onclick = () => { H.subjects.forEach(s => { if (!sel[s.id]) sel[s.id] = s.levels[s.levels.length - 1]; }); $$(".tile").forEach(t => t.setAttribute("aria-pressed", "true")); count(); };
   count();
-}
-
-function drawMap(subs) {
-  const svg = $("#map");
-  const days = Math.round((new Date(H.end) - new Date(H.start)) / DAY) + 1;
-  const d0 = ist(H.start + "T00:00");
-  const st = [];
-  allSessions(subs).forEach(x => {
-    const di = Math.floor((x.S - d0) / DAY);
-    let g = st.find(t => t.di === di); if (!g) st.push(g = { di, subs: [] });
-    let sg = g.subs.find(q => q.sub === x.sub); if (!sg) g.subs.push(sg = { sub: x.sub, papers: [] });
-    sg.papers.push(x.l.replace("Paper ", "P").replace("Listening", "L").replace("Reading", "R").replace("Writing", "W"));
-  });
-  st.sort((a, b) => a.di - b.di);
-  const draw = () => {
-    const W = svg.clientWidth || 800, now = new Date();
-    const frac = Math.max(0, Math.min(days, (now - d0) / DAY));
-    let h = "";
-    if (W >= 640) {
-      const L = 36, R = W - 36, Y = 120, Hh = 250, step = (R - L) / (days - 1), X = d => L + d * step;
-      svg.setAttribute("height", Hh); svg.style.height = Hh + "px";
-      for (let d = 0; d < days; d++) {
-        const dt = new Date(d0.getTime() + d * DAY), wk = [0, 6].includes(new Date(dt.getTime() + 5.5 * 3600000).getUTCDay());
-        h += `<line x1="${X(d)}" y1="${Y - 6}" x2="${X(d)}" y2="${Y + 6}" stroke="var(--soft)" stroke-width="1.5"/>`;
-        h += `<text x="${X(d)}" y="${Hh - 30}" text-anchor="middle" font-size="13" font-weight="700" fill="${wk ? "var(--soft)" : "var(--ink)"}">${dt.toLocaleDateString("en-GB", { day: "numeric", timeZone: "Asia/Kolkata" })}</text>`;
-        h += `<text x="${X(d)}" y="${Hh - 13}" text-anchor="middle" font-size="12" fill="var(--soft)">${dt.toLocaleDateString("en-GB", { weekday: "narrow", timeZone: "Asia/Kolkata" })}</text>`;
-      }
-      h += `<line x1="${L}" y1="${Y}" x2="${R}" y2="${Y}" stroke="var(--ink)" stroke-width="9" stroke-linecap="round"/>`;
-      h += `<line x1="${L}" y1="${Y}" x2="${X(Math.min(frac, days - 1))}" y2="${Y}" stroke="var(--soft)" stroke-width="9" stroke-linecap="round" opacity=".55"/>`;
-      st.forEach((g, i) => {
-        const x = X(g.di), n = g.subs.length, up = i % 2 === 0, w = 22 + (n - 1) * 22;
-        h += `<rect x="${x - w / 2}" y="${Y - 11}" width="${w}" height="22" rx="11" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`;
-        g.subs.forEach((q, j) => { h += `<a class="st" href="${q.sub.id}.html#checklist"><circle cx="${x - (n - 1) * 11 + j * 22}" cy="${Y}" r="7" fill="var(--${q.sub.id})" stroke="var(--bg)" stroke-width="2"><title>${esc(q.sub.name)}</title></circle></a>`; });
-        const ly = up ? Y - 26 - (n - 1) * 17 : Y + 34;
-        g.subs.forEach((q, j) => { h += `<text x="${x}" y="${ly + j * 17}" text-anchor="middle" font-size="13"><tspan font-weight="800" fill="var(--ink)">${esc(q.sub.short)}</tspan><tspan fill="var(--soft)"> ${esc(q.papers.join("+"))}</tspan></text>`; });
-      });
-      if (frac < days) {
-        const yx = X(Math.min(frac, days - 1)), near = st.findIndex(g => Math.abs(g.di - frac) < 1.6), below = near >= 0 && near % 2 === 0;
-        h += `<g class="you"><circle cx="${yx}" cy="${Y}" r="12" fill="none" stroke="var(--ink)" stroke-width="2.5"/></g>`;
-        if (near < 0 || Math.abs(st[near].di - frac) > 0.45) h += `<text x="${Math.max(L + 34, yx)}" y="${below ? Y + 34 : Y - 26}" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">You are here</text>`;
-      }
-    } else {
-      const T = 28, rowH = 46, Hh = T * 2 + (days - 1) * rowH, X0 = 70, Y = d => T + d * rowH;
-      svg.setAttribute("height", Hh); svg.style.height = Hh + "px";
-      h += `<line x1="${X0}" y1="${T}" x2="${X0}" y2="${Y(days - 1)}" stroke="var(--ink)" stroke-width="9" stroke-linecap="round"/>`;
-      h += `<line x1="${X0}" y1="${T}" x2="${X0}" y2="${Y(Math.min(frac, days - 1))}" stroke="var(--soft)" stroke-width="9" stroke-linecap="round" opacity=".55"/>`;
-      for (let d = 0; d < days; d++) h += `<text x="${X0 - 18}" y="${Y(d) + 5}" text-anchor="end" font-size="13" fill="var(--soft)">${fmtDay(new Date(d0.getTime() + d * DAY)).replace(/ \w+$/, "")}</text>`;
-      st.forEach(g => {
-        const y = Y(g.di), n = g.subs.length;
-        h += `<rect x="${X0 - 11}" y="${y - 11}" width="22" height="${22 + (n - 1) * 22}" rx="11" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`;
-        g.subs.forEach((q, j) => { h += `<a class="st" href="${q.sub.id}.html#checklist"><circle cx="${X0}" cy="${y + j * 22}" r="7" fill="var(--${q.sub.id})" stroke="var(--bg)" stroke-width="2"/><text x="${X0 + 22}" y="${y + j * 22 + 5}" font-size="14"><tspan font-weight="800" fill="var(--ink)">${esc(q.sub.short)}</tspan><tspan fill="var(--soft)"> ${esc(q.papers.join(" + "))}</tspan></text></a>`; });
-      });
-      if (frac < days) h += `<g class="you"><circle cx="${X0}" cy="${Y(Math.min(frac, days - 1))}" r="12" fill="none" stroke="var(--ink)" stroke-width="2.5"/></g>`;
-    }
-    svg.innerHTML = h;
-  };
-  const ro = new ResizeObserver(draw); ro.observe(svg);
-  setInterval(draw, 300000);
 }
 
 /* ---------- formulas hub ---------- */
@@ -268,7 +293,7 @@ function subject() {
   }
   function levelUI() {
     const box = $("#lvlbox");
-    if (S.levels.length < 2) { box.innerHTML = ""; return; }
+    if (S.levels.length < 2 || H.personal) { box.innerHTML = ""; return; }
     box.innerHTML = `<span>Your level</span><div class="lvl2" role="group" aria-label="Level">${S.levels.map(l => `<button type="button" data-l="${l}" aria-pressed="${l === lvl}">${l}</button>`).join("")}</div>` +
       (S.note && S.note[lvl] ? `<p class="lvlnote">${esc(S.note[lvl])}</p>` : "");
     $$("button", box).forEach(b => b.onclick = () => {
@@ -295,17 +320,16 @@ function subject() {
   /* tabs */
   const views = ["checklist", "notes", "formulas", "papers", "errors"].filter(v => $("#v-" + v));
   function route() {
-    const h = location.hash.slice(1);
-    let v = views.includes(h) ? h : null, target = null;
-    if (!v && h) {
-      if (h.startsWith("ck-") && document.getElementById(h)) { v = "checklist"; target = h; }
-      else if (document.getElementById(h) && $("#notes").contains(document.getElementById(h))) { v = "notes"; target = h; }
-    }
+    const h = location.hash.slice(1), el = h && document.getElementById(h);
+    let v = views.includes(h) ? h : null;
+    if (!v && el) v = h.startsWith("ck-") || h.startsWith("it-") ? "checklist" : $("#fsheet")?.contains(el) ? "formulas" : $("#notes").contains(el) ? "notes" : null;
     v = v || "checklist";
     views.forEach(n => { $("#v-" + n).classList.toggle("on", n === v); $("#t-" + n).setAttribute("aria-selected", n === v); });
     if (v === "notes" || v === "formulas") renderMath();
-    if (target && v === "notes") openNote(target);
-    if (target && v === "checklist") { const t = document.getElementById(target); t.classList.add("open"); setTimeout(() => t.scrollIntoView({ block: "start" }), 30); }
+    if (!el || views.includes(h)) return;
+    let p = el; while (p) { if (p.tagName === "DETAILS") p.open = true; if (p.classList?.contains("topic") && p.tagName === "DIV") p.classList.add("open"); p = p.parentElement; }
+    if (h.startsWith("it-") || el.tagName === "TR" || el.tagName === "H3" || el.tagName === "P") { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+    setTimeout(() => el.scrollIntoView({ block: "center" }), 40);
   }
   window.addEventListener("hashchange", route);
 
@@ -323,9 +347,9 @@ function subject() {
         const note = P.notes && P.notes[t.num], tp = tips[t.num];
         return `<div class="topic" id="ck-${esc(t.num.replace(/[^\w]/g, "-"))}" data-k="${esc((t.num + " " + t.name + " " + its.map(i => i[1]).join(" ")).toLowerCase())}">
           <header role="button" tabindex="0" aria-expanded="false"><span class="num">${esc(t.num)}</span><span class="nm">${esc(t.name)}${t.tag ? ` <span class="tag">${esc(t.tag.replace(/[{}]/g, ""))}</span>` : ""}</span><span class="mini">${p.s}/${p.total}${meter(p)}</span></header>
-          <ul>${its.map(([id, tx]) => `<li class="v${state[id] || 0}" data-id="${esc(id)}"><button class="st3" type="button" data-v="${state[id] || 0}" aria-label="Status: ${["not yet", "shaky", "solid"][state[id] || 0]}. Tap to change"></button><span class="tx">${esc(tx)}</span></li>`).join("")}</ul>
+          <ul>${its.map(([id, tx]) => `<li class="v${state[id] || 0}" data-id="${esc(id)}" id="it-${esc(id.replace(/[^\w-]/g, "-"))}"><button class="st3" type="button" data-v="${state[id] || 0}" aria-label="Status: ${["not yet", "shaky", "solid"][state[id] || 0]}. Tap to change"></button><span class="tx">${esc(tx)}</span></li>`).join("")}</ul>
           ${tp ? `<div class="watch"><b>Where marks are lost</b><ul>${tp.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
-          ${note ? `<div class="links"><a class="btn sm" href="#${esc(note)}">Open notes</a></div>` : ""}</div>`;
+          ${note ? `<div class="links"><a class="btn sm" href="#${esc(note)}">Open the notes</a></div>` : ""}</div>`;
       }).join("") + `</section>`;
     }).join("");
     applyFilter();
@@ -392,7 +416,7 @@ function subject() {
     root.addEventListener("click", e => {
       const a = e.target.closest("a[href^='#']"); if (!a) return;
       const id = a.getAttribute("href").slice(1);
-      if (document.getElementById(id) && root.contains(document.getElementById(id))) { e.preventDefault(); history.replaceState(null, "", "#" + id); openNote(id); }
+      if (document.getElementById(id) && root.contains(document.getElementById(id))) { e.preventDefault(); location.hash = id; }
     });
     $("#nq").addEventListener("input", e => {
       const terms = e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean); let n = 0;

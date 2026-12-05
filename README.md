@@ -14,7 +14,7 @@ A free revision hub for IB Diploma Year 1. Pick your subjects and levels, and it
 | Past papers | Current-syllabus papers paired with markschemes, split by level, plus specimen papers, subject reports and community notes. |
 | Error log | One line per mistake, with a reminder to redo it cold 24 hours later. |
 
-Search every subject at once with <kbd>Ctrl</kbd>+<kbd>K</kbd> (<kbd>⌘</kbd>+<kbd>K</kbd> on a Mac).
+Search is on the home page and behind <kbd>Ctrl</kbd>+<kbd>K</kbd> (<kbd>⌘</kbd>+<kbd>K</kbd> on a Mac). It looks through every checklist line, notes subsection and formula, and jumps to the exact spot. Put a subject name in the query to narrow it: `bm profit` goes straight to the profit and loss section. Common shorthand works too (`p&l`, `suvat`, `ped`, `balance sheet`).
 
 ## Your data
 
