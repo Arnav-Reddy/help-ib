@@ -192,10 +192,10 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand);outline:none;b
 .topic .nm .tag{margin-left:6px;vertical-align:1px}
 .topic .mini{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--soft);white-space:nowrap}
 .topic .mini .meter{width:64px;height:6px}
-.topic ul{list-style:none;margin:0;padding:0 16px 10px calc(3.4em + 26px);display:none}
-.topic.open ul{display:block}
-.topic li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:6px 0;border-radius:8px}
-.topic li.flash{animation:flash 1.6s ease-out}
+div.topic>ul{list-style:none;margin:0;padding:0 16px 10px calc(3.4em + 26px);display:none}
+div.topic.open>ul{display:block}
+div.topic>ul>li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:6px 0;border-radius:8px}
+div.topic>ul>li.flash{animation:flash 1.6s ease-out}
 @keyframes flash{from{background:color-mix(in srgb,var(--brand) 22%,transparent)}}
 .st3{width:28px;height:28px;border-radius:50%;border:2px solid color-mix(in srgb,var(--soft) 70%,transparent);background:var(--bg);cursor:pointer;padding:0;position:relative;flex:none;margin-top:-2px}
 .st3[data-v="1"]{border-color:var(--warn);background:conic-gradient(var(--warn) 0 50%,var(--bg) 0)}

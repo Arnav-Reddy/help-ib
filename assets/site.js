@@ -351,6 +351,7 @@ function subject() {
           ${note ? `<div class="links"><a class="btn sm" href="#${esc(note)}">Open the notes</a></div>` : ""}</div>`;
       }).join("") + `</section>`;
     }).join("");
+    mathIn($("#cklist"));
     applyFilter();
   }
   function applyFilter() {
@@ -398,12 +399,13 @@ function subject() {
 
   /* notes + maths */
   let mathDone = false;
+  function mathIn(el) { if (el && window.renderMathInElement) renderMathInElement(el, { delimiters: [{ left: "\\[", right: "\\]", display: true }, { left: "\\(", right: "\\)", display: false }], throwOnError: false }); }
   function renderMath() {
     if (mathDone || !window.renderMathInElement) return;
     mathDone = true;
-    ["#notes", "#fsheet"].forEach(sel => { const el = $(sel); if (el) renderMathInElement(el, { delimiters: [{ left: "\\[", right: "\\]", display: true }, { left: "\\(", right: "\\)", display: false }], throwOnError: false }); });
+    ["#notes", "#fsheet"].forEach(sel => mathIn($(sel)));
   }
-  window.addEventListener("katexready", () => { if ($(".view.on #notes, .view.on #fsheet")) renderMath(); });
+  window.addEventListener("katexready", () => { mathIn($("#cklist")); if ($(".view.on #notes, .view.on #fsheet")) renderMath(); });
   function openNote(id) {
     const el = document.getElementById(id); let p = el;
     while (p) { if (p.tagName === "DETAILS") p.open = true; p = p.parentElement; }
