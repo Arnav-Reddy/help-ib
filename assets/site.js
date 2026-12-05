@@ -185,7 +185,7 @@ function home() {
   $("#picker").classList.add("hide"); $("#dash").classList.remove("hide");
   const subs = mySubs();
   const hr = new Date().getHours();
-  $("#hi").textContent = (hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening") + (H.personal ? ", Arnav" : "");
+  $("#hi").textContent = (hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening") + (H.name ? ", " + H.name : "");
   const nextEl = $("#next");
   function tick() {
     const now = new Date(), all = allSessions(subs), i = all.findIndex(x => x.E > now);
@@ -203,9 +203,10 @@ function home() {
   const run = wireSearch($("#hq"), $("#hres"), () => only);
   $("#hchips").innerHTML = `<button type="button" data-s="" aria-pressed="true">All subjects</button>` + subs.map(s => `<button type="button" data-s="${s.id}" aria-pressed="false">${esc(s.short)}</button>`).join("");
   $("#hchips").onclick = e => {
-    const b = e.target.closest("button"); if (!b) return;
+    let b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.s && b.getAttribute("aria-pressed") === "true") b = $("#hchips button[data-s='']");
     only = b.dataset.s || null;
-    $$("#hchips button").forEach(x => { x.setAttribute("aria-pressed", x === b); x.style.background = x === b ? "var(--ink)" : ""; x.style.color = x === b ? "var(--bg)" : ""; });
+    $$("#hchips button").forEach(x => x.setAttribute("aria-pressed", x === b));
     $("#hq").focus(); run();
   };
   const now = new Date();
