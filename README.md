@@ -1,5 +1,7 @@
 # help-ib
 
+**Open it: [arnav-reddy.github.io/help-ib](https://arnav-reddy.github.io/help-ib/)**. Nothing to download or install; it works on a phone or a laptop.
+
 A free revision hub for IB Diploma Year 1. A welcome page asks for your subjects and levels once and remembers them; then you get a countdown to your next paper, a topic checklist, notes, formula booklets, past papers with markschemes and an error log for each subject.
 
 **Subjects (13):**
@@ -47,12 +49,6 @@ The default dates follow the Grade 11 HYE timetable for December 2026 (BM, Maths
 
 Not affiliated with the International Baccalaureate.
 
-## Run it
+## Hosting
 
-It is a static site with no build step needed to view it. Open `index.html`, or serve the folder:
-
-```sh
-python3 -m http.server
-```
-
-To publish with GitHub Pages: repository **Settings → Pages → Deploy from a branch → `main` / root**.
+Every push to `main` deploys the site to GitHub Pages through `.github/workflows/pages.yml`. It is plain HTML, CSS and JavaScript with no build step, so to preview locally run `python3 -m http.server` in the folder and open the address it prints.
