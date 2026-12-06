@@ -224,14 +224,14 @@
 <ul>
 <li>Write intermediate values to 4+ figures but keep the full value on paper; round only the final answer to 3 s.f.</li>
 <li>Factor first: \(x^{2} + bx + c\), difference of squares, grouping for cubics after the factor theorem.</li>
-<li>Binomial coefficients: \({}^{n}C_{r} = n!/(r!(n-r)!)\) — compute by cancelling before multiplying.</li>
+<li>Binomial coefficients: \({}^{n}C_{r} = \dfrac{n!}{r!(n-r)!}\) — compute by cancelling before multiplying.</li>
 <li>Sketching by key features, not plotting: intercepts, asymptotes, vertex, end behaviour.</li>
 <li>Classic P1 fare from the 2023 HYE: remainder theorem to find unknown coefficients, inverse of a rational function, long structured sequence parts.</li>
 </ul>
 <h3 id="paper-strategy--2">P2 discipline (GDC)</h3>
 <ul>
 <li>Before you start: correct <strong>degree/radian mode</strong> (radians only matter via 3.4 — set degrees for trig in triangles, and convert to radians for arc/sector).</li>
-<li>Finance: TVM Solver — \(N = k\cdot n\), \(I\% = r\), PV = −investment, FV = ?, \(P/Y = C/Y = k\). Or just evaluate \(\mathrm{FV} = \mathrm{PV}(1 + r/100k)^{kn}\) directly.</li>
+<li>Finance: TVM Solver — \(N = k\cdot n\), \(I\% = r\), PV = −investment, FV = ?, \(\dfrac{P}{Y} = \dfrac{C}{Y} = k\). Or just evaluate \(\mathrm{FV} = \mathrm{PV}\left(1 + \dfrac{r}{100k}\right)^{kn}\) directly.</li>
 <li>Equations with no analytic route (e.g. \(e^{x} = \sin x\) style): graph both sides, intersect, then <strong>sketch what you saw</strong> with the intersection marked.</li>
 <li>Tables for sequences: check \(u_{1}\), d or r quickly; verify \(S_{\infty}\) behaviour for \(|r| &lt; 1\).</li>
 </ul>
@@ -263,8 +263,8 @@
 <tr><th>Leak</th><th>What it looks like</th><th>Fix</th></tr>
 <tr><td>Premature rounding</td><td>\(0.89^{9}\) rounded to 0.35 then multiplied.</td><td>Keep full precision; round only at the end (store in Ans).</td></tr>
 <tr><td>Degrees vs radians</td><td>\(l = r\theta\) with θ still in degrees.</td><td>Arc/sector formulas need radians. Convert first: \(180^\circ = \pi\).</td></tr>
-<tr><td>\(S_{\infty}\) without checking |r|</td><td>“\(S_{\infty} = 12/(1 - 1.2)\)”.</td><td>State \(|r| &lt; 1\) before using \(S_{\infty}\); if \(|r| \ge 1\) say the sum does not exist.</td></tr>
-<tr><td>Asymptote slip</td><td>VA of \((x^{2}-1)/(x-1)\) claimed at \(x = 1\).</td><td>Factor and cancel first; VA from the <em>remaining</em> denominator zero.</td></tr>
+<tr><td>\(S_{\infty}\) without checking |r|</td><td>“\(S_{\infty} = \dfrac{12}{1 - 1.2}\)”.</td><td>State \(|r| &lt; 1\) before using \(S_{\infty}\); if \(|r| \ge 1\) say the sum does not exist.</td></tr>
+<tr><td>Asymptote slip</td><td>VA of \(\dfrac{x^{2}-1}{x-1}\) claimed at \(x = 1\).</td><td>Factor and cancel first; VA from the <em>remaining</em> denominator zero.</td></tr>
 <tr><td>One modulus branch</td><td>\(|2x - 1| = 5\) gives only \(x = 3\).</td><td>Always split: \(ax + b = \pm c\). Then check both in the original.</td></tr>
 <tr><td>Ignoring “hence”</td><td>Solving (d.ii) from scratch.</td><td>Use the printed part — that is where the method mark lives.</td></tr>
 <tr><td>Naked GDC answer</td><td>“\(x = 4.32\)” with no working.</td><td>Show the equation solved and sketch the graph used.</td></tr>
@@ -299,7 +299,7 @@
 <li>Add exponents: \(8 + (-3) = 5\), giving \(25.2 \times 10^{5}\).</li>
 <li>Re-normalise: \(25.2 \times 10^{5}\) = <strong>\(2.52 \times 10^{6}\)</strong> ✓</li>
 </ul>
-<p>No units here; in context attach them (m, kg, cm³). Real exam use: “find the volume, giving your answer in the form \(a \times 10^{k}\), \(1 \le a &lt; 10\)” — a sphere of radius 12.7 cm has \(V = (4/3)\pi (12.7)^{3} \approx 8.58 \times 10^{3}\) cm³.</p>
+<p>No units here; in context attach them (m, kg, cm³). Real exam use: “find the volume, giving your answer in the form \(a \times 10^{k}\), \(1 \le a &lt; 10\)” — a sphere of radius 12.7 cm has \(V = \dfrac{4}{3}\pi (12.7)^{3} \approx 8.58 \times 10^{3}\) cm³.</p>
 <div class="exam">
 <span class="label">Trap</span>
 <p>Calculator output such as <strong>5.2E30 is not acceptable</strong> in an answer box — the guide is explicit. Write \(5.2 \times 10^{30}\). Also: 3 s.f. discipline still applies to the a-part, and the a-part must be re-normalised after multiplying — \(25.2 \times 10^{5}\) earns nothing until it becomes \(2.52 \times 10^{6}\).</p>
@@ -316,7 +316,7 @@
 <table>
 <tr><th>Quantity</th><th>Formula</th></tr>
 <tr><td>nth term</td><td>\(u_{n} = u_{1} + (n - 1)d\)</td></tr>
-<tr><td>Sum of n terms</td><td>\(S_{n} = (n/2)(2u_{1} + (n - 1)d)\)  or  \(S_{n} = (n/2)(u_{1} + u_{n})\)</td></tr>
+<tr><td>Sum of n terms</td><td>\(S_{n} = \left(\dfrac{n}{2}\right)(2u_{1} + (n - 1)d)\)  or  \(S_{n} = \left(\dfrac{n}{2}\right)(u_{1} + u_{n})\)</td></tr>
 <tr><td>From a sum</td><td>\(u_{n} = S_{n} - S_{n-1}\)</td></tr>
 </table>
 </div>
@@ -324,11 +324,11 @@
 <p>Helen starts on $70,000 and gains $2,400 each year, so \(H_{n} = 2400n + 67{,}600\) (an arithmetic model: \(u_{1} = 70{,}000\), \(d = 2400\)).</p>
 <ul>
 <li>\(H_{10} = 2400(10) + 67{,}600\) = <strong>$91,600</strong>.</li>
-<li>Total earned over 10 years: \(S_{10} = (10/2)(70{,}000 + 91{,}600) = 5 \times 161{,}600\) = <strong>$808,000</strong>.</li>
+<li>Total earned over 10 years: \(S_{10} = \dfrac{10}{2}(70{,}000 + 91{,}600) = 5 \times 161{,}600\) = <strong>$808,000</strong>.</li>
 </ul>
 <p>Check: \(H_{1} = 2400 + 67{,}600 = 70{,}000\) ✓ — verifying the first term is the fastest sanity check.</p>
 <h3 id="topic-1-2--2">Sigma notation</h3>
-<p>\(\sum _{r=1}^{20} (2r + 3)\) means an arithmetic series with \(u_{1} = 5\), \(d = 2\), \(n = 20\): \(S_{20} = (20/2)(2\times 5 + 19\times 2) = 10 \times 48\) = <strong>480</strong>. Identify \(u_{1}\) and d from the expression, never from the GDC alone. Count carefully: a sum from \(r = 1\) to \(r = 20\) has exactly 20 terms — the off-by-one error (taking \(r = 0\) as the first term, or n − 1 terms) is the most common sigma slip on P1.</p>
+<p>\(\sum _{r=1}^{20} (2r + 3)\) means an arithmetic series with \(u_{1} = 5\), \(d = 2\), \(n = 20\): \(S_{20} = \dfrac{20}{2}(2\times 5 + 19\times 2) = 10 \times 48\) = <strong>480</strong>. Identify \(u_{1}\) and d from the expression, never from the GDC alone. Count carefully: a sum from \(r = 1\) to \(r = 20\) has exactly 20 terms — the off-by-one error (taking \(r = 0\) as the first term, or n − 1 terms) is the most common sigma slip on P1.</p>
 <div class="exam">
 <span class="label">Exam application</span>
 <p>The midterm and HYE revision both use the trick <strong>\(u_{n} = S_{n} - S_{n-1}\)</strong>: given \(S_{n} = w + 4n\), then \(u_{5} = S_{5} - S_{4} = (5 + 20) - (4 + 16) = 5\). Also expect “the data is only approximately arithmetic — estimate the common difference”.</p>
@@ -339,19 +339,19 @@
 <details class="topic" data-keywords="geometric sequence series common ratio nth term sum sigma ratio growth decay population salary disease" data-title="1.3 Geometric sequences and series" data-unit="Unit 1" id="topic-1-3">
 <summary><span class="tog"></span><span class="num">1.3</span><span class="name">Geometric sequences and series</span><span class="tag">SL</span></summary>
 <div class="body">
-<p><strong>Geometric sequence:</strong> each term is the previous multiplied by a fixed <strong>common ratio r</strong>: \(u_{2}/u_{1} = u_{3}/u_{2} = r\), \(r \ne 0\).</p>
+<p><strong>Geometric sequence:</strong> each term is the previous multiplied by a fixed <strong>common ratio r</strong>: \(\dfrac{u_{2}}{u_{1}} = \dfrac{u_{3}}{u_{2}} = r\), \(r \ne 0\).</p>
 <div class="tablewrap">
 <table>
 <tr><th>Quantity</th><th>Formula</th></tr>
 <tr><td>nth term</td><td>\(u_{n} = u_{1}r^{n-1}\)</td></tr>
-<tr><td>Sum of n terms</td><td>\(S_{n} = u_{1}(r^{n} - 1)/(r - 1)\), \(r \ne 1\)</td></tr>
+<tr><td>Sum of n terms</td><td>\(S_{n} = \dfrac{u_{1}(r^{n} - 1)}{r - 1}\), \(r \ne 1\)</td></tr>
 </table>
 </div>
 <h3 id="topic-1-3--1">Worked example</h3>
 <p>\(u_{1} = 3\), \(r = 2\):</p>
 <ul>
 <li>\(u_{8} = 3 \times 2^{7} = 3 \times 128\) = <strong>384</strong>.</li>
-<li>\(S_{8} = 3(2^{8} - 1)/(2 - 1) = 3 \times 255\) = <strong>765</strong>.</li>
+<li>\(S_{8} = \dfrac{3(2^{8} - 1)}{2 - 1} = 3 \times 255\) = <strong>765</strong>.</li>
 </ul>
 <p>Decay version: a salary falling 3% per year is geometric with \(r = 0.97\): \(J_{5} = 70{,}000 \times 0.97^{4}\) ≈ <strong>$61,970</strong> (nearest dollar). Growth/decay contexts: population, disease spread, salary increase/decrease, radioactive-style halving.</p>
 <h3 id="topic-1-3--2">Worked example 2 — is it geometric?</h3>
@@ -363,7 +363,7 @@
 </ul>
 <div class="exam">
 <span class="label">Exam application</span>
-<p>P2 style (Laurie, investment): “the year-end balance follows a geometric sequence — find r”. With 5.5% nominal compounded quarterly, \(r = 1 + 0.055/4 = 1.01375\) ≈ <strong>1.014</strong> (4 s.f.). The bridge from 1.3 to 1.4 is exactly this ratio idea.</p>
+<p>P2 style (Laurie, investment): “the year-end balance follows a geometric sequence — find r”. With 5.5% nominal compounded quarterly, \(r = 1 + \dfrac{0.055}{4} = 1.01375\) ≈ <strong>1.014</strong> (4 s.f.). The bridge from 1.3 to 1.4 is exactly this ratio idea.</p>
 </div>
 <div class="warn">
 <span class="label">Traps</span>
@@ -376,22 +376,22 @@
 <summary><span class="tog"></span><span class="num">1.4</span><span class="name">Financial applications</span><span class="tag">SL</span></summary>
 <div class="body">
 <p><strong>Compound interest</strong> is a geometric sequence applied to money:</p>
-<p><strong>\(\mathrm{FV} = \mathrm{PV} (1 + r/100k)^{kn}\)</strong> — FV future value, PV present value, n years, k compoundings per year, r% nominal annual rate.</p>
+<p><strong>\(\mathrm{FV} = \mathrm{PV} \left(1 + \dfrac{r}{100k}\right)^{kn}\)</strong> — FV future value, PV present value, n years, k compoundings per year, r% nominal annual rate.</p>
 <h3 id="topic-1-4--1">Worked example 1 — compound interest</h3>
 <p>$2,000 invested at 6% p.a. compounded quarterly for 3 years \((k = 4, kn = 12)\):</p>
 <ul>
-<li>\(\mathrm{FV} = 2000(1 + 6/400)^{12} = 2000(1.015)^{12}\)</li>
+<li>\(\mathrm{FV} = 2000\left(1 + \dfrac{6}{400}\right)^{12} = 2000(1.015)^{12}\)</li>
 <li>= \(2000 \times 1.19562\)… = <strong>$2,391</strong> (3 s.f.).</li>
 </ul>
 <p>Interpretation: interest earned = \(2{,}391 - 2{,}000 = \$391\) over three years.</p>
 <h3 id="topic-1-4--2">Worked example 2 — depreciation</h3>
 <p>Darren’s car: $35,000 losing 15% in year 1, then 11% per year. Value after 10 years = \(35{,}000 \times 0.85 \times 0.89^{9}\) = <strong>$10,423</strong> (nearest dollar). “Least n for value &lt; 10% of original” → solve \(0.85 \times 0.89^{n-1} &lt; 0.1\) with logs or a GDC table.</p>
 <h3 id="topic-1-4--3">Real value and the GDC</h3>
-<p>With 6% interest and 2% inflation, the real growth factor is 1.06/1.02, i.e. a real rate of ≈ <strong>3.92%</strong> p.a. Exam questions may require the built-in financial (TVM) package: \(N = kn\), \(I\% = r\), \(\mathrm{PV} = -P\) (outflow), FV = ?, \(P/Y = C/Y = k\).</p>
+<p>With 6% interest and 2% inflation, the real growth factor is 1.06/1.02, i.e. a real rate of ≈ <strong>3.92%</strong> p.a. Exam questions may require the built-in financial (TVM) package: \(N = kn\), \(I\% = r\), \(\mathrm{PV} = -P\) (outflow), FV = ?, \(\dfrac{P}{Y} = \dfrac{C}{Y} = k\).</p>
 <h3 id="topic-1-4--4">Worked example 3 — when does it double?</h3>
-<p>Laurie’s account: 5.5% nominal compounded quarterly, so the year-end ratio is \((1 + 0.055/4)^{4} = 1.0561\)…. Doubling needs \((1.01375)^{4n} = 2\):</p>
+<p>Laurie’s account: 5.5% nominal compounded quarterly, so the year-end ratio is \(\left(1 + \dfrac{0.055}{4}\right)^{4} = 1.0561\)…. Doubling needs \((1.01375)^{4n} = 2\):</p>
 <ul>
-<li>\(4n = \ln 2 / \ln 1.01375 = 0.6931/0.013656 = 50.76\)…</li>
+<li>\(4n = \dfrac{\ln 2}{\ln 1.01375} = \dfrac{0.6931}{0.013656} = 50.76\)…</li>
 <li>\(n = 12.69\)… → the balance first exceeds double during the <strong>13th year</strong>.</li>
 </ul>
 <p>Answer the question asked: “find the year in which” wants the year number (e.g. 2033 if invested in 2020), not \(n = 12.7\).</p>
@@ -408,12 +408,12 @@
 <p><strong>Laws of exponents (integer exponents):</strong></p>
 <ul>
 <li>\(a^{m} \times a^{n} = a^{m+n}\)  ·  \(a^{m} \div a^{n} = a^{m-n}\)</li>
-<li>\((a^{m})_{h} = a^{m}_{h}\)  ·  \(a^{-}_{h} = 1/a_{h}\)  ·  \((2x)^{4} = 16x^{4}\)</li>
+<li>\((a^{m})_{h} = a^{m}_{h}\)  ·  \(a^{-}_{h} = \dfrac{1}{a_{h}}\)  ·  \((2x)^{4} = 16x^{4}\)</li>
 </ul>
 <p><strong>Logarithm:</strong> the inverse question of exponentials. <strong>\(a^{x} = b \iff x = \log_a b\)</strong> \((a &gt; 0, b &gt; 0, a \ne 1)\). Base 10: log x. Base e: \(\log_{e} x = \ln x\). Numerical evaluation with technology is expected here — the laws come in 1.7.</p>
 <h3 id="topic-1-5--1">Worked example</h3>
 <ul>
-<li>\(5^{3} \times 5^{-6} = 5^{-3} = 1/125\) ✓ (add exponents: \(3 + (-6) = -3\))</li>
+<li>\(5^{3} \times 5^{-6} = 5^{-3} = \dfrac{1}{125}\) ✓ (add exponents: \(3 + (-6) = -3\))</li>
 <li>\(6^{4} \div 6^{3} = 6\) ✓  ·  \((2^{3})^{-4} = 2^{-12}\) ✓</li>
 <li>\(10^{x} = 1000 \iff x = \log_{10} 1000\) = <strong>3</strong>; and \(\log_{e} 20 \approx 2.996\) → <strong>3.00</strong> (3 s.f.) by GDC.</li>
 </ul>
@@ -435,11 +435,11 @@
 <p><strong>Deductive proof:</strong> start from one side and transform it with known algebra into the other — <strong>left-hand side to right-hand side (LHS → RHS)</strong>. Never start from the claimed result and reduce both sides.</p>
 <p><strong>= vs ≡:</strong> use <strong>=</strong> for equations that hold for particular values; use <strong>≡</strong> for identities true for all values in the domain. The guide expects correct use of “the symbols and notation for equality and identity”.</p>
 <h3 id="topic-1-6--1">Worked example — numerical</h3>
-<p>Show that \(\tfrac14 + 1/12 = \tfrac13\).</p>
+<p>Show that \(\tfrac14 + \dfrac{1}{12} = \tfrac13\).</p>
 <ul>
-<li>LHS: common denominator \(12 \to 3/12 + 1/12 = 4/12 = \tfrac13\) = RHS ✓</li>
+<li>LHS: common denominator \(12 \to \dfrac{3}{12} + \dfrac{1}{12} = \dfrac{4}{12} = \tfrac13\) = RHS ✓</li>
 </ul>
-<p>Its algebraic generalisation: \(1/(m + 1) + 1/(m(m + 1)) = [m + 1]/[m(m + 1)]\) = <strong>1/m</strong> ✓</p>
+<p>Its algebraic generalisation: \(\dfrac{1}{m + 1} + \dfrac{1}{m(m + 1)} = \dfrac{m + 1}{m(m + 1)}\) = <strong>1/m</strong> ✓</p>
 <h3 id="topic-1-6--2">Worked example — identity</h3>
 <p>Show that \((x - 3)^{2} + 5 \equiv x^{2} - 6x + 14\).</p>
 <ul>
@@ -462,19 +462,19 @@
 <table>
 <tr><th>Law</th><th>Statement</th><th>Example</th></tr>
 <tr><td>Product</td><td>\(\log_a xy = \log_a x + \log_a y\)</td><td>\(\log_{2} 8 + \log_{2} 4 = \log_{2} 32 = 5\)</td></tr>
-<tr><td>Quotient</td><td>\(\log_a (x/y) = \log_a x - \log_a y\)</td><td>\(\log_{3} 10 - \log_{3} 4 = \log_{3} (10/4)\)</td></tr>
+<tr><td>Quotient</td><td>\(\log_a \left(\dfrac{x}{y}\right) = \log_a x - \log_a y\)</td><td>\(\log_{3} 10 - \log_{3} 4 = \log_{3} \left(\dfrac{10}{4}\right)\)</td></tr>
 <tr><td>Power</td><td>\(\log_a x^{m} = m \log_a x\)</td><td>\(\log_{4} 3^{5} = 5 \log_{4} 3\)</td></tr>
-<tr><td>Change of base</td><td>\(\log_a x = (\log_b x)/(\log_b a)\)</td><td>\(\log_{4} 7 = \ln 7 / \ln 4 \approx 1.40\)</td></tr>
+<tr><td>Change of base</td><td>\(\log_a x = \dfrac{\log_b x}{\log_b a}\)</td><td>\(\log_{4} 7 = \dfrac{\ln 7}{\ln 4} \approx 1.40\)</td></tr>
 </table>
 </div>
 <p>Basic facts: \(\log_a a = 1\), \(\log_a 1 = 0\), and \(a^{x} = e^{x \ln a}\) links any base to e.</p>
 <h3 id="topic-1-7--1">Worked example — exponential equation</h3>
 <p>Solve \(2^{x-1} = 10\).</p>
 <ul>
-<li>Take \(\log_{2}\) of both sides (or ln): \(x - 1 = \ln 10 / \ln 2 = 3.3219\)…</li>
+<li>Take \(\log_{2}\) of both sides (or ln): \(x - 1 = \dfrac{\ln 10}{\ln 2} = 3.3219\)…</li>
 <li>x = <strong>4.32</strong> (3 s.f.) ✓</li>
 </ul>
-<p>Check by substitution: \(2^{4.3219-1} = 2^{3.3219} \approx 10\) ✓. The same route solves \((1/3)^{x} = 9^{x+1}\) from the guide’s examples: rewrite as \(3^{-x} = 3^{2x+2}\), equate exponents \(-x = 2x + 2\) → <strong>\(x = -2/3\)</strong>. When the bases match, <strong>equate exponents</strong>; when they don’t, <strong>take logs</strong>.</p>
+<p>Check by substitution: \(2^{4.3219-1} = 2^{3.3219} \approx 10\) ✓. The same route solves \(\left(\dfrac{1}{3}\right)^{x} = 9^{x+1}\) from the guide’s examples: rewrite as \(3^{-x} = 3^{2x+2}\), equate exponents \(-x = 2x + 2\) → <strong>\(x = -\dfrac{2}{3}\)</strong>. When the bases match, <strong>equate exponents</strong>; when they don’t, <strong>take logs</strong>.</p>
 <p>Typical mark split: M1 for a correct log step (log both sides, or convert to base e), A1 for the exact or 3 s.f. answer. Writing “\(\log_{2}10 = 3.32\)” with no justification still earns the M mark — the log law use is what is being rewarded.</p>
 <div class="exam">
 <span class="label">Trap</span>
@@ -487,18 +487,18 @@
 <summary><span class="tog"></span><span class="num">1.8</span><span class="name">Infinite geometric series</span><span class="tag">SL</span></summary>
 <div class="body">
 <p>An infinite geometric series converges only when the ratio shrinks: <strong>\(|r| &lt; 1\)</strong>. Then</p>
-<p><strong>\(S_{\infty} = u_{1} / (1 - r)\)</strong></p>
+<p><strong>\(S_{\infty} = \dfrac{u_{1}}{1 - r}\)</strong></p>
 <h3 id="topic-1-8--1">Worked example</h3>
 <p>\(u_{1} = 12\), \(r = \tfrac34\):</p>
 <ul>
 <li>\(|\tfrac34 | &lt; 1\) ✓ convergent.</li>
-<li>\(S_{\infty} = 12 / (1 - \tfrac34 ) = 12 / \tfrac14\) = <strong>48</strong>.</li>
+<li>\(S_{\infty} = \dfrac{12}{1 - \tfrac34 } = \dfrac{12}{\tfrac14}\) = <strong>48</strong>.</li>
 </ul>
 <p>Interpretation: partial sums 12, 21, 27.75, … close in on 48 but never exceed it — \(S_{\infty}\) is the <strong>limit</strong> of \(S_{n}\) as \(n \to \infty\), which is exactly how the GDC table shows it: the \(S_{n}\) column flattens.</p>
 <h3 id="topic-1-8--2">Worked example 2 — a recurring decimal</h3>
-<p>0.7̅ = 0.777… is an infinite geometric series with \(u_{1} = 0.7\) and \(r = 1/10\):</p>
+<p>0.7̅ = 0.777… is an infinite geometric series with \(u_{1} = 0.7\) and \(r = \dfrac{1}{10}\):</p>
 <ul>
-<li>\(S_{\infty} = 0.7/(1 - 0.1) = 0.7/0.9\) = <strong>7/9</strong> ✓</li>
+<li>\(S_{\infty} = \dfrac{0.7}{1 - 0.1} = \dfrac{0.7}{0.9}\) = <strong>7/9</strong> ✓</li>
 </ul>
 <p>Same trick converts any repeating decimal to a fraction — a classic “show that” one-liner.</p>
 <div class="exam">
@@ -516,7 +516,7 @@
 <details class="topic" data-keywords="binomial theorem expansion Pascal triangle nCr term coefficient positive integer index (a+b)^n" data-title="1.9 The binomial theorem" data-unit="Unit 1" id="topic-1-9">
 <summary><span class="tog"></span><span class="num">1.9</span><span class="name">The binomial theorem</span><span class="tag">SL</span></summary>
 <div class="body">
-<p>For a positive integer n: <strong>\((a + b)^{n} = a^{n} + {}^{n}C_{1}a^{n-1}b\) + … + \({}^{n}C_{r}a^{n-}_{r}b_{r}\) + … + \(b^{n}\)</strong>, with \({}^{n}C_{r} = n!/(r!(n - r)!)\).</p>
+<p>For a positive integer n: <strong>\((a + b)^{n} = a^{n} + {}^{n}C_{1}a^{n-1}b\) + … + \({}^{n}C_{r}a^{n-}_{r}b_{r}\) + … + \(b^{n}\)</strong>, with \({}^{n}C_{r} = \dfrac{n!}{r!(n - r)!}\).</p>
 <figure class="diagram">
 <svg aria-label="Pascal's triangle linked to binomial expansions" role="img" viewbox="0 0 760 300">
 <title>Pascal's triangle and the binomial theorem</title>
@@ -563,7 +563,7 @@
 <details class="topic" data-keywords="counting principles permutations combinations nPr nCr fractional negative index extended binomial validity approximation infinite expansion" data-title="1.10 Counting principles; extended binomial theorem" data-unit="Unit 1" id="topic-1-10">
 <summary><span class="tog"></span><span class="num">1.10</span><span class="name">Counting principles; extended binomial theorem</span><span class="tag">AHL</span></summary>
 <div class="body">
-<p><strong>Permutations</strong> (order matters): \({}^{n}P_{r} = n!/(n - r)!\). <strong>Combinations</strong> (order does not): \({}^{n}C_{r} = n!/(r!(n - r)!)\).</p>
+<p><strong>Permutations</strong> (order matters): \({}^{n}P_{r} = \dfrac{n!}{n - r}!\). <strong>Combinations</strong> (order does not): \({}^{n}C_{r} = \dfrac{n!}{r!(n - r)!}\).</p>
 <ul>
 <li>Arrange 6 different books on a shelf: 6! = <strong>720</strong>.</li>
 <li>Choose 4 books from 9: \({}^{9}C_{4}\) = <strong>126</strong>. Choose a committee of 3 from 8: \({}^{8}C_{3}\) = <strong>56</strong>.</li>
@@ -571,22 +571,22 @@
 </ul>
 <p>Not required: permutations with identical objects, circular arrangements — do not revise them.</p>
 <h3 id="topic-1-10--1">Extended binomial — \(n \in \mathbb{Q}\)</h3>
-<p>Factor out the leading term first: \((a + b)^{n} = a^{n}(1 + b/a)^{n}\), then expand \((1 + u)^{9}\) with the <strong>general binomial series</strong>:</p>
-<p>\((1 + u)^{\alpha } = 1 + \alpha u + \alpha (\alpha -1)u^{2}/2! + \alpha (\alpha -1)(\alpha -2)u^{3}/3!\) + …   valid for <strong>\(|u| &lt; 1\)</strong>.</p>
+<p>Factor out the leading term first: \((a + b)^{n} = a^{n}\left(1 + \dfrac{b}{a}\right)^{n}\), then expand \((1 + u)^{9}\) with the <strong>general binomial series</strong>:</p>
+<p>\((1 + u)^{\alpha } = 1 + \alpha u + \alpha \dfrac{(\alpha -1)u^{2}}{2!} + \alpha \dfrac{(\alpha -1)(\alpha -2)u^{3}}{3!}\) + …   valid for <strong>\(|u| &lt; 1\)</strong>.</p>
 <h3 id="topic-1-10--2">Worked example</h3>
 <p>Expand (8 + 3x)^(1/3) to the term in \(x^{2}\).</p>
 <ul>
-<li>\((8 + 3x)^{1/3} = 2(1 + 3x/8)\tfrac13\)</li>
-<li>= \(2[1 + (1/3)(3x/8) + (1/3)(-2/3)/2 \times (3x/8)^{2}]\)</li>
-<li>= \(2[1 + x/8 - x^{2}/64]\) = <strong>\(2 + x/4 - x^{2}/32\) + …</strong></li>
-<li>Valid while \(|3x/8| &lt; 1\), i.e. <strong>\(|x| &lt; 8/3\)</strong>.</li>
+<li>\((8 + 3x)^{1/3} = 2\left(1 + \dfrac{3x}{8}\right)\tfrac13\)</li>
+<li>= \(2[1 + \dfrac{1}{3}\left(\dfrac{3x}{8}\right) + \dfrac{\dfrac{1}{3}\left(-\dfrac{2}{3}\right)}{2} \times \left(\dfrac{3x}{8}\right)^{2}]\)</li>
+<li>= \(2[1 + \dfrac{x}{8} - \dfrac{x^{2}}{64}]\) = <strong>\(2 + \dfrac{x}{4} - \dfrac{x^{2}}{32}\) + …</strong></li>
+<li>Valid while \(|\dfrac{3x}{8}| &lt; 1\), i.e. <strong>\(|x| &lt; \dfrac{8}{3}\)</strong>.</li>
 </ul>
 <p>Check the approximation at \(x = 0.8\): true value \(10.4\tfrac13 \approx 2.185\); series gives \(2 + 0.2 - 0.02 = 2.18\) ✓</p>
 <div class="exam">
 <span class="label">Exam application — validity is examined</span>
 <p>Unit 1 Test 2 Q3: after expanding −1/(1 + 2x) + 3/(1 − x) (see <a href="#topic-1-11">1.11</a>), “give a reason why the expansion is not valid for \(x = \tfrac34\)”: because the \((1 + 2x)^{-1}\) part needs \(|2x| &lt; 1\), and \(2 \times \tfrac34 = 1.5 &gt; 1\).</p>
 </div>
-<p class="src">Source // IB AA guide AHL 1.10 (not-required list, \((a+b)^{n} = a^{n}(1 + b/a)^{n}\)); LMS/Outlook “Binomial AAHL”, “Binomial negative and fractional index” + MS; Outlook unit 1 Test 2 Q3–4.</p>
+<p class="src">Source // IB AA guide AHL 1.10 (not-required list, \((a+b)^{n} = a^{n}\left(1 + \dfrac{b}{a}\right)^{n}\)); LMS/Outlook “Binomial AAHL”, “Binomial negative and fractional index” + MS; Outlook unit 1 Test 2 Q3–4.</p>
 </div>
 </details>
 <details class="topic" data-keywords="partial fractions decompose distinct linear factors equate coefficients substitute strategic values identity remainder" data-title="1.11 Partial fractions" data-unit="Unit 1" id="topic-1-11">
@@ -596,23 +596,23 @@
 <h3 id="topic-1-11--1">Worked example</h3>
 <p>Express (4x + 1)/((x + 1)(x − 2)) in partial fractions.</p>
 <ul>
-<li>Set \((4x + 1)/((x + 1)(x - 2)) \equiv A/(x + 1) + B/(x - 2)\).</li>
+<li>Set \(\dfrac{4x + 1}{(x + 1)(x - 2)} \equiv \dfrac{A}{x + 1} + \dfrac{B}{x - 2}\).</li>
 <li>So \(4x + 1 \equiv A(x - 2) + B(x + 1)\).</li>
 <li>Substitute \(x = -1\): \(-3 = -3A\) → <strong>\(A = 1\)</strong>.</li>
 <li>Substitute \(x = 2\): \(9 = 3B\) → <strong>\(B = 3\)</strong>.</li>
-<li>Hence \((4x + 1)/((x + 1)(x - 2)) \equiv\) <strong>1/(x + 1) + 3/(x − 2)</strong>.</li>
-<li>Verify at \(x = 5\): LHS \(21/18 = 7/6\); RHS \(1/6 + 1 = 7/6\) ✓</li>
+<li>Hence \(\dfrac{4x + 1}{(x + 1)(x - 2)} \equiv\) <strong>1/(x + 1) + 3/(x − 2)</strong>.</li>
+<li>Verify at \(x = 5\): LHS \(\dfrac{21}{18} = \dfrac{7}{6}\); RHS \(\dfrac{1}{6} + 1 = \dfrac{7}{6}\) ✓</li>
 </ul>
 <p>Alternative method: expand and <strong>equate coefficients</strong> of x and of constants → two simultaneous equations. For the example above: \(A + B = 4\) (coefficients of x) and \(-2A + B = 1\) (constants) → subtracting gives \(3A = 3 \to A = 1\), \(B = 3\), matching the substitution method. Use whichever is cleaner; substitution at the zeros of the denominator is nearly always faster on P1.</p>
 <div class="exam">
 <span class="label">Exam application — the link to 1.10</span>
-<p>Partial fractions then binomial expansion, as in Unit 1 Test 2 Q3: \((2 + 7x)/((1 + 2x)(1 - x)) \equiv -1/(1 + 2x) + 3/(1 - x) [A = -1, B = 3]\) → expanding each geometric-type series gives \(2 + 5x - x^{2}\) + …, valid \(|x| &lt; \tfrac12\).</p>
+<p>Partial fractions then binomial expansion, as in Unit 1 Test 2 Q3: \(\dfrac{2 + 7x}{(1 + 2x)(1 - x)} \equiv -\dfrac{1}{1 + 2x} + \dfrac{3}{1 - x} [A = -1, B = 3]\) → expanding each geometric-type series gives \(2 + 5x - x^{2}\) + …, valid \(|x| &lt; \tfrac12\).</p>
 </div>
 <div class="warn">
 <span class="label">Trap</span>
 <p>If the numerator’s degree is ≥ the denominator’s, the syllabus decomposition does not apply (that case is out of scope). State the identity with ≡ and verify by one substitution — cheap insurance.</p>
 </div>
-<p class="src">Source // IB AA guide AHL 1.11 (\((2x+1)/(x^{2}+x-2)\) example); Outlook “Gr 11 AAHL Partial fractions”; Outlook unit 1 Test 2 Q3 + MS.</p>
+<p class="src">Source // IB AA guide AHL 1.11 (\(\dfrac{2x+1}{x^{2}+x-2}\) example); Outlook “Gr 11 AAHL Partial fractions”; Outlook unit 1 Test 2 Q3 + MS.</p>
 </div>
 </details>
 <details class="topic" data-keywords="mathematical induction base case hypothesis inductive step conclusion proof by contradiction counterexample irrational infinite primes divisible" data-title="1.15 Proof by induction, contradiction, counterexample" data-unit="Unit 1" id="topic-1-15">
@@ -623,13 +623,13 @@
 <div class="tablewrap">
 <table>
 <tr><th>Technique</th><th>When</th><th>Exam patterns seen in the shared sets</th></tr>
-<tr><td><strong>Induction</strong></td><td>“for all \(n \in \mathbb{Z}^{+}\)” statements</td><td>Divisibility (\(5^{2n} - 2^{3n}\) by 17), sum identities \((\sum (r+1)\cdot r! = 1 - 1/(n+1)!)\), \({}^{n}C_{r}\) identities, self-composite functions \(f_{n}(x)\)</td></tr>
+<tr><td><strong>Induction</strong></td><td>“for all \(n \in \mathbb{Z}^{+}\)” statements</td><td>Divisibility (\(5^{2n} - 2^{3n}\) by 17), sum identities \(\left(\sum (r+1)\cdot r! = 1 - \dfrac{1}{n+1}!\right)\), \({}^{n}C_{r}\) identities, self-composite functions \(f_{n}(x)\)</td></tr>
 <tr><td><strong>Contradiction</strong></td><td>Negative or irrationality claims</td><td>\(\log_{2} 5\) irrational; \(p^{2} - 8q - 11 \ne 0\); \(a^{2} + b^{2}\) divisible by 4 ⇒ not both odd; \(\sqrt{2}\), \(\sqrt{3}\), \(\sqrt[3]{5}\) irrational; infinitely many primes</td></tr>
 <tr><td><strong>Counterexample</strong></td><td>Disprove a “for all” claim</td><td>\(n^{2} + 41n + 41\) prime claim; “no positive integer solutions to \(x^{2} + y^{2} = 10\)”</td></tr>
 </table>
 </div>
 <h3 id="topic-1-15--1">Worked example — contradiction in brief</h3>
-<p>Prove \(\log_{2} 5\) is irrational. Assume \(\log_{2} 5 = p/q\) with p, \(q \in \mathbb{Z}^{+}\) in lowest terms. Then \(2^{p/q} = 5\), so \(2^{p} = 5^{q}\). The left side is even, the right side odd — a contradiction. Hence \(\log_{2} 5\) is irrational ✓</p>
+<p>Prove \(\log_{2} 5\) is irrational. Assume \(\log_{2} 5 = \dfrac{p}{q}\) with p, \(q \in \mathbb{Z}^{+}\) in lowest terms. Then \(2^{p/q} = 5\), so \(2^{p} = 5^{q}\). The left side is even, the right side odd — a contradiction. Hence \(\log_{2} 5\) is irrational ✓</p>
 <div class="exam">
 <span class="label">Mark-scheme realities</span>
 <p>For contradiction, a real <strong>assumption statement is required</strong> — “assume / suppose / presume … is true”. The midterm MS awards M0 for a bare “let” or “consider”. For counterexamples, stating the example alone is <strong>not sufficient</strong> — explain why it breaks the claim.</p>
@@ -653,17 +653,17 @@
 <tr><td>Point–gradient</td><td>\(y - y_{1} = m(x - x_{1})\)</td><td>line through (\(x_{1}\), \(y_{1}\)) with gradient m</td></tr>
 </table>
 </div>
-<p><strong>Gradient between two points:</strong> \(m = (y_{2} - y_{1})/(x_{2} - x_{1})\). <strong>Parallel:</strong> \(m_{1} = m_{2}\). <strong>Perpendicular:</strong> \(m_{1} \times m_{2} = -1\).</p>
+<p><strong>Gradient between two points:</strong> \(m = \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}}\). <strong>Parallel:</strong> \(m_{1} = m_{2}\). <strong>Perpendicular:</strong> \(m_{1} \times m_{2} = -1\).</p>
 <h3 id="topic-2-1--1">Worked example</h3>
 <p>Line through (3, 1) perpendicular to \(y = 3x - 1\).</p>
 <ul>
-<li>Perpendicular gradient: \(m = -1/3\).</li>
-<li>\(y - 1 = -(1/3)(x - 3) \to y = -x/3\) + <strong>2</strong>.</li>
+<li>Perpendicular gradient: \(m = -\dfrac{1}{3}\).</li>
+<li>\(y - 1 = -\dfrac{1}{3}(x - 3) \to y = -\dfrac{x}{3}\) + <strong>2</strong>.</li>
 <li>Check: at \(x = 3\), \(y = -1 + 2 = 1\) ✓ passes through the point.</li>
 </ul>
-<p>Gradient between (1, 5) and (4, 14): \(m = 9/3\) = <strong>3</strong>.</p>
+<p>Gradient between (1, 5) and (4, 14): \(m = \dfrac{9}{3}\) = <strong>3</strong>.</p>
 <h3 id="topic-2-1--2">Reading the general form</h3>
-<p>From ax + by + \(d = 0\): the x-intercept is where \(y = 0 (x = -d/a)\), the y-intercept where \(x = 0 (y = -d/b)\), and the gradient is −a/b. Converting \(2x + 3y - 6 = 0\): \(y = (-2/3)x + 2\) → gradient −2/3, y-intercept (0, 2). A <strong>perpendicular bisector</strong> combines three skills: midpoint from coordinates, perpendicular gradient from \(m_{1}m_{2} = -1\), then point–gradient form.</p>
+<p>From ax + by + \(d = 0\): the x-intercept is where \(y = 0 \left(x = -\dfrac{d}{a}\right)\), the y-intercept where \(x = 0 \left(y = -\dfrac{d}{b}\right)\), and the gradient is −a/b. Converting \(2x + 3y - 6 = 0\): \(y = \left(-\dfrac{2}{3}\right)x + 2\) → gradient −2/3, y-intercept (0, 2). A <strong>perpendicular bisector</strong> combines three skills: midpoint from coordinates, perpendicular gradient from \(m_{1}m_{2} = -1\), then point–gradient form.</p>
 <div class="exam">
 <span class="label">Exam application</span>
 <p>Geometry worksheets mix lines with area: find the equation of an axis of symmetry through midpoints, or a line through a pyramid’s vertex and base centre. Real contexts: gradients of roads, ramps, access ramps. HYE revision Q1-style quadrilateral problems chain midpoint → line equation → perpendicular condition → area. State the final equation in whatever form the question names — “give your answer in the form ax + by + \(d = 0\)” is a formatting mark, not a suggestion.</p>
@@ -737,7 +737,7 @@
 <ul>
 <li><strong>Max/min:</strong> the GDC’s maximum/minimum commands give coordinates directly — report both x and y values to 3 s.f.</li>
 <li><strong>Zeros:</strong> the root/zero command; for y-intercepts just evaluate f(0).</li>
-<li><strong>Asymptotes:</strong> trace large |x| or scroll the table — \(f(x) = (3x - 2)/(2x + 1)\) settles toward 1.5, and the table explodes near \(x = -0.5\): that is the vertical asymptote talking.</li>
+<li><strong>Asymptotes:</strong> trace large |x| or scroll the table — \(f(x) = \dfrac{3x - 2}{2x + 1}\) settles toward 1.5, and the table explodes near \(x = -0.5\): that is the vertical asymptote talking.</li>
 <li><strong>Symmetry:</strong> check f(−x) against f(x) numerically — equal values → y-axis symmetry; sign flip → origin symmetry.</li>
 </ul>
 <div class="exam">
@@ -777,10 +777,10 @@
 <figcaption>Every point (a, b) on f mirrors to (b, a) on \(f^{-1}\) across \(y = x\). Domain of \(f^{-1}\) = range of f.</figcaption>
 </figure>
 <h3 id="topic-2-5--1">Worked example 1 — composite</h3>
-<p>\(f(x) = (x + 3)/4\), \(g(x) = 8x + 5\). Show \((g \circ f)(x) = 2x + 11\):</p>
+<p>\(f(x) = \dfrac{x + 3}{4}\), \(g(x) = 8x + 5\). Show \((g \circ f)(x) = 2x + 11\):</p>
 <ul>
-<li>\((g \circ f)(x) = g(f(x)) = 8\cdot (x + 3)/4 + 5 = 2(x + 3) + 5\) = <strong>2x + 11</strong> ✓</li>
-<li>Reverse order gives a different answer: \((f \circ g)(x) = (8x + 8)/4 = 2x + 2\) — order matters.</li>
+<li>\((g \circ f)(x) = g(f(x)) = 8\cdot \dfrac{x + 3}{4} + 5 = 2(x + 3) + 5\) = <strong>2x + 11</strong> ✓</li>
+<li>Reverse order gives a different answer: \((f \circ g)(x) = \dfrac{8x + 8}{4} = 2x + 2\) — order matters.</li>
 </ul>
 <h3 id="topic-2-5--2">Worked example 2 — inverse evaluation</h3>
 <p>\(f(x) = 4^{x}\). Find \(f^{-1}(8)\) as a fraction p/q:</p>
@@ -809,7 +809,7 @@
 <tr><td>Vertex</td><td>\(a(x - h)^{2} + k\)</td><td>vertex (h, k), axis \(x = h\)</td></tr>
 </table>
 </div>
-<p><strong>Axis of symmetry:</strong> \(x = -b/(2a)\); in factored form it is midway between the roots. Candidates must convert freely between the three forms.</p>
+<p><strong>Axis of symmetry:</strong> \(x = -\dfrac{b}{2a}\); in factored form it is midway between the roots. Candidates must convert freely between the three forms.</p>
 <p>Sketch checklist for any parabola: y-intercept; both x-intercepts (if real); vertex with coordinates; axis of symmetry as a dashed vertical; direction of opening (\(a &gt; 0\) up, \(a &lt; 0\) down). Five marks in Section A questions are routinely distributed across exactly those five features.</p>
 <figure class="diagram">
 <svg aria-label="Parabola showing roots, vertex, axis of symmetry and y-intercept" role="img" viewbox="0 0 760 340">
@@ -850,7 +850,7 @@
 <details class="topic" data-keywords="factorisation completing the square quadratic formula discriminant nature of roots two distinct equal no real roots inequality k" data-title="2.7 Quadratic equations, inequalities and the discriminant" data-unit="Unit 2" id="topic-2-7">
 <summary><span class="tog"></span><span class="num">2.7</span><span class="name">Quadratic equations and inequalities</span><span class="tag">SL</span></summary>
 <div class="body">
-<p><strong>Quadratic formula:</strong> \(x = (-b \pm \sqrt{\Delta })/2a\) with <strong>\(\Delta = b^{2} - 4ac\)</strong>. Solutions are roots or zeros. Solve by factorisation, completing the square, or the formula — all three must be fluent on P1.</p>
+<p><strong>Quadratic formula:</strong> \(x = \dfrac{-b \pm \sqrt{\Delta }}{2a}\) with <strong>\(\Delta = b^{2} - 4ac\)</strong>. Solutions are roots or zeros. Solve by factorisation, completing the square, or the formula — all three must be fluent on P1.</p>
 <div class="tablewrap">
 <table>
 <tr><th>Discriminant</th><th>Roots</th><th>Graph</th></tr>
@@ -882,11 +882,11 @@
 <details class="topic" data-keywords="reciprocal 1/x self-inverse rational function asymptote vertical horizontal intercepts sketch hyperbola (ax+b)/(cx+d)" data-title="2.8 The reciprocal function and rational functions" data-unit="Unit 2" id="topic-2-8">
 <summary><span class="tog"></span><span class="num">2.8</span><span class="name">Reciprocal and rational functions</span><span class="tag">SL</span></summary>
 <div class="body">
-<p><strong>Reciprocal function</strong> \(f(x) = 1/x\), \(x \ne 0\): branches in the first and third quadrants, axes as asymptotes, and it is <strong>self-inverse</strong> — \(f(f(x)) = x\).</p>
-<p><strong>Rational function</strong> \(f(x) = (ax + b)/(cx + d)\):</p>
+<p><strong>Reciprocal function</strong> \(f(x) = \dfrac{1}{x}\), \(x \ne 0\): branches in the first and third quadrants, axes as asymptotes, and it is <strong>self-inverse</strong> — \(f(f(x)) = x\).</p>
+<p><strong>Rational function</strong> \(f(x) = \dfrac{ax + b}{cx + d}\):</p>
 <ul>
-<li><strong>Vertical asymptote:</strong> solve \(cx + d = 0 \to x = -d/c\).</li>
-<li><strong>Horizontal asymptote:</strong> equal degrees \(\to y = a/c\).</li>
+<li><strong>Vertical asymptote:</strong> solve \(cx + d = 0 \to x = -\dfrac{d}{c}\).</li>
+<li><strong>Horizontal asymptote:</strong> equal degrees \(\to y = \dfrac{a}{c}\).</li>
 <li><strong>x-intercept:</strong> solve \(ax + b = 0\) (if it is not at the asymptote); <strong>y-intercept:</strong> b/d.</li>
 </ul>
 <figure class="diagram">
@@ -907,19 +907,19 @@
 <circle cx="250" cy="215" fill="var(--ink)" r="4"></circle>
 <text class="svg-dim" x="120" y="232">y-int (0, −1.5)</text>
 </svg>
-<figcaption>\(y = (x + 3)/(x - 2)\): asymptotes \(x = 2\) and \(y = 1\), x-intercept (−3, 0), y-intercept (0, −1.5). Each branch approaches both asymptotes.</figcaption>
+<figcaption>\(y = \dfrac{x + 3}{x - 2}\): asymptotes \(x = 2\) and \(y = 1\), x-intercept (−3, 0), y-intercept (0, −1.5). Each branch approaches both asymptotes.</figcaption>
 </figure>
 <h3 id="topic-2-8--1">Worked example</h3>
-<p>\(f(x) = (3x - 2)/(2x + 1)\):</p>
+<p>\(f(x) = \dfrac{3x - 2}{2x + 1}\):</p>
 <ul>
 <li>Vertical asymptote: \(2x + 1 = 0\) → <strong>\(x = -\tfrac12\)</strong>.</li>
-<li>Horizontal asymptote: <strong>\(y = 3/2\)</strong>.</li>
-<li>f(0) = <strong>−2</strong> (y-intercept); x-intercept: \(3x - 2 = 0\) → <strong>\(x = 2/3\)</strong>.</li>
+<li>Horizontal asymptote: <strong>\(y = \dfrac{3}{2}\)</strong>.</li>
+<li>f(0) = <strong>−2</strong> (y-intercept); x-intercept: \(3x - 2 = 0\) → <strong>\(x = \dfrac{2}{3}\)</strong>.</li>
 </ul>
-<p>Behaviour check near the vertical asymptote: as \(x \to -\tfrac12 ^{+}\), the denominator \(\to 0^{+}\) so \(f \to -\infty\) (numerator \(\approx -3.5\), positive denominator shrinking); as \(x \to -\tfrac12 ^{-}\), \(f \to +\infty\). One sentence of behaviour plus labelled asymptotes turns a sketch into full marks. And the self-inverse claim for 1/x is one line: \(f(f(x)) = 1/(1/x) = x\) ✓.</p>
+<p>Behaviour check near the vertical asymptote: as \(x \to -\tfrac12 ^{+}\), the denominator \(\to 0^{+}\) so \(f \to -\infty\) (numerator \(\approx -3.5\), positive denominator shrinking); as \(x \to -\tfrac12 ^{-}\), \(f \to +\infty\). One sentence of behaviour plus labelled asymptotes turns a sketch into full marks. And the self-inverse claim for 1/x is one line: \(f(f(x)) = \dfrac{1}{\left(\dfrac{1}{x}\right)} = x\) ✓.</p>
 <div class="exam">
 <span class="label">Exam application</span>
-<p>HYE revision Q7 builds on this: \(g(x) = -f(x)\) for \(x \ge 0\) — the range of g is (−3/2, 2], read from the restricted graph. Restricted-domain ranges are a favourite 3-mark part. Q10 (2023 HYE P1) chains it into Section B: \(g(x) = (2x - 3)/(x - 2)\) → express as A + B/(x − 2), sketch, state asymptotes and intercepts, then compose with \(h(x) = \sqrt{x}\) and state the domain and range of h ∘ g.</p>
+<p>HYE revision Q7 builds on this: \(g(x) = -f(x)\) for \(x \ge 0\) — the range of g is (−3/2, 2], read from the restricted graph. Restricted-domain ranges are a favourite 3-mark part. Q10 (2023 HYE P1) chains it into Section B: \(g(x) = \dfrac{2x - 3}{x - 2}\) → express as A + B/(x − 2), sketch, state asymptotes and intercepts, then compose with \(h(x) = \sqrt{x}\) and state the domain and range of h ∘ g.</p>
 </div>
 <p class="src">Source // IB AA guide SL 2.8 (asymptote rules printed in guidance); HYE revision Q7; LMS “Reciprocal functions &amp; asymptotes”.</p>
 </div>
@@ -957,7 +957,7 @@
 <p>Worked micro-example: \(y = 2^{x}\) passes through (0, 1) and (3, 8); \(y = \log_{2} x\) passes through (1, 0) and (8, 3) — the swapped pairs confirm the reflection in \(y = x\). Sketching either family means marking the intercept, one other point, and the asymptote: that is what “relevant features” means here.</p>
 <div class="exam">
 <span class="label">Exam application — the cooling model</span>
-<p>\(T = T_{0}e^{-kt}\) with \(T_{0} = 100\), \(T(10) = 70\) gives \(k = (1/10) \ln(10/7) \approx 0.0357\). Sketch with the T-axis intercept at 100 and asymptote \(T = 0\). The same model reappears in the STEAM coffee-cooling task and P2 modelling questions. When the question offers \(T = T_{0}a^{p}/^{6}\) instead, find a from \(e^{-k} = a^{-1} \to a = e^{10k}\) — the \(a^{x} = e^{x \ln a}\) bridge in action (\(a = 10/7\) exact here).</p>
+<p>\(T = T_{0}e^{-kt}\) with \(T_{0} = 100\), \(T(10) = 70\) gives \(k = \dfrac{1}{10} \ln\dfrac{10}{7} \approx 0.0357\). Sketch with the T-axis intercept at 100 and asymptote \(T = 0\). The same model reappears in the STEAM coffee-cooling task and P2 modelling questions. When the question offers \(T = \dfrac{T_{0}a^{p}}{^{6}}\) instead, find a from \(e^{-k} = a^{-1} \to a = e^{10k}\) — the \(a^{x} = e^{x \ln a}\) bridge in action (\(a = \dfrac{10}{7}\) exact here).</p>
 </div>
 <p class="src">Source // IB AA guide SL 2.9; Outlook exponential/logarithmic modelling worksheets + MS; HYE revision Q4 (cooling).</p>
 </div>
@@ -973,11 +973,11 @@
 <li>\(u = 1 \to e^{x} = 1\) → <strong>\(x = 0\)</strong>; \(u = 4 \to e^{x} = 4\) → <strong>\(x = \ln 4 \approx 1.39\)</strong> ✓</li>
 </ul>
 <p>Never divide by \(e^{x}\) — it discards the \(x = 0\) root.</p>
-<p>“Exact” answers stay exact: ln 4, \(1 + \sqrt{2}\), 3/2 — only decimalise when the question offers 3 s.f. Inverse questions in disguise: “find \(f^{-1}(8)\) for \(f(x) = 4^{x}\)” is just a solve in log clothing; take logs of both sides and finish with the requested form (\(p/q = 3/2\) above came from \(2^{2x} = 2^{3}\)).</p>
+<p>“Exact” answers stay exact: ln 4, \(1 + \sqrt{2}\), 3/2 — only decimalise when the question offers 3 s.f. Inverse questions in disguise: “find \(f^{-1}(8)\) for \(f(x) = 4^{x}\)” is just a solve in log clothing; take logs of both sides and finish with the requested form (\(\dfrac{p}{q} = \dfrac{3}{2}\) above came from \(2^{2x} = 2^{3}\)).</p>
 <h3 id="topic-2-10--2">Worked example — technology only</h3>
-<p>\(4^{x} = 40\) has no nice algebra on P1: \(x = \log_{4} 40 = \ln 40 / \ln 4\) = <strong>2.66</strong> (3 s.f.), or intersect \(y = 4^{x}\) with \(y = 40\) on the GDC and <strong>sketch the graph</strong> as working.</p>
+<p>\(4^{x} = 40\) has no nice algebra on P1: \(x = \log_{4} 40 = \dfrac{\ln 40}{\ln 4}\) = <strong>2.66</strong> (3 s.f.), or intersect \(y = 4^{x}\) with \(y = 40\) on the GDC and <strong>sketch the graph</strong> as working.</p>
 <h3 id="topic-2-10--3">Worked example — real-life application</h3>
-<p>Cooling: \(T = 100e^{-kt}\) with \(k = (1/10)\ln(10/7)\). When does the water reach 50 °C?</p>
+<p>Cooling: \(T = 100e^{-kt}\) with \(k = \dfrac{1}{10}\ln\left(\dfrac{10}{7}\right)\). When does the water reach 50 °C?</p>
 <ul>
 <li>\(50 = 100e^{-kt} \to e^{-kt} = \tfrac12 \to kt = \ln 2\).</li>
 <li>\(t = \ln 2 \div 0.03567\)… = <strong>19.4 minutes</strong> \((\approx 1166 s)\) — answer to the nearest second if asked.</li>
@@ -1054,13 +1054,13 @@
 <h3 id="topic-2-12--3">Sum and product of roots</h3>
 <p>For \(\sum _{r=0}^{n} a_{r}x^{r} = 0\) (degree n):</p>
 <ul>
-<li>sum of roots = \(-a_{n-1}/a_{n}\);   product = \((-1)^{n} a_{0}/a_{n}\).</li>
+<li>sum of roots = \(-\dfrac{a_{n-1}}{a_{n}}\);   product = \((-1)^{n} \dfrac{a_{0}}{a_{n}}\).</li>
 <li>Quadratic \(x^{2} + bx + c\): sum = −b, product = c (dividing \(ax^{2} + bx + c = 0\) by a first).</li>
-<li>Check on the cubic above: sum \(2 + 3 - 2 = 3 = -(-3)/1\) ✓; product \(2 \times 3 \times (-2) = -12 = (-1)^{3}(12)/1\) ✓.</li>
+<li>Check on the cubic above: sum \(2 + 3 - 2 = 3 = -\dfrac{-3}{1}\) ✓; product \(2 \times 3 \times (-2) = -12 = \dfrac{(-1)^{3}(12)}{1}\) ✓.</li>
 </ul>
 <div class="exam">
 <span class="label">Exam application</span>
-<p>Paper 3’s recurrence-relation task uses exactly this: α, β roots of \(x^{2} - 3x - 1 = 0\), so \(\alpha + \beta = 3\) and \(\alpha \beta = -1\) power the whole sequence \(u_{n} = (\alpha ^{n} - \beta ^{n})/(\alpha - \beta )\). Know the identities cold.</p>
+<p>Paper 3’s recurrence-relation task uses exactly this: α, β roots of \(x^{2} - 3x - 1 = 0\), so \(\alpha + \beta = 3\) and \(\alpha \beta = -1\) power the whole sequence \(u_{n} = \dfrac{\alpha ^{n} - \beta ^{n}}{\alpha - \beta }\). Know the identities cold.</p>
 </div>
 <p class="src">Source // IB AA guide AHL 2.12; 2023 HYE P1 Q1; LMS “Remainder and Factor Theorem”, “Sum and product of roots”.</p>
 </div>
@@ -1070,21 +1070,21 @@
 <div class="body">
 <p>Two AHL shapes beyond SL 2.8:</p>
 <ul>
-<li><strong>\((ax + b)/(cx^{2} + dx + e)\)</strong> — numerator degree smaller → <strong>horizontal</strong> asymptote \(y = 0\); vertical asymptotes from each real zero of the denominator.</li>
-<li><strong>\((ax^{2} + bx + c)/(dx + e)\)</strong> — numerator one degree higher → an <strong>oblique (slant) asymptote</strong>, found by division.</li>
+<li><strong>\(\dfrac{ax + b}{cx^{2} + dx + e}\)</strong> — numerator degree smaller → <strong>horizontal</strong> asymptote \(y = 0\); vertical asymptotes from each real zero of the denominator.</li>
+<li><strong>\(\dfrac{ax^{2} + bx + c}{dx + e}\)</strong> — numerator one degree higher → an <strong>oblique (slant) asymptote</strong>, found by division.</li>
 </ul>
 <p>General degree rule: numerator degree &lt; denominator degree \(\to \mathrm{HA}\ y = 0\); equal degrees → HA = ratio of leading coefficients (SL 2.8’s a/c); one more → oblique; two or more more → no linear asymptote (out of scope). The reciprocal function 1/x is the simplest case of the first family.</p>
 <h3 id="topic-2-13--1">Worked example — oblique asymptote (HYE revision Q5)</h3>
-<p>\(f(x) = (2x^{2} - 5x - 12)/(x + 2)\):</p>
+<p>\(f(x) = \dfrac{2x^{2} - 5x - 12}{x + 2}\):</p>
 <ul>
-<li>Divide: \((2x^{2} - 5x - 12) \div (x + 2)\) = <strong>2x − 9 remainder 6</strong> \(\to f(x) = 2x - 9 + 6/(x + 2)\).</li>
+<li>Divide: \((2x^{2} - 5x - 12) \div (x + 2)\) = <strong>2x − 9 remainder 6</strong> \(\to f(x) = 2x - 9 + \dfrac{6}{x + 2}\).</li>
 <li>As \(x \to \pm \infty\) the 6/(x + 2) vanishes → oblique asymptote <strong>\(y = 2x - 9\)</strong>.</li>
 <li>Vertical asymptote <strong>\(x = -2\)</strong> (zero of the denominator).</li>
 <li>Intercepts from the original: \(2x^{2} - 5x - 12 = (2x + 3)(x - 4) \to x\) = <strong>−3/2, 4</strong>; y-intercept (0, −6).</li>
 </ul>
 <div class="exam">
 <span class="label">Exam application</span>
-<p>HYE revision Q2 (AHL): \(y = 2/(x - 3)\) and \(y = m(x + 3)\) have no intersection — the discriminant of \(2/(x-3) = m(x+3)\) must stay negative, \(2m(x - 3)(x + 3) &lt; 0\) style analysis \(\to |m| &lt; 2/9\). Rational graphs plus a line parameter: expect one such question.</p>
+<p>HYE revision Q2 (AHL): \(y = \dfrac{2}{x - 3}\) and \(y = m(x + 3)\) have no intersection — the discriminant of \(\dfrac{2}{x-3} = m(x+3)\) must stay negative, \(2m(x - 3)(x + 3) &lt; 0\) style analysis \(\to |m| &lt; \dfrac{2}{9}\). Rational graphs plus a line parameter: expect one such question.</p>
 </div>
 <div class="warn">
 <span class="label">Trap</span>
@@ -1113,7 +1113,7 @@
 <p>Then \(f^{-1}\) is found by the usual swap: \(u = e^{x}\), solve the quadratic in u, keep \(u \le 3\), and \(x = \ln u\).</p>
 <h3 id="topic-2-14--2">Self-inverse functions</h3>
 <ul>
-<li>\(f(x) = 1/x\): \(f(f(x)) = x\).   \(f(x) = a - x\): \(f(a - x) = x\).   SL 2.8’s 1/x already previewed this.</li>
+<li>\(f(x) = \dfrac{1}{x}\): \(f(f(x)) = x\).   \(f(x) = a - x\): \(f(a - x) = x\).   SL 2.8’s 1/x already previewed this.</li>
 <li>\(f(x) = x^{2}\) restricted to \(x \ge 0\) has inverse \(\sqrt{x}\) — restriction is what makes a non-one-to-one function invertible.</li>
 </ul>
 <div class="exam">
@@ -1154,7 +1154,7 @@
 <tr><th>Graph</th><th>Effect on \(y = f(x)\)</th></tr>
 <tr><td>\(y = |f(x)|\)</td><td>parts below the x-axis reflect up; parts above stay</td></tr>
 <tr><td>\(y = f(|x|)\)</td><td>keep the \(x \ge 0\) half, mirror it to \(x &lt; 0\) — result is even</td></tr>
-<tr><td>\(y = 1/f(x)\)</td><td>zeros of f → vertical asymptotes; \(f = \pm 1\) fixed points; maxima ↔ minima</td></tr>
+<tr><td>\(y = \dfrac{1}{f(x)}\)</td><td>zeros of f → vertical asymptotes; \(f = \pm 1\) fixed points; maxima ↔ minima</td></tr>
 <tr><td>\(y = [f(x)]^{2}\)</td><td>below-axis parts reflect up (squaring); above-axis parts pull toward the axis</td></tr>
 <tr><td>\(y = f(ax + b)\)</td><td>combined horizontal move: factor first, e.g. \(f(2x + 6) = f(2(x + 3))\) is a shift 3 left then a stretch factor ½</td></tr>
 </table>
@@ -1182,7 +1182,7 @@
 <h3 id="topic-2-16--1">Worked example — modulus equation and inequality</h3>
 <ul>
 <li>Solve \(|2x - 1| = 5\): \(2x - 1 = 5\) or −5 → x = <strong>3</strong> or <strong>−2</strong> ✓</li>
-<li>Solve \(|3x - 1| &lt; 5\): \(-5 &lt; 3x - 1 &lt; 5 \to -4 &lt; 3x &lt; 6\) → <strong>\(-4/3 &lt; x &lt; 2\)</strong> ✓</li>
+<li>Solve \(|3x - 1| &lt; 5\): \(-5 &lt; 3x - 1 &lt; 5 \to -4 &lt; 3x &lt; 6\) → <strong>\(-\dfrac{4}{3} &lt; x &lt; 2\)</strong> ✓</li>
 <li>\(|ax + b| &gt; c (c &gt; 0)\) is the opposite: outside the two critical values.</li>
 </ul>
 <div class="exam">
@@ -1210,8 +1210,8 @@
 <tr><th>Solid</th><th>Volume</th><th>Surface area</th></tr>
 <tr><td>Right-pyramid</td><td>\(V = \tfrac13 A h\)</td><td>base + triangular faces</td></tr>
 <tr><td>Right cone</td><td>\(V = \tfrac13 \pi r^{2}h\)</td><td>curved: \(\pi rl\); total: \(\pi rl + \pi r^{2}\)</td></tr>
-<tr><td>Sphere</td><td>\(V = (4/3)\pi r^{3}\)</td><td>\(A = 4\pi r^{2}\)</td></tr>
-<tr><td>Solid hemisphere</td><td>\(V = (2/3)\pi r^{3}\)</td><td>total: \(3\pi r^{2}\) (curved \(2\pi r^{2}\) + base \(\pi r^{2}\))</td></tr>
+<tr><td>Sphere</td><td>\(V = \dfrac{4}{3}\pi r^{3}\)</td><td>\(A = 4\pi r^{2}\)</td></tr>
+<tr><td>Solid hemisphere</td><td>\(V = \dfrac{2}{3}\pi r^{3}\)</td><td>total: \(3\pi r^{2}\) (curved \(2\pi r^{2}\) + base \(\pi r^{2}\))</td></tr>
 <tr><td>Combinations</td><td colspan="2">add/subtract pieces; a cone-on-cylinder or hemisphere-on-cube needs each part separately</td></tr>
 </table>
 </div>
@@ -1241,14 +1241,14 @@
 <ul>
 <li>Centre C = midpoint = (−2, 4, 1).</li>
 <li>AB = \(\sqrt{2^{2} + 4^{2} + 6^{2}} = \sqrt{56} = 2\sqrt{14}\) → radius \(r = \sqrt{14}\).</li>
-<li>Volume = \((4/3)\pi (\sqrt{14})^{3} = (4/3)\pi \cdot 14\sqrt{14}\) ≈ <strong>219 cm³</strong> (3 s.f.).</li>
+<li>Volume = \(\dfrac{4}{3}\pi (\sqrt{14})^{3} = \dfrac{4}{3}\pi \cdot 14\sqrt{14}\) ≈ <strong>219 cm³</strong> (3 s.f.).</li>
 </ul>
 <h3 id="topic-3-1--2">Worked example 2 — line and base angle</h3>
 <p>Right pyramid, square base side 5, apex V(1, 7, 0), base centre X(−3, 4, 2):</p>
 <ul>
 <li>VX = \(\sqrt{4^{2} + 3^{2} + 2^{2}} = \sqrt{29} \approx 5.39\) — the height is the vertical part, 2.</li>
-<li>Half-diagonal of the base = \(5\sqrt{2}/2 \approx 3.54\).</li>
-<li>Angle of edge VC above the base plane: \(\tan \theta = 2/3.54 \to \theta\) ≈ <strong>29.5°</strong> ✓</li>
+<li>Half-diagonal of the base = \(\dfrac{5\sqrt{2}}{2} \approx 3.54\).</li>
+<li>Angle of edge VC above the base plane: \(\tan \theta = \dfrac{2}{3.54} \to \theta\) ≈ <strong>29.5°</strong> ✓</li>
 </ul>
 <div class="exam">
 <span class="label">Trap</span>
@@ -1264,23 +1264,23 @@
 <div class="tablewrap">
 <table>
 <tr><th>Rule</th><th>Formula</th><th>Use when</th></tr>
-<tr><td>Sine rule</td><td>\(a/\sin A = b/\sin B = c/\sin C\)</td><td>one side + its opposite angle known (AAS/SSA non-ambiguous)</td></tr>
-<tr><td>Cosine rule</td><td>\(c^{2} = a^{2} + b^{2} - 2ab\cdot \cos C\);  \(\cos C = (a^{2} + b^{2} - c^{2})/2ab\)</td><td>two sides + included angle, or all three sides</td></tr>
+<tr><td>Sine rule</td><td>\(\dfrac{a}{\sin} A = \dfrac{b}{\sin} B = \dfrac{c}{\sin} C\)</td><td>one side + its opposite angle known (AAS/SSA non-ambiguous)</td></tr>
+<tr><td>Cosine rule</td><td>\(c^{2} = a^{2} + b^{2} - 2ab\cdot \cos C\);  \(\cos C = \dfrac{a^{2} + b^{2} - c^{2}}{2ab}\)</td><td>two sides + included angle, or all three sides</td></tr>
 <tr><td>Area</td><td>\(A = \tfrac12 ab\cdot \sin C\)</td><td>two sides + included angle</td></tr>
 </table>
 </div>
 <p>The <strong>ambiguous case</strong> of the sine rule is explicitly not required at SL 3.2.</p>
-<p>Choosing the tool: know two sides and the angle <em>between</em> them, or all three sides? <strong>Cosine rule.</strong> Know a matching side–angle pair? <strong>Sine rule.</strong> Need an angle from three sides? Use the rearranged cosine rule, \(\cos C = (a^{2} + b^{2} - c^{2})/2ab\). Degrees mode for all triangle work on the GDC — and label the triangle’s vertices A, B, C against sides a, b, c (opposite) before substituting; most wrong answers here are mislabelled sides, not wrong trigonometry.</p>
+<p>Choosing the tool: know two sides and the angle <em>between</em> them, or all three sides? <strong>Cosine rule.</strong> Know a matching side–angle pair? <strong>Sine rule.</strong> Need an angle from three sides? Use the rearranged cosine rule, \(\cos C = \dfrac{a^{2} + b^{2} - c^{2}}{2ab}\). Degrees mode for all triangle work on the GDC — and label the triangle’s vertices A, B, C against sides a, b, c (opposite) before substituting; most wrong answers here are mislabelled sides, not wrong trigonometry.</p>
 <h3 id="topic-3-2--1">Worked example</h3>
 <p>Triangle: \(a = 8\), \(b = 5\), \(C = 60^\circ\).</p>
 <ul>
 <li>Cosine rule: \(c^{2} = 64 + 25 - 2(8)(5)\cos60^\circ = 89 - 40 = 49 \to c\) = <strong>7</strong>.</li>
-<li>Area = \(\tfrac12 (8)(5)\sin60^\circ = 20 \times (\sqrt{3}/2) = 10\sqrt{3}\) ≈ <strong>17.3 cm²</strong>.</li>
+<li>Area = \(\tfrac12 (8)(5)\sin60^\circ = 20 \times \left(\dfrac{\sqrt{3}}{2}\right) = 10\sqrt{3}\) ≈ <strong>17.3 cm²</strong>.</li>
 </ul>
-<p>Sine-rule version: \(A = 40^\circ\), \(B = 60^\circ\), \(a = 12 \to b = 12 \sin60^\circ /\sin40^\circ\) ≈ <strong>16.2</strong> (3 s.f.).</p>
+<p>Sine-rule version: \(A = 40^\circ\), \(B = 60^\circ\), \(a = 12 \to b = \dfrac{12 \sin60^\circ}{\sin40^\circ}\) ≈ <strong>16.2</strong> (3 s.f.).</p>
 <div class="exam">
 <span class="label">Exam application</span>
-<p>The 2026-style sphere question chains both rules inside 3D: with AP = 5, BP = 4 in triangle BAP, find angle BÂP by the cosine rule (44.4°… via \(\cos = (7^{2} + 5^{2} - 4^{2})/(2\cdot 7\cdot 5)\)) then the area ½·5·4·sin(angle). Sketch well-labelled diagrams — the guide demands it and the marks follow the labels.</p>
+<p>The 2026-style sphere question chains both rules inside 3D: with AP = 5, BP = 4 in triangle BAP, find angle BÂP by the cosine rule (44.4°… via \(\cos = \dfrac{7^{2} + 5^{2} - 4^{2}}{2\cdot 7\cdot 5}\)) then the area ½·5·4·sin(angle). Sketch well-labelled diagrams — the guide demands it and the marks follow the labels.</p>
 </div>
 <p class="src">Source // IB AA guide SL 3.2; LMS “Sine and Cosine Rules”; LMS “Trig (Unit 3-3.1) qns” + MS; formula booklet SL 3.2.</p>
 </div>
@@ -1320,12 +1320,12 @@
 <ul>
 <li>North arrows show the turn: \(120^\circ - 30^\circ = 90^\circ\), so the interior angle at Q is 90°.</li>
 <li>PR = \(\sqrt{40^{2} + 55^{2}} = \sqrt{4625}\) = <strong>68.0 km</strong> (3 s.f.).</li>
-<li>Bearing of R from P: 30° + arctan\((55/40) = 30^\circ + 54.0^\circ\) ≈ <strong>084°</strong>.</li>
+<li>Bearing of R from P: 30° + arctan\(\dfrac{55}{40} = 30^\circ + 54.0^\circ\) ≈ <strong>084°</strong>.</li>
 </ul>
 <h3 id="topic-3-3--2">Elevation example — the cone monument</h3>
 <p>Monument: right cone, height 20 m. Oliver’s eye 1.8 m high, 5 m from the base, elevation to the vertex 58°:</p>
 <ul>
-<li>\(\tan 58^\circ = (20 - 1.8)/(r + 5) \to r + 5 = 18.2/1.6003 = 11.37\).</li>
+<li>\(\tan 58^\circ = \dfrac{20 - 1.8}{r + 5} \to r + 5 = \dfrac{18.2}{1.6003} = 11.37\).</li>
 <li>Radius r ≈ <strong>6.37 m</strong>; volume = \(\tfrac13 \pi r^{2}h \approx 269 m^{3}\).</li>
 </ul>
 <div class="exam">
@@ -1338,7 +1338,7 @@
 <details class="topic" data-keywords="circle radian measure arc length sector area exact multiples of pi segment perimeter degrees conversion l = r theta" data-title="3.4 The circle: radian measure, arc length, sector area" data-unit="Unit 3" id="topic-3-4">
 <summary><span class="tog"></span><span class="num">3.4</span><span class="name">The circle: radians, arcs, sectors</span><span class="tag">SL</span></summary>
 <div class="body">
-<p><strong>Radians:</strong> \(180^\circ = \pi\) rad, so degrees × \(\pi /180\) → radians; radians × \(180/\pi\) → degrees. Expect exact multiples of \(\pi (135^\circ = 3\pi /4)\) or decimals. Useful exact anchors: \(30^\circ = \pi /6\), \(45^\circ = \pi /4\), \(60^\circ = \pi /3\), \(90^\circ = \pi /2\), \(270^\circ = 3\pi /2\). A radian is the angle subtended by an arc equal in length to the radius — which is exactly why \(l = r\theta\) works with no conversion constant.</p>
+<p><strong>Radians:</strong> \(180^\circ = \pi\) rad, so degrees × \(\dfrac{\pi}{180}\) → radians; radians × \(\dfrac{180}{\pi}\) → degrees. Expect exact multiples of \(\pi \left(135^\circ = \dfrac{3\pi}{4}\right)\) or decimals. Useful exact anchors: \(30^\circ = \dfrac{\pi}{6}\), \(45^\circ = \dfrac{\pi}{4}\), \(60^\circ = \dfrac{\pi}{3}\), \(90^\circ = \dfrac{\pi}{2}\), \(270^\circ = \dfrac{3\pi}{2}\). A radian is the angle subtended by an arc equal in length to the radius — which is exactly why \(l = r\theta\) works with no conversion constant.</p>
 <div class="tablewrap">
 <table>
 <tr><th>Quantity</th><th>Formula (θ in radians)</th></tr>
@@ -1371,7 +1371,7 @@
 <li>Sector area = ½(25)(0.8) = <strong>10 cm²</strong>.</li>
 <li>Sector perimeter = \(2r + l = 10 + 4\) = <strong>14 cm</strong>.</li>
 </ul>
-<p>If the angle arrives in degrees (say 72°): convert first — \(72^\circ = 72\pi /180 = 1.257\) rad — then apply the formulas.</p>
+<p>If the angle arrives in degrees (say 72°): convert first — \(72^\circ = \dfrac{72\pi}{180} = 1.257\) rad — then apply the formulas.</p>
 <div class="exam">
 <span class="label">Exam application</span>
 <p>The logo question (arc length and sector sheet): a rectangle with two equal circular <strong>segments</strong> removed gives area 13.4 = rectangle \(- 2 \times \tfrac12 r^{2}(\theta - \sin \theta )\) — solve for θ with the GDC. Segment = sector − triangle is the bridge. Perimeter questions want 2r + l (two radii plus the arc) — forgetting a radius is the standard leak.</p>
@@ -1389,10 +1389,10 @@
 <div class="body">
 <h3 id="tool-proof--1">1 · Deductive LHS → RHS (SL 1.6)</h3>
 <p>Transform the left-hand side into the right-hand side with legal algebra. Use ≡ for identities. Never manipulate the target.</p>
-<p>Model: show \(1/(m + 1) + 1/(m(m + 1)) \equiv 1/m\):</p>
+<p>Model: show \(\dfrac{1}{m + 1} + \dfrac{1}{m(m + 1)} \equiv \dfrac{1}{m}\):</p>
 <ul>
-<li>LHS = \(m/[m(m + 1)] + 1/[m(m + 1)] = (m + 1)/[m(m + 1)] = 1/m\) = RHS ✓</li>
-<li>Check with \(m = 4\): \(1/5 + 1/20 = 0.25 = 1/4\) ✓</li>
+<li>LHS = \(\dfrac{m}{m(m + 1)} + \dfrac{1}{m(m + 1)} = \dfrac{m + 1}{m(m + 1)} = \dfrac{1}{m}\) = RHS ✓</li>
+<li>Check with \(m = 4\): \(\dfrac{1}{5} + \dfrac{1}{20} = 0.25 = \dfrac{1}{4}\) ✓</li>
 </ul>
 <h3 id="tool-proof--2">2 · Mathematical induction (AHL 1.15)</h3>
 <p>Four fixed steps. Model: prove \(5^{2n} - 2^{3n}\) is divisible by 17 for all \(n \in \mathbb{Z}^{+}\).</p>
@@ -1409,7 +1409,7 @@
 <p>Assume the <strong>negation</strong> (say “assume … is true” — the mark schemes demand an assumption word), derive an impossibility, conclude the original claim.</p>
 <p>Model: prove \(\log_{2} 5\) is irrational.</p>
 <ul>
-<li>Assume \(\log_{2} 5 = p/q\) with p, \(q \in \mathbb{Z}^{+}\), fraction in lowest terms.</li>
+<li>Assume \(\log_{2} 5 = \dfrac{p}{q}\) with p, \(q \in \mathbb{Z}^{+}\), fraction in lowest terms.</li>
 <li>Then \(2^{p/q} = 5 \to 2^{p} = 5^{q}\).</li>
 <li>Left side even, right side odd — impossible. Contradiction.</li>
 <li>Hence \(\log_{2} 5\) is irrational ✓</li>
@@ -1439,26 +1439,26 @@
 <table>
 <tr><th>Area</th><th>Formula</th></tr>
 <tr><td>Arithmetic nth term</td><td>\(u_{n} = u_{1} + (n - 1)d\)</td></tr>
-<tr><td>Arithmetic sum</td><td>\(S_{n} = (n/2)(2u_{1} + (n - 1)d) = (n/2)(u_{1} + u_{n})\)</td></tr>
+<tr><td>Arithmetic sum</td><td>\(S_{n} = \left(\dfrac{n}{2}\right)(2u_{1} + (n - 1)d) = \left(\dfrac{n}{2}\right)(u_{1} + u_{n})\)</td></tr>
 <tr><td>Geometric nth term</td><td>\(u_{n} = u_{1}r^{n-1}\)</td></tr>
-<tr><td>Geometric sum</td><td>\(S_{n} = u_{1}(r^{n} - 1)/(r - 1)\)</td></tr>
-<tr><td>Infinite geometric sum</td><td>\(S_{\infty} = u_{1}/(1 - r)\),  \(|r| &lt; 1\)</td></tr>
-<tr><td>Compound interest</td><td>\(\mathrm{FV} = \mathrm{PV}(1 + r/100k)^{kn}\)</td></tr>
+<tr><td>Geometric sum</td><td>\(S_{n} = \dfrac{u_{1}(r^{n} - 1)}{r - 1}\)</td></tr>
+<tr><td>Infinite geometric sum</td><td>\(S_{\infty} = \dfrac{u_{1}}{1 - r}\),  \(|r| &lt; 1\)</td></tr>
+<tr><td>Compound interest</td><td>\(\mathrm{FV} = \mathrm{PV}\left(1 + \dfrac{r}{100k}\right)^{kn}\)</td></tr>
 <tr><td>Log definition</td><td>\(a^{x} = b \iff x = \log_a b\)</td></tr>
-<tr><td>Log laws</td><td>\(\log_a xy = \log_a x + \log_a y\) · \(\log_a (x/y) = \log_a x - \log_a y\) · \(\log_a x^{m} = m \log_a x\) · \(\log_a x = \log_b x / \log_b a\)</td></tr>
+<tr><td>Log laws</td><td>\(\log_a xy = \log_a x + \log_a y\) · \(\log_a \left(\dfrac{x}{y}\right) = \log_a x - \log_a y\) · \(\log_a x^{m} = m \log_a x\) · \(\log_a x = \dfrac{\log_b x}{\log_b a}\)</td></tr>
 <tr><td>Exponential ↔ e</td><td>\(a^{x} = e^{x \ln a}\) · \(\log_a a^{x} = x\)</td></tr>
-<tr><td>Binomial theorem</td><td>\((a + b)^{n} = a^{n} + {}^{n}C_{1}a^{n-1}b\) + … + \(b^{n}\);  \({}^{n}C_{r} = n!/(r!(n - r)!)\)</td></tr>
-<tr><td>Permutations (AHL 1.10)</td><td>\({}^{n}P_{r} = n!/(n - r)!\)</td></tr>
-<tr><td>Straight line</td><td>\(y = mx + c\) · \(y - y_{1} = m(x - x_{1})\) · \(m = (y_{2} - y_{1})/(x_{2} - x_{1})\) · parallel \(m_{1} = m_{2}\) · perpendicular \(m_{1}m_{2} = -1\)</td></tr>
-<tr><td>Quadratic</td><td>\(x = (-b \pm \sqrt{b^{2} - 4ac})/2a\) · \(\Delta = b^{2} - 4ac\) · axis \(x = -b/2a\)</td></tr>
-<tr><td>Sum/product of roots (AHL 2.12)</td><td>\(\sum a_{r}x^{r} = 0\): sum = \(-a_{n-1}/a_{n}\), product = \((-1)^{n}a_{0}/a_{n}\); quadratic: −b/a and c/a</td></tr>
-<tr><td>Rational (ax+b)/(cx+d)</td><td>\(\mathrm{VA}\ x = -d/c\) · \(\mathrm{HA}\ y = a/c\) (SL 2.8); degrees differ → oblique by division (AHL 2.13)</td></tr>
+<tr><td>Binomial theorem</td><td>\((a + b)^{n} = a^{n} + {}^{n}C_{1}a^{n-1}b\) + … + \(b^{n}\);  \({}^{n}C_{r} = \dfrac{n!}{r!(n - r)!}\)</td></tr>
+<tr><td>Permutations (AHL 1.10)</td><td>\({}^{n}P_{r} = \dfrac{n!}{n - r}!\)</td></tr>
+<tr><td>Straight line</td><td>\(y = mx + c\) · \(y - y_{1} = m(x - x_{1})\) · \(m = \dfrac{y_{2} - y_{1}}{x_{2} - x_{1}}\) · parallel \(m_{1} = m_{2}\) · perpendicular \(m_{1}m_{2} = -1\)</td></tr>
+<tr><td>Quadratic</td><td>\(x = \dfrac{-b \pm \sqrt{b^{2} - 4ac}}{2a}\) · \(\Delta = b^{2} - 4ac\) · axis \(x = -\dfrac{b}{2a}\)</td></tr>
+<tr><td>Sum/product of roots (AHL 2.12)</td><td>\(\sum a_{r}x^{r} = 0\): sum = \(-\dfrac{a_{n-1}}{a_{n}}\), product = \(\dfrac{(-1)^{n}a_{0}}{a_{n}}\); quadratic: −b/a and c/a</td></tr>
+<tr><td>Rational (ax+b)/(cx+d)</td><td>\(\mathrm{VA}\ x = -\dfrac{d}{c}\) · \(\mathrm{HA}\ y = \dfrac{a}{c}\) (SL 2.8); degrees differ → oblique by division (AHL 2.13)</td></tr>
 <tr><td>Odd / even (AHL 2.14)</td><td>even \(f(-x) = f(x)\) · odd \(f(-x) = -f(x)\)</td></tr>
-<tr><td>3D distance &amp; midpoint</td><td>\(d = \sqrt{(x_{2}-x_{1})^{2} + (y_{2}-y_{1})^{2} + (z_{2}-z_{1})^{2}}\) · \(M = ((x_{1}+x_{2})/2\), …)</td></tr>
-<tr><td>Volumes</td><td>pyramid ⅓ A h · cone \(\tfrac13 \pi r^{2}h\) · sphere \((4/3)\pi r^{3}\) · hemisphere \((2/3)\pi r^{3}\)</td></tr>
+<tr><td>3D distance &amp; midpoint</td><td>\(d = \sqrt{(x_{2}-x_{1})^{2} + (y_{2}-y_{1})^{2} + (z_{2}-z_{1})^{2}}\) · \(M = \left(\dfrac{x_{1}+x_{2}}{2}, \dfrac{y_{1}+y_{2}}{2}, \dfrac{z_{1}+z_{2}}{2}\right)\)</td></tr>
+<tr><td>Volumes</td><td>pyramid ⅓ A h · cone \(\tfrac13 \pi r^{2}h\) · sphere \(\dfrac{4}{3}\pi r^{3}\) · hemisphere \(\dfrac{2}{3}\pi r^{3}\)</td></tr>
 <tr><td>Surface areas</td><td>sphere \(4\pi r^{2}\) · curved cone \(\pi rl\) · solid hemisphere \(3\pi r^{2}\)</td></tr>
-<tr><td>Sine rule</td><td>\(a/\sin A = b/\sin B = c/\sin C\)</td></tr>
-<tr><td>Cosine rule</td><td>\(c^{2} = a^{2} + b^{2} - 2ab\cdot \cos C\) · \(\cos C = (a^{2} + b^{2} - c^{2})/2ab\)</td></tr>
+<tr><td>Sine rule</td><td>\(\dfrac{a}{\sin} A = \dfrac{b}{\sin} B = \dfrac{c}{\sin} C\)</td></tr>
+<tr><td>Cosine rule</td><td>\(c^{2} = a^{2} + b^{2} - 2ab\cdot \cos C\) · \(\cos C = \dfrac{a^{2} + b^{2} - c^{2}}{2ab}\)</td></tr>
 <tr><td>Triangle area</td><td>\(A = \tfrac12 ab\cdot \sin C\)</td></tr>
 <tr><td>Arc &amp; sector</td><td>\(l = r\theta\) · \(A = \tfrac12 r^{2}\theta\) · segment \(\tfrac12 r^{2}(\theta - \sin\theta )\) · \(180^\circ = \pi\) rad</td></tr>
 </table>
