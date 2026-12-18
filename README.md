@@ -2,7 +2,7 @@
 
 **Open it: [arnav-reddy.github.io/help-ib](https://arnav-reddy.github.io/help-ib/)**. Nothing to download or install; it works on a phone or a laptop.
 
-A free revision hub for IB Diploma Year 1. A welcome page asks for your subjects and levels once and remembers them; then you get a countdown to your next paper, a topic checklist, notes, formula booklets, past papers with markschemes and an error log for each subject.
+Free IB exam practice for any sitting: mocks, school exams or finals. A welcome page asks for your subjects and levels once and remembers them. Each subject then gets a topic checklist, notes, formula booklets, past papers with markschemes and an error log, and the home page suggests what to practise next.
 
 **Subjects (13):**
 
@@ -19,7 +19,7 @@ A free revision hub for IB Diploma Year 1. A welcome page asks for your subjects
 
 | Tab | What it does |
 |---|---|
-| Checklist | Every topic in scope, with three states: not yet, shaky, solid. Topics show where marks are usually lost. Switch SL/HL and the HL-only topics hide or appear. |
+| Checklist | Every topic covered, with three states: not yet, shaky, solid. Topics show where marks are usually lost. Switch SL/HL and the HL-only topics hide or appear. |
 | Notes | Searchable revision notes. Maths and science formulas are typeset with KaTeX. |
 | Formulas | The official IB formula or data booklet where one exists, plus a typed sheet of the formulas that matter for DP1 (Maths AA and AI, Physics, Chemistry, Biology, ESS, BM, Economics, CS). |
 | Past papers | Current-syllabus papers paired with markschemes, split by level, plus specimen papers, subject reports and community notes. |
@@ -33,11 +33,11 @@ Nothing is uploaded. Your subjects, ticks, exam dates and error log are saved in
 
 ## Exam dates
 
-The default dates follow the Grade 11 HYE timetable for December 2026 (BM, Maths AA, CS, Physics, English and the ab initio languages). Economics, Chemistry, Biology, ESS and Maths AI have no default date. Anyone can set their own dates on a subject page.
+No dates are built in. If you have an exam coming, add its date on the subject page and the home page counts down to it; otherwise it points you at your weakest subject.
 
 ## Scope notes
 
-- Scopes for Chemistry, Biology, ESS, Maths AI, French and Spanish are best guesses for a DP1 half-year (marked on each page). Check them against your teacher's list.
+- Each subject page states the official IB exam format and which topics the site covers. Coverage is the first-year content so far, not the full syllabus.
 - Business Management content is SL; HL-only extensions are not covered yet.
 - Computer Science uses Python.
 

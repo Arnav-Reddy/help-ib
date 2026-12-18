@@ -6,10 +6,10 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch (e) { return d; } };
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const K = { me: "hib-me", dates: "hib-dates", ck: id => "hib-ck-" + id, pp: id => "hib-pp-" + id, el: id => "hib-el-" + id };
-const ist = s => s ? new Date(s + ":00+05:30") : null;
+const ist = s => s ? new Date(s) : null;
 const DAY = 86400000;
-const fmtDay = d => d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
-const fmtTime = d => d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Kolkata" });
+const fmtDay = d => d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+const fmtTime = d => d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false });
 const isHL = t => /\bA?HL\b/.test(t || "");
 
 /* the viewer's subjects and levels: { bm: "SL", math: "HL", ... } */
@@ -190,13 +190,26 @@ function home() {
   function tick() {
     const now = new Date(), all = allSessions(subs), i = all.findIndex(x => x.E > now);
     const left = all.filter(x => x.E > now).length;
-    $("#dsub").textContent = left ? `${left} ${left === 1 ? "paper" : "papers"} to go. Search anything below, or open a subject.` : "All your papers are done.";
-    if (i < 0) { nextEl.innerHTML = `<div class="lab">Exams</div><div class="big">Done</div><div class="what">Nothing left on your timetable.</div>`; return; }
+    $("#dsub").textContent = left ? `${left} ${left === 1 ? "paper" : "papers"} to go. Search anything below, or open a subject.` : "Search anything below, or open a subject to practise.";
+    if (i < 0) { practiceCard(); return; }
     const up = all[i], live = up.S <= now;
     nextEl.style.setProperty("--c", `var(--${up.sub.id})`);
     nextEl.innerHTML = `<div class="lab">${live ? "Happening now" : "Next paper in"}</div><div class="big">${live ? "Live" : untilText(up.S, now)}</div>
       <div class="what"><b>${esc(up.sub.short)} ${esc(levelOf(up.sub.id))}</b> ${esc(up.l)} · ${fmtDay(up.S)} ${fmtTime(up.S)}</div>
       ${all.slice(i + 1, i + 4).length ? `<ul class="then">${all.slice(i + 1, i + 4).map(x => `<li><span><b>${esc(x.sub.short)}</b> ${esc(x.l)}</span><span>${fmtDay(x.S)}</span></li>`).join("")}</ul>` : ""}`;
+  }
+  /* no upcoming exam dates: suggest what to practise instead */
+  function practiceCard() {
+    const rank = subs.map(s => { const p = progress(s.id); return { s, p, due: dueErrors(s.id), solid: p.total ? p.s / p.total : 1 }; })
+      .sort((a, b) => (b.due > 0) - (a.due > 0) || a.solid - b.solid);
+    const top = rank[0]; if (!top) return;
+    nextEl.style.setProperty("--c", `var(--${top.s.id})`);
+    const why = top.due ? `${top.due} error-log ${top.due === 1 ? "redo" : "redos"} due` : top.p.n ? `${top.p.n} ${top.p.n === 1 ? "topic" : "topics"} still to test` : "Everything ticked: keep it fresh with a past paper";
+    nextEl.innerHTML = `<div class="lab">Practise next</div><div class="big">${esc(top.s.short)}</div>
+      <div class="what"><b>${esc(top.s.name)} ${esc(levelOf(top.s.id))}</b> · ${why}</div>
+      <div class="acts" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm solid" href="${top.s.id}.html#${top.due ? "errors" : "checklist"}">${top.due ? "Redo errors" : "Test a topic"}</a><a class="btn sm" href="${top.s.id}.html#papers">Past paper</a></div>
+      ${rank.slice(1, 4).length ? `<ul class="then">${rank.slice(1, 4).map(x => `<li><span><b>${esc(x.s.short)}</b> ${Math.round(x.solid * 100)}% solid</span><span>${x.due ? x.due + " due" : x.p.n + " to test"}</span></li>`).join("")}</ul>` : ""}
+      <p class="soft" style="font-size:13px;margin-top:10px">Got an exam coming? Add its date on the subject page for a countdown.</p>`;
   }
   tick(); setInterval(tick, 30000);
   let only = null;
@@ -214,10 +227,10 @@ function home() {
   $("#cards").innerHTML = order.map(s => {
     const lv = levelOf(s.id), p = progress(s.id), f = sessFor(s).find(x => x.E > now), le = lastEnd(s);
     const days = f ? Math.ceil((new Date(f.S.toDateString()) - new Date(now.toDateString())) / DAY) : null;
-    const dtxt = !sessFor(s).length ? "No date" : !f ? "Done" : days <= 0 ? "Today" : days === 1 ? "Tomorrow" : "In " + days + " days";
+    const dtxt = !sessFor(s).length ? "" : !f ? "Done" : days <= 0 ? "Today" : days === 1 ? "Tomorrow" : "In " + days + " days";
     const due = dueErrors(s.id);
     return `<article class="card${le && le < now ? " past" : ""}" style="--lc:var(--${s.id})">
-      <div class="top"><span class="ico">${esc(abbr(s))}</span><span class="days${f && days <= 1 ? " soon" : ""}">${dtxt}</span></div>
+      <div class="top"><span class="ico">${esc(abbr(s))}</span>${dtxt ? `<span class="days${f && days <= 1 ? " soon" : ""}">${dtxt}</span>` : ""}</div>
       <h3>${esc(s.name)}<small>${esc(lv)}</small></h3>
       ${meter(p)}
       <div class="mstat"><span><span class="dot s"></span> <b>${p.s}</b> solid</span><span><span class="dot h"></span> <b>${p.h}</b> shaky</span><span><span class="dot n"></span> <b>${p.n}</b> to test</span></div>
@@ -280,10 +293,10 @@ function subject() {
     const now = new Date(), ss = sessFor(S);
     $("#slvl").textContent = lvl;
     $("#sess").innerHTML = ss.map(x => `<span class="${x.E < now ? "done" : ""}"><b>${esc(x.l)} · ${fmtDay(x.S)} ${fmtTime(x.S)}</b>${esc(x.d)}</span>`).join("") +
-      (!ss.length ? `<span><b>No exam date yet</b>Add yours so the countdown works</span>` : "") +
+      (!ss.length ? `<span><b>No exam date</b>Optional: add one for a countdown</span>` : "") +
       `<button class="btn sm" id="editd" type="button">${ss.length ? "Edit dates" : "Set exam date"}</button>`;
     const f = ss.find(x => x.E > now);
-    $("#cd").textContent = !ss.length ? "no date yet" : f ? (f.S <= now ? "live now" : "in " + untilText(f.S, now)) : "done";
+    $("#cd").textContent = !ss.length ? "practise any time" : f ? (f.S <= now ? "live now" : "in " + untilText(f.S, now)) : "done";
     const p = progress(S.id, itemsAt(P.units, lvl)), t = p.total || 1;
     $("#ring").style.setProperty("--p", p.s / t * 100); $("#ring").style.setProperty("--q", p.h / t * 100);
     $("#ringv").textContent = Math.round(p.s / t * 100) + "%";
@@ -303,8 +316,8 @@ function subject() {
   function editDates() {
     const rows = sessFor(S).length ? sessFor(S) : [{ l: "Paper 1", s: "", e: "", d: "" }];
     $("#datebox").innerHTML = `<div class="panel" style="margin-top:14px"><h2 style="font-size:18px">Your exam times for ${esc(S.short)}</h2>
-      <p class="soft" style="font-size:14px;margin:4px 0 10px">Saved in this browser only. Times are IST.</p><div id="drows">${rows.map(dateRow).join("")}</div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn sm" id="dadd" type="button">Add paper</button><button class="btn sm solid" id="dsave" type="button">Save</button><button class="btn sm" id="dreset" type="button">Reset to default</button></div></div>`;
+      <p class="soft" style="font-size:14px;margin:4px 0 10px">Saved in this browser only, in your local time.</p><div id="drows">${rows.map(dateRow).join("")}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn sm" id="dadd" type="button">Add paper</button><button class="btn sm solid" id="dsave" type="button">Save</button><button class="btn sm" id="dreset" type="button">${H.personal ? "Reset to default" : "Clear dates"}</button></div></div>`;
     $("#dadd").onclick = () => $("#drows").insertAdjacentHTML("beforeend", dateRow({ l: "Paper", s: "", e: "", d: "" }));
     $("#dsave").onclick = () => {
       const v = $$(".drow").map(r => ({ l: $(".dl", r).value.trim() || "Paper", s: $(".ds", r).value, e: $(".de", r).value, d: $(".dd", r).value.trim() })).filter(x => x.s && x.e);
